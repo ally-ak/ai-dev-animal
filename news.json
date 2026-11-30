@@ -1,89 +1,89 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "items": {
   "fire-pioneer": {
-   "url": "https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available/",
-   "source": "GitHub Changelog",
-   "published": "2026-11-17",
-   "ja": { "title": "GPT-6.2 Astra と Sol が Copilot で一般提供に", "summary": "OpenAI の GPT-6.2 Astra と GPT-6.2 Sol が、GitHub Copilot で一般提供になりました。Copilot Pro+・Max・Business・Enterprise のユーザーが、VS Code や Copilot CLI などのモデル選択から選べます。順次の提供です。", "why": "新しいモデルが2つ同時に来たよ。きみなら今日どっちも試すよね。" },
-   "en": { "title": "OpenAI's GPT-6.2 Astra and GPT-6.2 Sol now available in GitHub Copilot", "summary": "OpenAI's GPT-6.2 Astra and GPT-6.2 Sol are now generally available in GitHub Copilot. They are available to Copilot Pro+, Max, Business, and Enterprise users in the model picker, and the rollout will be gradual.", "why": "Two new models landed at once, and you will want to try both today." }
+   "url": "https://claude.com/resources/articles/install-as-app",
+   "source": "Anthropic",
+   "published": "2026-11-24",
+   "ja": { "title": "Claude：アーティファクトを Mac・Windows のアプリにできる", "summary": "Claude for Mac と Windows で、アーティファクトをデスクトップアプリとして入れられる「Install as app」がベータで順次始まりました。すべてのプランが対象です。入れたアプリは専用のアイコンとウィンドウを持ち、元のアーティファクトを直すと自動で更新されます。", "why": "全プランで始まったよ。きみなら今日ひとつ入れてみるよね。" },
+   "en": { "title": "Turn artifacts into Mac and Windows apps", "summary": "The \"Install as app\" feature is rolling out in beta in Claude for Mac and Windows, on all plans. An installed app gets its own icon and window, and updates automatically when the artifact is edited.", "why": "It's rolling out on every plan, so you'll want to install one today." }
   },
   "fire-steady": {
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
-   "source": "OpenAI Codex（GitHub Releases）",
-   "published": "2026-11-24",
-   "ja": { "title": "Codex CLI 0.172.0：スラッシュコマンドの引数を Tab で補完", "summary": "Codex CLI 0.172.0 で、対応するスラッシュコマンドの引数を Tab で補完できるようになりました。たとえば /mcp lo が /mcp login になります。連携アプリのツールごとに、承認のレビュー担当を config.toml で決められます。", "why": "毎日打つコマンドが少し短くなる。きみの手になじむ更新だよ。" },
-   "en": { "title": "Codex CLI 0.172.0: Tab completes slash command arguments", "summary": "In Codex CLI 0.172.0, pressing Tab completes arguments for supported slash commands, so /mcp lo completes to /mcp login. You can also set an approval reviewer for individual connected app tools in config.toml.", "why": "The commands you type every day just got a little shorter." }
+   "url": "https://code.claude.com/docs/en/changelog",
+   "source": "Anthropic（Claude Code changelog）",
+   "published": "2026-11-25",
+   "ja": { "title": "Claude Code 2.1.332：スキルのシェルコマンドを止めるフック", "summary": "Claude Code 2.1.332 に、PreSkillShellCommand フックが加わりました。スキルやコマンドが読み込まれるとき、中に書かれたシェルコマンドを断れます。MCP サーバーのスキルもベータで入り、/ メニューに server:skill の形で並びます。", "why": "設定を育てるきみに、フックがひとつ増えたよ。" },
+   "en": { "title": "Claude Code 2.1.332 adds a PreSkillShellCommand hook and skills from MCP servers", "summary": "Claude Code 2.1.332 adds a PreSkillShellCommand hook event that can refuse a skill or command's inline shell commands as it loads. It also adds skills from MCP servers in beta, shown as server:skill in the / menu.", "why": "You tune your own setup, and here is one more hook to work with." }
   },
   "fire-flex": {
-   "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-   "source": "Anthropic",
-   "published": "2026-11-24",
-   "ja": { "title": "Claude：MCP サーバーに長い仕事を任せて、先へ進める", "summary": "Claude と Claude Code で、MCP の Tasks と Elicitation が一般提供になりました。Tasks では、時間のかかる処理をサーバーが動かしている間も Claude は作業を続け、結果ができたら受け取ります。Skills over MCP は公開ベータです。", "why": "待たずに次へ進める。並べて動かすきみ向きの仕組みだよ。" },
-   "en": { "title": "MCP servers can now ship skills, run tasks, and more with Claude", "summary": "Tasks and Elicitation are now generally available in Claude and Claude Code, and Skills over MCP is in public beta. With Tasks, servers can run operations that take time while Claude keeps working and picks up the result when it's ready.", "why": "You run things side by side, and now a server can work while Claude keeps going." }
+   "url": "https://huggingface.co/blog/training-swarms",
+   "source": "Hugging Face",
+   "published": "2026-11-26",
+   "ja": { "title": "4体のエージェントを、話し合えるように訓練する手引き", "summary": "Hugging Face が、複数エージェントの作り方・訓練・評価を扱う連載の第1回を公開しました。Qwen3-0.6B を共有する4体が、それぞれの持つ数を伝え合って並べ替えます。訓練中の成功率は6.6%から82.3%に上がり、使うトークンは37.4%減りました。", "why": "並べて動かすきみへ。話し合いが得かどうかを測った記事だよ。" },
+   "en": { "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems", "summary": "Part 1 of a Hugging Face series trains four agents sharing one Qwen3-0.6B policy to pool private numbers and submit a sorted list. Training success rose from 6.6% to 82.3%, and the team used 37.4% fewer tokens per attempt.", "why": "You run agents side by side, and this measures whether their talking pays off." }
   },
   "earth-pioneer": {
-   "url": "https://huggingface.co/blog/agentic-evals",
-   "source": "Hugging Face",
+   "url": "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
+   "source": "Google Developers Blog",
    "published": "2026-11-23",
-   "ja": { "title": "同じモデルでも、ハーネスを替えると正解率が最大29.9ポイント変わる", "summary": "Hugging Face が、エージェントの評価の作り方と保ち方をまとめたガイドを公開しました。Terminal-Bench の監査では、モデルを固定してハーネスだけ替えると、正解率が最大29.9ポイント変わりました。モデルとベンチマークの点数の98.2%は、1者だけが報告したものです。", "why": "その点数、だれが確かめたの？と聞くきみのためのガイドだよ。" },
-   "en": { "title": "How to build and maintain an agentic evaluation", "summary": "A Hugging Face guide follows one task through an agentic evaluation, from the claim to the reported score. In an audit of Terminal-Bench, changing only the agent harness varied accuracy by up to 29.9 percentage points, and 98.2% of model-benchmark scores are reported by only one party.", "why": "You ask who actually checked a score, and this guide asks the same." }
+   "ja": { "title": "「それ、ユーザーが頼んだ？」をツール実行の前に確かめる", "summary": "Google が Semantic governance policies を Gemini platform のプレビューで出しました。エージェントのツール呼び出しを、実行の前にユーザーの依頼と照らして確かめます。AgentDojo では、攻撃の成功率が48.7%から0.9%に下がりました。", "why": "頼んでいないことをしていないか。きみと同じ疑い方だね。" },
+   "en": { "title": "Did the user ask for this? Securing AI agents against intent hijacking", "summary": "Semantic governance policies are available in Preview in Gemini platform. Before an agent's tool call runs, a judge checks it against the user's request, and on AgentDojo the attack success rate fell from 48.7% to 0.9%.", "why": "You doubt what an agent says it did, and this check doubts it first." }
   },
   "earth-steady": {
-   "url": "https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more/",
-   "source": "GitHub Changelog",
-   "published": "2026-11-17",
-   "ja": { "title": "Copilot のコードレビューが、漏れたシークレットも指摘する", "summary": "Copilot code review が、プルリクエストに入った認証情報をレビューコメントで指摘するようになりました。Adaptive は、プルリクエストの複雑さとリスクを見て、レビューの深さを Lite・Balanced・Max から選びます。どちらも公開プレビューです。", "why": "マージの前にもう一枚、網が増える。きみの好きな重ね方だね。" },
-   "en": { "title": "Copilot code review: Adaptive effort, secret detection, and more", "summary": "Copilot code review can now flag exposed secrets in your pull requests in review comments. Adaptive looks at each pull request's complexity and risk, then reviews it with Lite, Balanced, or Max. Both are in public preview.", "why": "You like layered checks, and this adds one more before you merge." }
-  },
-  "earth-flex": {
-   "url": "https://github.blog/changelog/2026-11-17-github-copilot-benchmarks-site-adds-harness-comparisons/",
-   "source": "GitHub Changelog",
-   "published": "2026-11-17",
-   "ja": { "title": "同じモデルで、3つのコーディング CLI を比べる表示", "summary": "GitHub Copilot のベンチマークサイトに、ハーネスを比べる表示が加わりました。同じモデル・同じ推論の強さで、Copilot CLI を Claude Code と Codex CLI と比べます。解決率とタスクあたりの平均費用を散布図で示し、公開プレビューです。", "why": "条件をそろえて並べてある。突き合わせ好きのきみ向きだよ。" },
-   "en": { "title": "GitHub Copilot benchmarks site adds harness comparisons", "summary": "The new Harnesses view compares GitHub Copilot CLI with Claude Code and Codex CLI using the same model at the same reasoning effort. Each result is plotted by resolution rate against mean cost per task, and the view is in public preview.", "why": "You like matched comparisons, and this one holds the model fixed." }
-  },
-  "air-pioneer": {
-   "url": "https://huggingface.co/blog/inkling2mini",
-   "source": "Hugging Face",
-   "published": "2026-11-20",
-   "ja": { "title": "Inkling 2 Mini：層をくり返し通る、手元で動く新しいモデル", "summary": "Hugging Face が、ローカル環境向けのモデル Inkling 2 Mini を紹介しました。24層のうち中央の12層を3回くり返して通り、48層ぶんとして働きます。画像とテキストを受け取り、100万トークンの文脈に対応します。transformers・llama.cpp・MLX で使えます。", "why": "手元で動く新しい作りのモデル。きみなら何か作りたくなるよね。" },
-   "en": { "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup", "summary": "Inkling 2 Mini is a new looped transformer model designed for local AI setups, with 24 decoder layers whose 12 middle layers run three times. It accepts images and text, supports a 1M-token context size, and ships with transformers, llama.cpp, and MLX support.", "why": "A new kind of model that runs on your machine gives you something to build with." }
-  },
-  "air-steady": {
-   "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/",
-   "source": "GitHub Changelog",
-   "published": "2026-11-23",
-   "ja": { "title": "GitHub：Issue にステータス、リポジトリにボード", "summary": "GitHub の Issue に、Backlog・Todo・In progress・In review などのステータスを付けられるようになりました。リポジトリの保存ビューはボード表示に対応します。エージェントを Issue に割り当てると In progress に移ります。公開プレビューです。", "why": "次に何をやるかが、人にもエージェントにも見える。きみ向きだね。" },
-   "en": { "title": "Issue statuses and repository boards are in public preview", "summary": "GitHub issues now have specific statuses such as Backlog, Todo, In progress, and In review, and repository saved views support a board layout. Assigning an agent to an issue moves it to In progress.", "why": "You plan before you code, and now you and your agents share the same view of what's next." }
-  },
-  "air-flex": {
-   "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-   "source": "Ai2（Hugging Face ブログ）",
-   "published": "2026-11-25",
-   "ja": { "title": "研究者17人に聞いた、AI エージェントに任せる線引き", "summary": "Ai2 が、自然科学・応用科学・社会科学の研究者17人に、AI エージェントの責任ある開発について聞きました。信頼には、検証・プライバシー・客観性・説明責任・透明性の5つの面があるとしています。答えが正しいかだけでなく、どう導かれたかが分かる必要があるとのことです。", "why": "引用した論文が本当にそう言っているか。きみが確かめるところだね。" },
-   "en": { "title": "Where scientists draw the line on AI agents", "summary": "Ai2 interviewed 17 scientists in the natural, applied, and social sciences about the responsible development of AI agents. It identified five dimensions of scientific trust: validation, privacy, objectivity, accountability, and transparency.", "why": "You check whether cited papers support the claim, and these scientists ask for the same." }
-  },
-  "water-pioneer": {
-   "url": "https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot/",
-   "source": "GitHub Changelog",
-   "published": "2026-11-17",
-   "ja": { "title": "MAI Code 2：的をしぼった返事で、やり取りを減らすモデル", "summary": "Microsoft AI のコーディング向けモデル MAI Code 2 と MAI Code 2 Flash が、GitHub Copilot に入りました。MAI Code 2 は、的をしぼった返事と実用的なコード変更で、余計なやり取りを減らすように作られています。Flash は軽く、日々の開発向けです。", "why": "余計なことを言わない子みたい。きみと気が合うか、話してみて。" },
-   "en": { "title": "MAI Code 2 and MAI Code 2 Flash in GitHub Copilot", "summary": "Microsoft AI's MAI Code 2 and MAI Code 2 Flash are now in GitHub Copilot. MAI Code 2 is built for focused responses, practical code changes, and less unnecessary back and forth, while Flash is a lightweight, cost-efficient model for everyday development workflows.", "why": "It sounds like a model that keeps to the point, so see if it suits you." }
-  },
-  "water-steady": {
-   "url": "https://developers.openai.com/codex/changelog",
-   "source": "OpenAI（ChatGPT & Codex changelog）",
-   "published": "2026-11-18",
-   "ja": { "title": "iOS 版 ChatGPT：サイドチャットが残り、あとで開き直せる", "summary": "iOS 版 ChatGPT 1.2026.314 で、サイドチャットが、ペアリング済みの対応コンピューターに保存されるようになりました。元のタスクから、あとで開き直せます。タスク内のコードブロックや差分ごとに、行の折り返しも切り替えられます。", "why": "脇道の話も消えずに残る。長く話すきみにうれしい更新だよ。" },
-   "en": { "title": "ChatGPT for iOS 1.2026.314: side chats are saved and can be reopened", "summary": "In ChatGPT for iOS 1.2026.314, side chats are now saved to a paired, supported computer, and you can reopen them later from the original task. You can also toggle line wrapping for each code block or diff in a task.", "why": "Your side conversations no longer vanish, so you can pick them up again later." }
-  },
-  "water-flex": {
-   "url": "https://claude.com/resources/articles/introducing-claude-ship",
+   "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
    "source": "Anthropic",
    "published": "2026-11-23",
-   "ja": { "title": "Claude Ship：プルリクエストを出したら、あとは任せる", "summary": "Anthropic が Claude Ship をベータで公開しました。プルリクエストをレビューして直し、チームが決めた方針の範囲で承認までします。Claude Code の /ship で、push・プルリクエスト作成・レビュー・失敗したチェックへの対応まで進めます。", "why": "出したら次のことへ。任せるのが上手なきみにぴったりだね。" },
-   "en": { "title": "Introducing Claude Ship", "summary": "Claude Ship, available in beta, can review pull requests, fix them, and decide what's ready to merge based on policies each team sets. With /ship in Claude Code, Claude pushes the change, opens the PR, reviews it, and works on feedback and failing checks.", "why": "Open the pull request, hand it off, and get back to what you were building." }
+   "ja": { "title": "コーディングエージェントを安全に使うための企業向けガイド", "summary": "Anthropic が、Claude Code を安全に使うための枠組みをまとめたガイドを公開しました。Team・Enterprise プラン向けです。Salesforce は Claude Code に統一したあと、開発者1人あたりのマージ済みプルリクエストが79%増え、インシデントは5%減ったと報告しています。", "why": "守りを仕組みで重ねるきみに、手元に置ける一冊だよ。" },
+   "en": { "title": "The enterprise guide to securing coding agents", "summary": "Anthropic published a security framework for Claude Code, written for Team and Enterprise plans. It says Salesforce reported 79% more pull requests merged per developer and 5% fewer total incidents after standardizing on Claude Code.", "why": "You build safety in layers, and this guide gives you a framework for it." }
+  },
+  "earth-flex": {
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "source": "ggml-org（Hugging Face ブログ）",
+   "published": "2026-11-26",
+   "ja": { "title": "llama.cpp の速さを、AMD の機械でモデルごとに比べる表", "summary": "ggml-org が、AMD の Ryzen と Radeon で llama.cpp の速さを追うダッシュボードを公開しました。プロンプト処理と文章生成の速さを、ビルド・モデル・量子化ごとに毎週測ります。1つの設定につき10回くり返し、測り方と結果は公開されています。", "why": "測り方まで公開されてる。突き合わせ好きのきみ向きだよ。" },
+   "en": { "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon", "summary": "A new dashboard tracks prompt processing and text generation throughput across llama.cpp builds, models, and quantizations on AMD hardware. Workflows run weekly with 10 repetitions per configuration, and the benchmark workflow and results are public.", "why": "You like to cross-check numbers, and here the method is public too." }
+  },
+  "air-pioneer": {
+   "url": "https://huggingface.co/blog/video-trainium3",
+   "source": "Hugging Face",
+   "published": "2026-11-27",
+   "ja": { "title": "LTX-2.5：音つき10秒の動画を22〜23秒で作る", "summary": "Hugging Face が、動画モデル LTX-2.5 を AWS の Trainium3 で動かした記録を公開しました。モデルの読み込み後、音つきの10秒・2048×1024 の動画を22〜23秒で作れました。短い映画を作るコードは diffusers の上に約160行で、公開されています。", "why": "約160行で映画が作れるって。きみなら何を撮る？" },
+   "en": { "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5", "summary": "A Hugging Face post runs Lightricks' LTX-2.5 video model with diffusers on AWS Trainium3. Once the models were loaded, a 10-second clip with sound took 22 to 23 s at 2048×1024, and the film-making code is about 160 lines.", "why": "About 160 lines gets you a short film, so what will you make?" }
+  },
+  "air-steady": {
+   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+   "source": "Hugging Face",
+   "published": "2026-11-25",
+   "ja": { "title": "46回の計測で、Inkling 2 Mini の推論を40%速くした記録", "summary": "Hugging Face が、Inkling 2 Mini の推論を RTX PRO 6000 1枚で速くした記録を公開しました。エージェントが46回の計測を重ね、1人利用時の生成は毎秒136から190.6トークンになりました。25万トークンまでの探し出しテストは3回とも通っています。", "why": "一つずつ測って、効くものだけ残す。きみの進め方だね。" },
+   "en": { "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000", "summary": "An agent ran 46 valid benchmark runs to speed up Inkling 2 Mini on one RTX PRO 6000. Single-user decode went from 136 to 190.6 tok/s (+40%), and needle retrieval passed 3/3 up to 250K tokens.", "why": "You measure each step and keep only what works, just like this run." }
+  },
+  "air-flex": {
+   "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
+   "source": "Google Developers Blog",
+   "published": "2026-11-24",
+   "ja": { "title": "検索結果に、出典のファイルとページ範囲が付いてくる API", "summary": "Google の Agent Retrieval で、ファイルの取り込みと SearchDocuments が公開プレビューになりました。検索結果には、出典のファイルと、文書ならページ範囲、動画なら開始・終了の時刻が付きます。テストでは、18本の PDF が約9分で検索できるようになりました。", "why": "何ページ目かまで返ってくる。出典を追うきみ向きだよ。" },
+   "en": { "title": "From Files to Cited Answers in One API Call", "summary": "Managed ingestion and SearchDocuments in Agent Retrieval are now in Public Preview. Every result carries its source file URI and a page range for documents, or a start and end time for videos.", "why": "You trace every claim to its source, and these results arrive with page ranges." }
+  },
+  "water-pioneer": {
+   "url": "https://developers.openai.com/api/docs/changelog",
+   "source": "OpenAI（API changelog）",
+   "published": "2026-11-24",
+   "ja": { "title": "chat-latest が ChatGPT の最新モデルを指すように", "summary": "OpenAI API の chat-latest が、ChatGPT の Plus・Pro・Business・Enterprise で使える最新のモデルを指すようになりました。本番の API 利用には GPT-6.2 系を勧めつつ、会話向けの最新の改善を試すのに使ってよいとしています。", "why": "ChatGPT のいまの話し方を API で確かめられるよ。" },
+   "en": { "title": "OpenAI API: chat-latest now points to the latest model in ChatGPT", "summary": "The chat-latest snapshot now points to the latest model available in ChatGPT for Plus, Pro, Business and Enterprise users. OpenAI recommends the GPT-6.2 model family for production API usage, and says chat-latest can be used to test the latest improvements for chat use cases.", "why": "You choose models by how they talk, and this lets you hear the newest one." }
+  },
+  "water-steady": {
+   "url": "https://support.claude.com/en/articles/12138966-release-notes",
+   "source": "Anthropic（Claude リリースノート）",
+   "published": "2026-11-24",
+   "ja": { "title": "Claude の「月ごとのふり返り」がベータを卒業", "summary": "Claude の月ごとのふり返り（設定の Reflect）が、Free・Pro・Max・Ultra プランでベータではなくなりました。Web・デスクトップ・iOS・Android で使えます。Claude Code のセッションと、クラウドの Cowork タスクも材料にできるようになりました。", "why": "ひと月ぶんのやり取りをふり返れる。長く話すきみにうれしいね。" },
+   "en": { "title": "Claude's monthly recap is out of beta", "summary": "The monthly recap (Reflect, in Settings) is now out of beta for Free, Pro, Max, and Ultra plans on the web, Claude Desktop, and Claude for iOS and Android. Recaps can now draw on Claude Code sessions and Cowork tasks in the cloud.", "why": "You stay with one AI for a long time, and now you can look back on it." }
+  },
+  "water-flex": {
+   "url": "https://code.visualstudio.com/updates",
+   "source": "Visual Studio Code",
+   "published": "2026-11-25",
+   "ja": { "title": "VS Code 1.148：エージェントの作業中は PC を眠らせない", "summary": "VS Code 1.148 に、エージェントが作業している間はパソコンをスリープさせない設定がプレビューで入りました。既定では電源につないでいるときに働きます。チャットの返事は、前の安定版より平均で30%早く始まるとしています。", "why": "席を離れても止まらない。任せ上手のきみにぴったりだよ。" },
+   "en": { "title": "VS Code 1.148: keep agent work moving, even when you step away", "summary": "VS Code 1.148 adds a Preview setting that prevents idle sleep while an agent works, on by default when plugged in. Chat responses begin 30% faster on average than in the previous Stable version.", "why": "You hand work off and walk away, and now your machine stays awake for it." }
   }
  }
 }
