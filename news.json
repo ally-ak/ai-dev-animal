@@ -1,89 +1,89 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "items": {
   "fire-pioneer": {
-   "url": "https://huggingface.co/blog/allenai/olmicro",
-   "source": "Ai2（Hugging Face ブログ）",
-   "published": "2026-11-30",
-   "ja": { "title": "Olmicro：2.75億〜27億パラメータの公開モデル5つ", "summary": "Ai2 が、2.75億から27億パラメータまでの、すべて公開の基盤言語モデル5つ「Olmicro」を発表しました。5つとも最大64Kトークンの文脈に対応します。Olmicro 2.7B は OlmoBaseEval の5分野の平均が56.5で、SmolLM3 3B の56.7とほぼ並びます。", "why": "出たばかりの小さなモデルが5つ。きみなら今日さわるよね。" },
-   "en": { "title": "Introducing Olmicro: small, efficient hybrid models built in the open", "summary": "Ai2 introduced Olmicro, a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters, all supporting context lengths up to 64K tokens. Olmicro 2.7B averages 56.5 on OlmoBaseEval, roughly matching SmolLM3 3B at 56.7.", "why": "Five small open models just landed, and you'll want to try one today." }
+   "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+   "source": "AWS News Blog",
+   "published": "2026-12-01",
+   "ja": { "title": "Amazon Ergo：重みが公開された新モデルが一般提供に", "summary": "AWS が re:Invent で、ソフトウェア開発とエージェント向けの、重みが公開されたモデル Amazon Ergo の一般提供を発表しました。Amazon Bedrock では毎秒400トークン超を出力し、料金は100万トークンあたり入力1ドル・出力3ドルです。", "why": "出たばかりの新モデル。きみなら今日のうちに試すよね。" },
+   "en": { "title": "Amazon Ergo, a new open weight model, is generally available on Bedrock", "summary": "At re:Invent, AWS announced Amazon Ergo, an open weight model for software engineering and agentic workflows, now generally available. On Amazon Bedrock it generates over 400 output tokens per second at $1 per million input tokens and $3 per million output tokens.", "why": "A brand-new model just went live, and you'll want to try it today." }
   },
   "fire-steady": {
-   "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-   "source": "GitHub Changelog",
-   "published": "2026-11-30",
-   "ja": { "title": "JetBrains の Copilot：カスタムエージェントのモデル指定が楽に", "summary": "JetBrains 向け GitHub Copilot が更新されました。カスタムエージェントは、優先リストのうち使える最初のモデルを自動で使います。Copilot agent には Microsoft Foundry と Azure OpenAI のモデルを設定でき、考える深さも選べます。", "why": "エージェントの設定を育てるきみに、選べる項目が増えたよ。" },
-   "en": { "title": "Copilot for JetBrains: custom agents pick from a preferred model list", "summary": "An update to GitHub Copilot for JetBrains lets custom agents automatically use the first available model from their preferred list. You can also set up Microsoft Foundry and Azure OpenAI models in Copilot agent and select a thinking effort.", "why": "You tune your own agents, and now there are more settings to shape." }
+   "url": "https://code.claude.com/docs/en/changelog",
+   "source": "Anthropic（Claude Code 変更履歴）",
+   "published": "2026-12-01",
+   "ja": { "title": "Claude Code：/model に検索、/config に自動圧縮", "summary": "Claude Code 2.1.334 で、モデルが25個を超えると /model に検索ボックスが出るようになりました。/config には自動圧縮のウィンドウの大きさを見て変えられる行が加わり、/code-review はフォルダごとの REVIEW.md にも従います。", "why": "設定を育てるきみに、さわれる項目がまた増えたよ。" },
+   "en": { "title": "Claude Code 2.1.334: search in /model and an auto-compact row in /config", "summary": "Claude Code 2.1.334 adds a search box to /model when the list has more than 25 models. It also adds an Auto-compact window row to /config and folder-level REVIEW.md support in /code-review.", "why": "You keep tuning your setup, and here are a few more knobs to turn." }
   },
   "fire-flex": {
-   "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-   "source": "GitHub Blog",
-   "published": "2026-11-30",
-   "ja": { "title": "Copilot コードレビューは、複数のレビュアーを並べている", "summary": "GitHub が、Copilot コードレビューの中身を解説しました。Lite は GPT-5.6 Luna のレビュアー4体を投票でまとめ、Max は3種類のモデルの計8体を GPT-6.1 Sol がまとめます。Max は中央値で約12分かかります。", "why": "モデルを並べて使い分けるきみと、同じ発想の作りだよ。" },
-   "en": { "title": "More agents, fewer blind spots: Inside GitHub Copilot code review", "summary": "GitHub explained how Copilot code review combines several reviewers. Lite uses four GPT-5.6 Luna reviewers with voting, while Max runs eight reviewers across three models with aggregation by GPT-6.1 Sol and takes about 12 minutes at the median.", "why": "You run models side by side, and this review is built the same way." }
+   "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+   "source": "AWS News Blog",
+   "published": "2026-12-01",
+   "ja": { "title": "Bedrock のスマートルーティング：依頼ごとにモデルを選ぶ", "summary": "Amazon Bedrock に、対応する Anthropic または OpenAI のモデル群のなかで、依頼の複雑さとモデルの強みに応じて依頼ごとにモデルを選ぶスマートルーティングが加わりました。切り替える前に、本番の通信に対してシャドーモードで振り分けを確かめられます。", "why": "難しい所は強いモデル、定型は安いモデル。きみの使い分けだね。" },
+   "en": { "title": "Smart routing in Amazon Bedrock selects a model for each request", "summary": "Within supported Anthropic or OpenAI model families, new smart routing in Bedrock selects a model for each request based on complexity and model strengths. Teams can first run the router in shadow mode against production traffic before switching over.", "why": "You mix strong and cheap models, and this router does the picking per request." }
   },
   "earth-pioneer": {
-   "url": "https://huggingface.co/blog/nvidia/autofa",
-   "source": "NVIDIA（Hugging Face ブログ）",
-   "published": "2026-11-30",
-   "ja": { "title": "AutoFA：点数の先にある「なぜ間違えたか」を調べる道具", "summary": "NVIDIA が、失敗分析のためのオープンソースのツールキット AutoFA を公開しました。合計の点数や決まった分類の先を調べるためのものです。CharXiv の失敗の11%は、モデルの誤りではなく、正解データの誤りによるものだったとしています。", "why": "正解のほうが間違っていることもある。きみの疑いは正しいね。" },
-   "en": { "title": "AutoFA: Towards Targeted AI Improvement", "summary": "NVIDIA released AutoFA, an open-source toolkit for failure analysis designed to move beyond aggregate scores and static taxonomies. It found that 11% of CharXiv's failures are attributable to incorrect reference answers rather than model errors.", "why": "You doubt the score itself, and here even the answer key was wrong." }
+   "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+   "source": "AWS News Blog",
+   "published": "2026-12-01",
+   "ja": { "title": "AWS Continuum：AIの修正は「仮説」として確かめてから出す", "summary": "AWS は、セキュリティのサービス AWS Continuum が、モデルの作った修正を「確かめるべき仮説」として扱うと説明しました。隔離したサンドボックスで実際に攻撃を試してパッチが効くかを検証し、その証拠を付けたプルリクエストとして届けます。", "why": "「直しました」を信じずに試す。きみと同じ疑い方だね。" },
+   "en": { "title": "AWS Continuum treats model-generated fixes as hypotheses to verify", "summary": "AWS says Continuum treats its model-generated fixes as hypotheses to verify before anyone acts on them. It checks a patch by attempting the exploit in an isolated sandbox, then delivers it as a pull request with exploitability proof attached.", "why": "You never take \"fixed\" on faith, and this service doesn't either." }
   },
   "earth-steady": {
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
-   "source": "AWS",
-   "published": "2026-11-29",
-   "ja": { "title": "Bedrock Guardrails：ツールが動く前に脅威を調べて止める", "summary": "Amazon Bedrock Guardrails に、複数ターンのチャットや AI エージェント向けのステートフルなガードレールが、限定プレビューで加わりました。ツールが動く前にセキュリティ脅威の検査を呼ぶと、その呼び出しを止められます。許可された顧客が、米国の2リージョンで使えます。", "why": "動く前に検査をはさむ。守りを重ねるきみの流儀だね。" },
-   "en": { "title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview", "summary": "Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents. Calling the security threat check before a tool runs can stop the call, and the preview is open to allowlisted customers in two US Regions.", "why": "You layer checks before anything runs, and this adds one more gate." }
+   "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+   "source": "AWS News Blog",
+   "published": "2026-12-01",
+   "ja": { "title": "CloudWatch Omni：新しいエージェントを出す前に合否を出す", "summary": "Amazon CloudWatch Omni の agent experiments は、エージェントの新しい版を手元のデータセットで試し、テストケースごとに自分の評価器で採点します。リリースの前に合格か不合格かを出すので、品質の後退をお客さんに届く前に見つけられます。", "why": "出す前に合否を出す関門。テストを厚くするきみ向きだよ。" },
+   "en": { "title": "Agent experiments in CloudWatch Omni give a pass or fail verdict before release", "summary": "Agent experiments in Amazon CloudWatch Omni test a new agent version against your datasets and score each test case with your evaluators. They give a pass or fail verdict before release, so quality regressions are caught before they reach customers.", "why": "You like a gate before every release, and this adds one for agents." }
   },
   "earth-flex": {
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/",
-   "source": "AWS",
-   "published": "2026-11-29",
-   "ja": { "title": "SageMaker AI optimizer：候補のモデルを比べて順位をつける", "summary": "AWS が SageMaker AI optimizer を発表しました。エージェントが、いま使っているモデルを含む候補を評価し、こちらの基準に照らして順位をつけます。SageMaker Studio のほか、Claude・Codex・Kiro などのコーディングエージェントからも使えます。", "why": "いまのモデルも候補に入れて比べる。突き合わせ好きのきみ向き。" },
-   "en": { "title": "SageMaker AI optimizer: an agent that evaluates and ranks candidate models", "summary": "AWS announced SageMaker AI optimizer, where an agent evaluates candidate models, including the one you use today, and ranks them against your criteria. It works in SageMaker Studio or in a coding agent such as Claude, Codex, or Kiro.", "why": "You like to compare answers, and this ranks your current model against the rest." }
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "source": "Hugging Face",
+   "published": "2026-11-30",
+   "ja": { "title": "Hugging Face：公開モデルと非公開モデルを数字で比べた報告", "summary": "Hugging Face が2026年秋のオープンソースの状況をまとめました。同じ条件で比べる DeepSWE の9月の順位表では、GLM-5.3 が課題の69%、Fable 5 が70%を解き、1課題の費用は3.99ドルと13.41ドルです。", "why": "同じ条件で並べた数字。突き合わせ好きのきみの材料になるよ。" },
+   "en": { "title": "State of Open Source on Hugging Face: Fall 2026", "summary": "Hugging Face published its Fall 2026 look at open source AI. On DeepSWE's September leaderboard, which uses the same harness across models, GLM-5.3 and Kimi K3 both resolve 69% of tasks versus Fable 5's 70%, at $3.99 per task for GLM-5.3 against $13.41.", "why": "You like answers side by side, and this lines the models up on one harness." }
   },
   "air-pioneer": {
-   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
-   "source": "AWS",
-   "published": "2026-11-29",
-   "ja": { "title": "AgentCore payments：買い物エージェントに会計を足せる", "summary": "AWS の AgentCore payments に、エージェントによる買い物の機能が加わりました。開発者は API を使って、いまある買い物エージェントに会計を足せます。どの請求にも、品物と合計金額そのものに対する買い手の承認が必要です。", "why": "会計までできるエージェント。きみなら何を試作する？" },
-   "en": { "title": "AgentCore payments adds agentic commerce with Stripe, PayPal and Amazon Pay", "summary": "Developers can now use AgentCore payments APIs to add checkout to their existing shopping agents. Every charge requires the buyer's approval of the exact items and total, and merchants set spending limits through AgentCore policy.", "why": "Agents can now reach checkout, so what will you prototype first?" }
+   "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+   "source": "AWS News Blog",
+   "published": "2026-11-30",
+   "ja": { "title": "新しい AWS Amplify：コードから公開URLまで1分かからない", "summary": "AWS が新しい AWS Amplify を発表しました。ホスティング・データベース・認証が1か所にまとまり、アプリをコードから公開URLまで1分かからずに出せます。Basic プランは月0ドルで、期限はありません。", "why": "思いついたら1分で公開URL。きみの試作がもっと速くなるよ。" },
+   "en": { "title": "The new AWS Amplify takes an app from code to a live URL in under a minute", "summary": "AWS announced the new AWS Amplify, which puts managed hosting, database, and auth in one place and takes an app from code to a live URL in under a minute. The Basic plan is $0 per month with no time limit.", "why": "You build the moment an idea lands, and this gets it live in a minute." }
   },
   "air-steady": {
-   "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-   "source": "Anthropic",
-   "published": "2026-11-30",
-   "ja": { "title": "Claude の新しいプロジェクト：まず「まとめ役」に仕事を伝える", "summary": "Claude の作り直されたプロジェクトが、Team・Enterprise プランでベータになりました。新しいプロジェクトには「コーディネーター」と呼ぶメインのチャットがあり、そこで仕事の内容を伝えます。これまでのプロジェクトは「クラシック」と呼ばれ、そのまま使えます。", "why": "先に仕事の全体を伝えてから進める。きみの順番と同じだね。" },
-   "en": { "title": "Claude projects are now in beta on Team and Enterprise plans", "summary": "The redesigned projects experience is in beta on Team and Enterprise plans. Each new project has a main chat, called the coordinator, where you describe the work, and existing projects are now called classic projects and keep working.", "why": "You describe the whole job before starting, and the coordinator works that way too." }
+   "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+   "source": "AWS News Blog",
+   "published": "2026-12-01",
+   "ja": { "title": "AWS Greenlight：エージェントにしてよいことを先に決める", "summary": "AWS が、プレビューの AWS Greenlight を発表しました。会社の方針や手順を、エージェントにできることを決める確定的なルールに変え、ルールの抜けや食い違いを見つけます。承認したルールは、エージェントの外側で守らせます。", "why": "動かす前にルールを詰めて、抜けをつぶす。きみの順番だね。" },
+   "en": { "title": "AWS Greenlight (preview) turns policies into rules for what agents can do", "summary": "AWS Greenlight, now in preview, turns customers' policies and procedures into deterministic rules that govern what agents can do, and identifies gaps and conflicts in those rules. Once approved, the rules are enforced outside the agent.", "why": "You settle the plan before the work starts, and this settles the rules first." }
   },
   "air-flex": {
-   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-   "source": "IBM Granite（Hugging Face ブログ）",
-   "published": "2026-11-30",
-   "ja": { "title": "Granite Docling V2：ページを丸ごと構造つきの文書にする", "summary": "IBM が、どんなページも1回で構造つきの文書に変える小さな公開モデル2つを発表しました。出力は Docling で Markdown・HTML・JSON に変えられ、検索や RAG にそのまま使えます。ライセンスは Apache 2.0 です。", "why": "資料を検索できる形にそろえられる。調べ尽くすきみの下ごしらえに。" },
-   "en": { "title": "Granite Docling V2: compact models for end-to-end document conversion", "summary": "IBM released two compact, open models that turn any page into a complete, structured document in a single step. The output converts into Markdown, HTML or JSON with Docling, ready for search, RAG and agents, under the Apache 2.0 license.", "why": "You dig through every source, and this gets your documents ready to search." }
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "source": "Ai2（Hugging Face ブログ）",
+   "published": "2026-12-01",
+   "ja": { "title": "DR Tulu 2：40億パラメータの公開の調査エージェント", "summary": "Ai2 が、公開のディープリサーチ用エージェント DR Tulu 2 を発表しました。40億パラメータの DR-Tulu2-4B は、10のベンチマークのうち9つで、公開の調査エージェントとして最高の成績です。モデルの重みと、訓練用の環境を作る DR-Anything も公開されます。", "why": "調べ尽くすためのエージェントが、中身ごと公開されたよ。" },
+   "en": { "title": "Introducing DR Tulu 2: an open deep research agent", "summary": "Ai2 released DR Tulu 2, an open deep research agent, and DR-Anything, the framework that builds its simulated training environments. With 4B parameters, DR-Tulu2-4B sets a new state of the art among open deep research agents on 9 of 10 benchmarks.", "why": "You chase every source, and here is an open agent built to do the same." }
   },
   "water-pioneer": {
-   "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-   "source": "GitHub Changelog",
-   "published": "2026-11-30",
-   "ja": { "title": "Copilot から Claude Opus 4.8 (fast) が外れた", "summary": "GitHub は11月30日、Claude Opus 4.8 (fast) を Copilot のすべての機能で廃止しました。Anthropic がこのモデルの提供を終えると決めたことを受けたものです。モデル選択には出なくなり、代わりに最新の Claude Opus モデルが勧められています。", "why": "乗り換えどきだよ。次の相棒の人柄、確かめてみて。" },
-   "en": { "title": "Claude Opus 4.8 (fast) deprecated in GitHub Copilot on November 30, 2026", "summary": "GitHub deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences, following Anthropic's decision to end access to the model. It is no longer in the Copilot model picker, and the suggested alternative is the latest Claude Opus model.", "why": "You switch models by feel, and this one just left the picker." }
-  },
-  "water-steady": {
    "url": "https://support.claude.com/en/articles/12138966-release-notes",
    "source": "Anthropic（Claude リリースノート）",
+   "published": "2026-12-01",
+   "ja": { "title": "Claude for Apple Watch：腕時計から声で話せる", "summary": "Apple Watch から Claude と音声で会話できるようになりました。Free から Enterprise まで、すべてのプランで使えます。Enterprise プランでは、はじめはオフになっています。", "why": "声で話すと人柄がよく分かる。きみなら話してみたいよね。" },
+   "en": { "title": "Claude for Apple Watch: voice conversations from your wrist", "summary": "You can now have voice conversations with Claude from your Apple Watch. Claude for Apple Watch is available on all plans, and it is off by default on Enterprise plans.", "why": "You choose models by personality, and a voice chat lets you hear it." }
+  },
+  "water-steady": {
+   "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+   "source": "AWS News Blog",
    "published": "2026-11-30",
-   "ja": { "title": "Claude：ひと続きの仕事を、1つの会話で任せられる", "summary": "Claude の新しいプロジェクトが、Team・Enterprise プランでベータになりました。関連するひと続きの仕事を、1つの会話のなかで Claude に渡せます。オーナーが組織の設定でオンにします。", "why": "チャットを分けずに、同じ会話で続けられる。きみ向きだね。" },
-   "en": { "title": "Claude projects (beta): hand over related work in one conversation", "summary": "The new version of projects is now in beta on Team and Enterprise plans. Users can hand Claude a stream of related work in one conversation, and an owner turns it on in Organization settings.", "why": "You stay in one long conversation, and now related work can stay there too." }
+   "ja": { "title": "Kiro：覚えたことが、どの端末にもついてくる", "summary": "AWS は、Kiro の記憶がクライアントや端末をまたいで引き継がれるようになったと発表しました。別のパソコン・ブラウザ・スマートフォン・Kiro Crew のどこで続きを始めても、次の仕事は Kiro がすでに覚えたことから始まります。", "why": "場所を変えても話が続く。長く付き合うきみにうれしいね。" },
+   "en": { "title": "Kiro memories now follow you across clients and devices", "summary": "AWS announced that Kiro memories now follow you across clients and devices. Your next task starts from what Kiro already learned, whether you pick it up on another machine, in your browser, on your phone, or in Kiro Crew.", "why": "You stick with one partner, and now it remembers you wherever you go." }
   },
   "water-flex": {
-   "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-   "source": "GitHub Changelog",
-   "published": "2026-11-30",
-   "ja": { "title": "JetBrains の Copilot：決まった時間に動く自動タスク", "summary": "JetBrains 向け GitHub Copilot に、自動タスクを作って定期的に動かせる Automation がプレビューで加わりました。同じ更新で、選べるモデルと変更レビューの範囲も広がっています。JetBrains IDE 2025.2 のサポートは終わりました。", "why": "決めた時間に勝手に動いてくれる。任せ上手のきみにぴったり。" },
-   "en": { "title": "Copilot for JetBrains adds scheduled automated tasks (Preview)", "summary": "In Copilot for JetBrains, you can now create automated tasks and run them on a regular schedule, in Preview. The same update brings more model options and expanded change review, and ends support for JetBrains IDEs 2025.2.", "why": "You like to hand work off, and now it can run on a schedule." }
+   "url": "https://code.claude.com/docs/en/changelog",
+   "source": "Anthropic（Claude Code 変更履歴）",
+   "published": "2026-12-01",
+   "ja": { "title": "Web 版 Claude Code：予約タスクを1回だけ・cron で動かせる", "summary": "Web 版 Claude Code の予約タスクを作る画面で、頻度に「One-time」と「Custom」を選べるようになりました。クラウドの Claude Code のタスクを、1回だけ、または cron の予定で動かせます。", "why": "頼んでおけば決めた時刻に動く。任せ上手のきみにぴったり。" },
+   "en": { "title": "Claude Code on the web: scheduled tasks can run once or on a cron schedule", "summary": "Claude Code on the web added One-time and Custom to the frequency menu in the New scheduled task dialog. A cloud Claude Code task can now run once or on a cron schedule.", "why": "You like to hand work off, and now you can pick exactly when it runs." }
   }
  }
 }
