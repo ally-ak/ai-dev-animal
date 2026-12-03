@@ -1,89 +1,185 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "items": {
   "fire-pioneer": {
-   "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
-   "source": "AWS News Blog",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+   "source": "OpenAI",
    "published": "2026-12-01",
-   "ja": { "title": "Amazon Ergo：重みが公開された新モデルが一般提供に", "summary": "AWS が re:Invent で、ソフトウェア開発とエージェント向けの、重みが公開されたモデル Amazon Ergo の一般提供を発表しました。Amazon Bedrock では毎秒400トークン超を出力し、料金は100万トークンあたり入力1ドル・出力3ドルです。", "why": "出たばかりの新モデル。きみなら今日のうちに試すよね。" },
-   "en": { "title": "Amazon Ergo, a new open weight model, is generally available on Bedrock", "summary": "At re:Invent, AWS announced Amazon Ergo, an open weight model for software engineering and agentic workflows, now generally available. On Amazon Bedrock it generates over 400 output tokens per second at $1 per million input tokens and $3 per million output tokens.", "why": "A brand-new model just went live, and you'll want to try it today." }
+   "ja": {
+    "title": "Bedrock で OpenAI のエージェントが公開プレビューに",
+    "summary": "Amazon Bedrock Managed Agents for OpenAI が公開プレビューになりました。サイバー向けの GPT‑6 Cyber も、条件を満たす AWS の顧客から Bedrock で使えます。",
+    "why": "出たその日に触れる新しい入口、あなたなら今日試すはず。"
+   },
+   "en": {
+    "title": "OpenAI and AWS: Bedrock Managed Agents for OpenAI enters public preview",
+    "summary": "Amazon Bedrock Managed Agents for OpenAI is now in public preview. GPT‑6 Cyber is also available on Bedrock to eligible AWS customers, with GPT‑6.2 Cyber listed as coming soon.",
+    "why": "A brand-new door opened today, and you'll want to walk through it first."
+   }
   },
   "fire-steady": {
    "url": "https://code.claude.com/docs/en/changelog",
-   "source": "Anthropic（Claude Code 変更履歴）",
-   "published": "2026-12-01",
-   "ja": { "title": "Claude Code：/model に検索、/config に自動圧縮", "summary": "Claude Code 2.1.334 で、モデルが25個を超えると /model に検索ボックスが出るようになりました。/config には自動圧縮のウィンドウの大きさを見て変えられる行が加わり、/code-review はフォルダごとの REVIEW.md にも従います。", "why": "設定を育てるきみに、さわれる項目がまた増えたよ。" },
-   "en": { "title": "Claude Code 2.1.334: search in /model and an auto-compact row in /config", "summary": "Claude Code 2.1.334 adds a search box to /model when the list has more than 25 models. It also adds an Auto-compact window row to /config and folder-level REVIEW.md support in /code-review.", "why": "You keep tuning your setup, and here are a few more knobs to turn." }
+   "source": "Claude Code changelog",
+   "published": "2026-11-25",
+   "ja": {
+    "title": "Claude Code 2.1.332：MCP サーバーのスキルと新しいフック",
+    "summary": "MCP サーバーが持つスキルを使えるようになりました（ベータ）。スキルやコマンドの中のシェル実行を読み込み時に止められる PreSkillShellCommand フックも加わりました。",
+    "why": "設定とフックを育てるあなたに、手札がまた一枚増えます。"
+   },
+   "en": {
+    "title": "Claude Code 2.1.332: skills from MCP servers and a new hook",
+    "summary": "Skills from MCP servers are now available in beta, shown as server:skill in the slash menu. A new PreSkillShellCommand hook can refuse a skill's inline shell commands as it loads.",
+    "why": "One more lever for the setup you keep sharpening."
+   }
   },
   "fire-flex": {
-   "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
-   "source": "AWS News Blog",
-   "published": "2026-12-01",
-   "ja": { "title": "Bedrock のスマートルーティング：依頼ごとにモデルを選ぶ", "summary": "Amazon Bedrock に、対応する Anthropic または OpenAI のモデル群のなかで、依頼の複雑さとモデルの強みに応じて依頼ごとにモデルを選ぶスマートルーティングが加わりました。切り替える前に、本番の通信に対してシャドーモードで振り分けを確かめられます。", "why": "難しい所は強いモデル、定型は安いモデル。きみの使い分けだね。" },
-   "en": { "title": "Smart routing in Amazon Bedrock selects a model for each request", "summary": "Within supported Anthropic or OpenAI model families, new smart routing in Bedrock selects a model for each request based on complexity and model strengths. Teams can first run the router in shadow mode against production traffic before switching over.", "why": "You mix strong and cheap models, and this router does the picking per request." }
+   "url": "https://huggingface.co/blog/training-swarms",
+   "source": "Hugging Face",
+   "published": "2026-11-26",
+   "ja": {
+    "title": "複数エージェントを作って、鍛えて、測る手引き",
+    "summary": "4体のエージェントが1つの小さなモデル（Qwen3-0.6B）を共有し、協力して解くよう学習させる手順です。成功率は6.6%から82.3%に上がり、H200 2枚で約5時間・約50ドルと書かれています。",
+    "why": "エージェントを並べて動かすあなたに、鍛え方まで見せてくれます。"
+   },
+   "en": {
+    "title": "Swarms, Flocks, Gangs: build, train, and evaluate multi-agent systems",
+    "summary": "Four agents share one Qwen3-0.6B policy and learn to cooperate. Training success rose from 6.6% to 82.3%, and the walkthrough takes about five hours on two H200s for roughly $50.",
+    "why": "You run agents side by side; here's how to train them together."
+   }
   },
   "earth-pioneer": {
-   "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
-   "source": "AWS News Blog",
-   "published": "2026-12-01",
-   "ja": { "title": "AWS Continuum：AIの修正は「仮説」として確かめてから出す", "summary": "AWS は、セキュリティのサービス AWS Continuum が、モデルの作った修正を「確かめるべき仮説」として扱うと説明しました。隔離したサンドボックスで実際に攻撃を試してパッチが効くかを検証し、その証拠を付けたプルリクエストとして届けます。", "why": "「直しました」を信じずに試す。きみと同じ疑い方だね。" },
-   "en": { "title": "AWS Continuum treats model-generated fixes as hypotheses to verify", "summary": "AWS says Continuum treats its model-generated fixes as hypotheses to verify before anyone acts on them. It checks a patch by attempting the exploit in an isolated sandbox, then delivers it as a pull request with exploitability proof attached.", "why": "You never take \"fixed\" on faith, and this service doesn't either." }
+   "url": "https://huggingface.co/blog/agentic-evals",
+   "source": "Hugging Face",
+   "published": "2026-11-23",
+   "ja": {
+    "title": "エージェントの評価を作り、保ち続けるには",
+    "summary": "Terminal-Bench の課題を作り替えて、エージェント向けの評価を組み立てた記録です。作り替えた課題は24回中11回だけ通り、評価そのものの直し方まで書かれています。",
+    "why": "「できました」を信じないあなたの、確かめ方の教科書です。"
+   },
+   "en": {
+    "title": "How to build and maintain an agentic evaluation",
+    "summary": "The authors adapt a Terminal-Bench task into a new agent evaluation and walk through keeping it honest. The adapted setup passed 11 of 24 rollouts.",
+    "why": "You don't trust \"done\" without proof; this shows how to measure it."
+   }
   },
   "earth-steady": {
-   "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
-   "source": "AWS News Blog",
-   "published": "2026-12-01",
-   "ja": { "title": "CloudWatch Omni：新しいエージェントを出す前に合否を出す", "summary": "Amazon CloudWatch Omni の agent experiments は、エージェントの新しい版を手元のデータセットで試し、テストケースごとに自分の評価器で採点します。リリースの前に合格か不合格かを出すので、品質の後退をお客さんに届く前に見つけられます。", "why": "出す前に合否を出す関門。テストを厚くするきみ向きだよ。" },
-   "en": { "title": "Agent experiments in CloudWatch Omni give a pass or fail verdict before release", "summary": "Agent experiments in Amazon CloudWatch Omni test a new agent version against your datasets and score each test case with your evaluators. They give a pass or fail verdict before release, so quality regressions are caught before they reach customers.", "why": "You like a gate before every release, and this adds one for agents." }
+   "url": "https://code.claude.com/docs/en/changelog",
+   "source": "Claude Code changelog",
+   "published": "2026-11-30",
+   "ja": {
+    "title": "Claude Code：/code-review が REVIEW.md に従う",
+    "summary": "手元の /code-review が、既定ブランチにある REVIEW.md の決まりに沿ってレビューするようになりました。チームのレビュー基準をファイルで渡せます。",
+    "why": "レビューの基準を書いて残すあなたに、ぴったりの一手です。"
+   },
+   "en": {
+    "title": "Claude Code 2.1.333: /code-review now follows REVIEW.md",
+    "summary": "Local /code-review runs now follow the root REVIEW.md on the repository's default branch. Teams can hand their review rules to Claude as a file.",
+    "why": "You write review rules down; now the reviewer reads them."
+   }
   },
   "earth-flex": {
-   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
    "source": "Hugging Face",
-   "published": "2026-11-30",
-   "ja": { "title": "Hugging Face：公開モデルと非公開モデルを数字で比べた報告", "summary": "Hugging Face が2026年秋のオープンソースの状況をまとめました。同じ条件で比べる DeepSWE の9月の順位表では、GLM-5.3 が課題の69%、Fable 5 が70%を解き、1課題の費用は3.99ドルと13.41ドルです。", "why": "同じ条件で並べた数字。突き合わせ好きのきみの材料になるよ。" },
-   "en": { "title": "State of Open Source on Hugging Face: Fall 2026", "summary": "Hugging Face published its Fall 2026 look at open source AI. On DeepSWE's September leaderboard, which uses the same harness across models, GLM-5.3 and Kimi K3 both resolve 69% of tasks versus Fable 5's 70%, at $3.99 per task for GLM-5.3 against $13.41.", "why": "You like answers side by side, and this lines the models up on one harness." }
+   "published": "2026-12-02",
+   "ja": {
+    "title": "EVA-Bench が9言語に：英語の点数では見えない差",
+    "summary": "音声エージェントの評価を日本語を含む9言語に広げ、6つの仕組みを比べました。正確さは平均で英語より17ポイント低く、日本語は35ポイント低いと報告されています。",
+    "why": "英語の点数だけで決めないあなたに、比べる材料が増えました。"
+   },
+   "en": {
+    "title": "EVA-Bench goes multilingual: what English scores don't tell you",
+    "summary": "ServiceNow extends its voice-agent benchmark to nine languages and compares six systems. Accuracy pass@1 averages 17 points below English, and Japanese trails by 35 points.",
+    "why": "You compare before you trust; English-only scores just got a reality check."
+   }
   },
   "air-pioneer": {
-   "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
-   "source": "AWS News Blog",
-   "published": "2026-11-30",
-   "ja": { "title": "新しい AWS Amplify：コードから公開URLまで1分かからない", "summary": "AWS が新しい AWS Amplify を発表しました。ホスティング・データベース・認証が1か所にまとまり、アプリをコードから公開URLまで1分かからずに出せます。Basic プランは月0ドルで、期限はありません。", "why": "思いついたら1分で公開URL。きみの試作がもっと速くなるよ。" },
-   "en": { "title": "The new AWS Amplify takes an app from code to a live URL in under a minute", "summary": "AWS announced the new AWS Amplify, which puts managed hosting, database, and auth in one place and takes an app from code to a live URL in under a minute. The Basic plan is $0 per month with no time limit.", "why": "You build the moment an idea lands, and this gets it live in a minute." }
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "source": "Hugging Face (Ai2)",
+   "published": "2026-12-02",
+   "ja": {
+    "title": "MolmoWeb 2：画面を見てブラウザを操る公開モデル",
+    "summary": "Ai2 が、画面を見てウェブを操作するエージェントのモデルを4B〜27Bの3サイズで公開しました。重みと学習データ、コードも出ています。",
+    "why": "ブラウザを動かす試作が、手元の公開モデルで始められます。"
+   },
+   "en": {
+    "title": "MolmoWeb 2: open visual web agents that browse by sight",
+    "summary": "Ai2 released MolmoWeb 2 in three sizes from 4B to 27B, with weights, training data, and code. The 27B model completes 46.0% of complex browsing tasks on Odysseys.",
+    "why": "Your next browser-driving prototype can start from open weights."
+   }
   },
   "air-steady": {
-   "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
-   "source": "AWS News Blog",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "source": "Hugging Face (IBM Research)",
    "published": "2026-12-01",
-   "ja": { "title": "AWS Greenlight：エージェントにしてよいことを先に決める", "summary": "AWS が、プレビューの AWS Greenlight を発表しました。会社の方針や手順を、エージェントにできることを決める確定的なルールに変え、ルールの抜けや食い違いを見つけます。承認したルールは、エージェントの外側で守らせます。", "why": "動かす前にルールを詰めて、抜けをつぶす。きみの順番だね。" },
-   "en": { "title": "AWS Greenlight (preview) turns policies into rules for what agents can do", "summary": "AWS Greenlight, now in preview, turns customers' policies and procedures into deterministic rules that govern what agents can do, and identifies gaps and conflicts in those rules. Once approved, the rules are enforced outside the agent.", "why": "You settle the plan before the work starts, and this settles the rules first." }
+   "ja": {
+    "title": "モデルを変えず、設定だけでエージェントを伸ばす",
+    "summary": "IBM が、同じモデルのまま設定の見直しだけでエージェントの成功率を19%から52.8%に上げた記録です。効いた設定は3か所に絞って書かれています。",
+    "why": "作る前に仕組みを詰めるあなたに、削り方の実例です。"
+   },
+   "en": {
+    "title": "Harness engineering through configuration: what VAKRA taught CUGA",
+    "summary": "IBM raised its agent's multihop success from 19% to 52.8% without changing the model, only its configuration. The post names the three settings that mattered.",
+    "why": "You fix the design before the code; this proves it pays."
+   }
   },
   "air-flex": {
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "source": "Ai2（Hugging Face ブログ）",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "source": "Google DeepMind",
    "published": "2026-12-01",
-   "ja": { "title": "DR Tulu 2：40億パラメータの公開の調査エージェント", "summary": "Ai2 が、公開のディープリサーチ用エージェント DR Tulu 2 を発表しました。40億パラメータの DR-Tulu2-4B は、10のベンチマークのうち9つで、公開の調査エージェントとして最高の成績です。モデルの重みと、訓練用の環境を作る DR-Anything も公開されます。", "why": "調べ尽くすためのエージェントが、中身ごと公開されたよ。" },
-   "en": { "title": "Introducing DR Tulu 2: an open deep research agent", "summary": "Ai2 released DR Tulu 2, an open deep research agent, and DR-Anything, the framework that builds its simulated training environments. With 4B parameters, DR-Tulu2-4B sets a new state of the art among open deep research agents on 9 of 10 benchmarks.", "why": "You chase every source, and here is an open agent built to do the same." }
+   "ja": {
+    "title": "Antigravity に、論文の引用を確かめるスキル",
+    "summary": "Google Antigravity に、データ整理・引用チェック・論文探しのスキルが加わりました。引用チェックは969件の参考文献で精度90.2%と報告されています。",
+    "why": "出典まで辿るあなたに、引用の確かめ役が増えました。"
+   },
+   "en": {
+    "title": "Google Antigravity adds skills to curate data and verify citations",
+    "summary": "New Dataset Curator, Citation Checker, and Paper Finder skills are available on Google Antigravity. The Citation Checker reports 90.2% precision across 969 references.",
+    "why": "You chase every source; now an agent checks the citations too."
+   }
   },
   "water-pioneer": {
-   "url": "https://support.claude.com/en/articles/12138966-release-notes",
-   "source": "Anthropic（Claude リリースノート）",
-   "published": "2026-12-01",
-   "ja": { "title": "Claude for Apple Watch：腕時計から声で話せる", "summary": "Apple Watch から Claude と音声で会話できるようになりました。Free から Enterprise まで、すべてのプランで使えます。Enterprise プランでは、はじめはオフになっています。", "why": "声で話すと人柄がよく分かる。きみなら話してみたいよね。" },
-   "en": { "title": "Claude for Apple Watch: voice conversations from your wrist", "summary": "You can now have voice conversations with Claude from your Apple Watch. Claude for Apple Watch is available on all plans, and it is off by default on Enterprise plans.", "why": "You choose models by personality, and a voice chat lets you hear it." }
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "source": "Google",
+   "published": "2026-12-02",
+   "ja": {
+    "title": "Gemini 4 Live：話し始めるまでが3倍以上速く",
+    "summary": "声で話す Gemini 4 Live が登場し、最初の声が出るまでの時間が前のモデルの3分の1以下になりました。AI Studio と Live API には2,000を超える声が用意されています。",
+    "why": "話し方で相手を選ぶあなたに、新しい声の候補です。"
+   },
+   "en": {
+    "title": "Gemini 4 Live: over 3x faster to first audio",
+    "summary": "Gemini 4 Live cuts time to first audio by over 3x versus Gemini 3.8 Live. Google AI Studio and the Live API offer more than 2,000 preset voices.",
+    "why": "You pick models by how they talk; here's a new voice to meet."
+   }
   },
   "water-steady": {
-   "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
-   "source": "AWS News Blog",
+   "url": "https://support.claude.com/en/articles/12138966-release-notes",
+   "source": "Claude Help Center",
    "published": "2026-11-30",
-   "ja": { "title": "Kiro：覚えたことが、どの端末にもついてくる", "summary": "AWS は、Kiro の記憶がクライアントや端末をまたいで引き継がれるようになったと発表しました。別のパソコン・ブラウザ・スマートフォン・Kiro Crew のどこで続きを始めても、次の仕事は Kiro がすでに覚えたことから始まります。", "why": "場所を変えても話が続く。長く付き合うきみにうれしいね。" },
-   "en": { "title": "Kiro memories now follow you across clients and devices", "summary": "AWS announced that Kiro memories now follow you across clients and devices. Your next task starts from what Kiro already learned, whether you pick it up on another machine, in your browser, on your phone, or in Kiro Crew.", "why": "You stick with one partner, and now it remembers you wherever you go." }
+   "ja": {
+    "title": "Claude の新しいプロジェクトが Team などでベータに",
+    "summary": "新しい版のプロジェクトが Team・Enterprise プランでベータになりました。組織のオーナーが設定で有効にでき、対象の Team 組織では12月9日から順に自動で有効になります。",
+    "why": "同じ文脈で長く続けたいあなたの、置き場所が新しくなります。"
+   },
+   "en": {
+    "title": "New Claude Projects in beta for Team and Enterprise",
+    "summary": "The new version of Projects is in beta on Team and Enterprise plans, enabled by an owner in Organization settings. Eligible Team organizations start getting it by default from December 9.",
+    "why": "You keep long conversations going; this is a new home for that context."
+   }
   },
   "water-flex": {
-   "url": "https://code.claude.com/docs/en/changelog",
-   "source": "Anthropic（Claude Code 変更履歴）",
-   "published": "2026-12-01",
-   "ja": { "title": "Web 版 Claude Code：予約タスクを1回だけ・cron で動かせる", "summary": "Web 版 Claude Code の予約タスクを作る画面で、頻度に「One-time」と「Custom」を選べるようになりました。クラウドの Claude Code のタスクを、1回だけ、または cron の予定で動かせます。", "why": "頼んでおけば決めた時刻に動く。任せ上手のきみにぴったり。" },
-   "en": { "title": "Claude Code on the web: scheduled tasks can run once or on a cron schedule", "summary": "Claude Code on the web added One-time and Custom to the frequency menu in the New scheduled task dialog. A cloud Claude Code task can now run once or on a cron schedule.", "why": "You like to hand work off, and now you can pick exactly when it runs." }
+   "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+   "source": "GitHub Changelog",
+   "published": "2026-11-30",
+   "ja": {
+    "title": "JetBrains の Copilot に、決まった時間に動く自動タスク",
+    "summary": "JetBrains 向け GitHub Copilot に、作業を決まった周期で動かす Automation（プレビュー）が入りました。JetBrains の MCP サーバー連携も一般提供になりました。",
+    "why": "任せて放っておきたいあなたに、予約で動く相棒です。"
+   },
+   "en": {
+    "title": "GitHub Copilot for JetBrains adds scheduled Automation",
+    "summary": "Automation (Preview) lets you create tasks that run on a regular schedule in GitHub Copilot for JetBrains. The built-in JetBrains MCP server integration is now generally available.",
+    "why": "You like to hand work off; now it can run on a schedule."
+   }
   }
  }
 }
