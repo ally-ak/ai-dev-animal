@@ -1,89 +1,185 @@
 {
- "date": "2026-12-10",
- "items": {
-  "fire-pioneer": {
-   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-   "source": "Google Research",
-   "published": "2026-12-03",
-   "ja": { "title": "MedGemma 2：医療向けの公開モデルが新しくなった", "summary": "Gemma 4 をもとにした医療向けの公開モデルで、26B の MoE 版と E4B 版があり、医療の道具呼び出しに対応しました。MedAgentBench では Gemma 4 より正答率が相対で6%（26B）と9%（E4B）上がったとしています。", "why": "出たばかりの公開モデル、きみならもう落として動かしてるよね。" },
-   "en": { "title": "MedGemma 2: Google's new open model for health AI developers", "summary": "Built on Gemma 4, MedGemma 2 ships as a 26B MoE and an E4B model with native medical tool calling. On MedAgentBench it improves relative accuracy over Gemma 4 by 6% (26B) and 9% (E4B).", "why": "A fresh open model drop — you've probably pulled it already." }
-  },
-  "fire-steady": {
-   "url": "https://code.claude.com/docs/en/changelog",
-   "source": "Claude Code changelog",
-   "published": "2026-12-08",
-   "ja": { "title": "Claude Code 2.1.340：管理者が思考の深さを固定できる", "summary": "管理用の設定に lockedEffortLevel が加わり、管理者が effort の段階を固定できるようになりました。編集を自動で受け入れるモードでも、mv の前には毎回確認するよう変わっています。", "why": "設定ファイルを育てるきみには、固定できる項目が増えるのは嬉しいはず。" },
-   "en": { "title": "Claude Code 2.1.340: admins can lock the effort level", "summary": "Managed settings gain lockedEffortLevel so admins can pin the effort level. Accept-edits mode now asks before every mv command.", "why": "One more knob for the settings file you keep tuning." }
-  },
-  "fire-flex": {
-   "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
-   "source": "Google for Developers",
-   "published": "2026-12-09",
-   "ja": { "title": "ADK for Kotlin 2.0：グラフで組むエージェント", "summary": "Kotlin の DSL でエージェントの流れをグラフとして組めるようになり、双方向のライブ配信にも対応しました。Claude・OpenAI・Spring AI 向けのアダプタが公式に入り、ノードごとに再試行を決められます。", "why": "複数のモデルを1つの流れに並べたいきみに、ちょうどいい道具だよ。" },
-   "en": { "title": "ADK for Kotlin 2.0: graph-based workflows for JVM agents", "summary": "ADK for Kotlin 2.0 adds graph-based workflow orchestration with a Kotlin DSL and bidirectional live streaming. It ships first-party Claude, OpenAI and Spring AI adapters, with per-node retry settings.", "why": "Wire several models into one graph — your favorite move." }
-  },
-  "earth-pioneer": {
-   "url": "https://huggingface.co/blog/recall-eval",
-   "source": "Hugging Face",
-   "published": "2026-12-09",
-   "ja": { "title": "エージェントの記憶は答えを探せるか：recall-eval", "summary": "コーディングエージェントとチャットの記録から作った676問のデータセットです。コーディングの記録では、BM25 の上位30件に答えが入らない問いが19〜33%あったと報告しています。", "why": "「覚えてるはず」を疑うきみに、確かめるための物差しだよ。" },
-   "en": { "title": "recall-eval: can your agent's memory find the answer?", "summary": "recall-eval has 676 questions built from coding-agent and chat transcripts. On coding-agent transcripts, BM25's top 30 messages miss the answer for 19% to 33% of questions.", "why": "You doubt 'it remembers' — here's a way to check." }
-  },
-  "earth-steady": {
-   "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-09",
-   "ja": { "title": "Copilot のコードレビューを重要度で絞れる", "summary": "リポジトリの設定で「すべて」「中と高」「高だけ」から、Copilot のレビューコメントの出し方を選べるようになりました。Pro・Pro+・Max・Business・Enterprise で一般提供されています。", "why": "レビューを厚くしても埋もれない。きみの CI 運用にちょうどいい。" },
-   "en": { "title": "Filter Copilot code review comments by severity", "summary": "A repository setting now lets Copilot code review show all comments, medium and high, or high only. It is generally available for Copilot Pro, Pro+, Max, Business and Enterprise.", "why": "Keep reviews thorough without drowning in noise." }
-  },
-  "earth-flex": {
-   "url": "https://huggingface.co/blog/harness-adapters-for-all",
-   "source": "Hugging Face",
-   "published": "2026-12-07",
-   "ja": { "title": "道具ごとに学習させたアダプタで成績を比べる", "summary": "Inkling 2 Mini に、使う実行環境ごとのアダプタを6つ学習させた記事です。Terminal-Bench 2.1 の89問で、Pi 用アダプタは3回中1回以上解けた割合が70.8%で、元のモデルは56.2%でした。", "why": "条件をそろえて数字で比べる話、きみは好きでしょう。" },
-   "en": { "title": "Harness adapters: comparing per-harness fine-tunes", "summary": "Six Inkling 2 Mini adapters were trained for different agent harnesses. On 89 Terminal-Bench 2.1 tasks, the Pi adapter solved 70.8% in at least one of three tries, versus 56.2% for the base model.", "why": "A clean side-by-side benchmark — right up your alley." }
-  },
-  "air-pioneer": {
-   "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
-   "source": "Google for Developers",
-   "published": "2026-12-08",
-   "ja": { "title": "MedGemma 2 を手元の端末で動かす", "summary": "MedGemma 2 E4B が Google AI Edge に対応し、使うメモリは約4〜5GBです。変換済みのファイルが Hugging Face にあり、コマンド1行で試せる例が載っています。", "why": "端末の中で動く医療AI、すぐ何か試作したくなるでしょう。" },
-   "en": { "title": "MedGemma 2 runs on-device with Google AI Edge", "summary": "MedGemma 2 E4B now runs on Google AI Edge in about 4–5 GB of active RAM. Pre-converted checkpoints are on Hugging Face, with a one-line CLI example.", "why": "On-device health AI — perfect for a quick prototype." }
-  },
-  "air-steady": {
-   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-   "source": "Google Research",
-   "published": "2026-12-04",
-   "ja": { "title": "考える過程の見本なしで推論モデルを育てる", "summary": "強化学習と通常の教師あり学習の間を1つの値で切り替える「commitment tuning」という方法です。正解ラベルに20%の誤りがあっても、q=0.75 では成績の下がりが最大3%にとどまったとしています。", "why": "要るものだけで組み立てる考え方、きみの好みに合うはず。" },
-   "en": { "title": "Commitment tuning: reasoning models without annotated rationales", "summary": "Commitment tuning uses one parameter to interpolate between RLVR and SFT-style training. With 20% label noise, q=0.75 lost at most 3% in pass@1.", "why": "Doing more with less input — your kind of design." }
-  },
-  "air-flex": {
-   "url": "https://openai.com/index/how-we-measure-alignment/",
-   "source": "OpenAI",
-   "published": "2026-12-03",
-   "ja": { "title": "OpenAI がモデルの「整合」をどう測るかを公開", "summary": "固定の評価、学習中と運用中の監視、攻める側からの監査の3つで測っていると説明しています。評価で揺さぶりを見抜く傾向が強いモデルほど、実運用では警告をよく守ったと報告しています。", "why": "どう測ったかまで知りたいきみに、根拠の出し方の見本だよ。" },
-   "en": { "title": "How OpenAI measures alignment", "summary": "OpenAI describes three approaches: static evals, monitoring in training and deployment, and adversarial auditing. It reports that models with high metagaming rates respected warnings more often in production.", "why": "You want to know how it was measured — here it is." }
-  },
-  "water-pioneer": {
-   "url": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-07",
-   "ja": { "title": "Visual Studio の Copilot チャットが新しくなった", "summary": "新しい Copilot Chat が対象のアカウントで標準になり、指示ファイル・スキル・MCP サーバーをまとめて管理できるようになりました。Free と Student を含むすべてのプランで使えます。", "why": "相手の顔つきが変わったら、まず話してみたくなるでしょう。" },
-   "en": { "title": "A new Copilot Chat in Visual Studio", "summary": "A new Copilot Chat experience is now the default for eligible accounts, with instruction files, skills and MCP servers managed in one place. It is available on all Copilot plans, including Free and Student.", "why": "A new face for your AI partner — worth a chat." }
-  },
-  "water-steady": {
-   "url": "https://huggingface.co/blog/recall-eval",
-   "source": "Hugging Face",
-   "published": "2026-12-09",
-   "ja": { "title": "長い会話の記憶はどこまで当てになるか", "summary": "コーディングエージェントとチャットの記録から作った676問で、記憶の検索が答えを見つけられるかを測るデータセットです。コーディングの記録では、BM25 の上位30件に答えが入らない問いが19〜33%ありました。", "why": "同じAIと長く話すきみには、記憶の弱点を知っておく価値があるよ。" },
-   "en": { "title": "How reliable is memory in long conversations?", "summary": "recall-eval uses 676 questions from coding-agent and chat transcripts to test whether memory retrieval finds the answer. On coding transcripts, BM25's top 30 messages miss it for 19% to 33% of questions.", "why": "Long chats with one AI? Know where memory slips." }
-  },
-  "water-flex": {
-   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-   "source": "Hugging Face (IBM Research)",
-   "published": "2026-12-09",
-   "ja": { "title": "自分で起きて動き、報告するエージェント", "summary": "IBM の CUGA は、時刻・外部の変化・定期的な確認のどれかをきっかけにエージェントを起こします。外部の変化を拾うきっかけは42種類が用意されています。", "why": "任せておけば勝手に起きて報告してくれる。きみ向きだね。" },
-   "en": { "title": "CUGA: agents that wake up, act and report back", "summary": "IBM's CUGA starts agents on a schedule, on an external change, or on a tool poll. It ships 42 built-in triggers for external changes.", "why": "Hand it off and let it wake itself up — your style." }
+  "date": "2026-12-11",
+  "items": {
+    "fire-pioneer": {
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "published": "2026-12-04",
+      "ja": {
+        "title": "Qwen 4 公開、手元で動く 35B-A3B モデル",
+        "summary": "Qwen4-35B-A3B は総パラメータ約35B・1トークンあたり約3.8Bが動く構成で、100万トークンの文脈を持ちます。ライセンスは Apache-2.0 で、BF16・FP8・GGUF などのチェックポイントが公開されています。",
+        "why": "出たその日に手元で動かせる新モデル、きみなら今夜試すよね。"
+      },
+      "en": {
+        "title": "Qwen 4 arrives: a 35B-A3B model built to run on-device",
+        "summary": "Qwen4-35B-A3B has about 35B parameters with about 3.8B active per token and a 1M-token context window. It is Apache-2.0 licensed, with BF16, FP8 and GGUF checkpoints available.",
+        "why": "A new open model you can run locally today—you'll try it tonight."
+      }
+    },
+    "fire-steady": {
+      "url": "https://learn.chatgpt.com/docs/changelog",
+      "source": "OpenAI Codex changelog",
+      "published": "2026-12-09",
+      "ja": {
+        "title": "Codex CLI 0.175.0、スクリプトからクラウド実行",
+        "summary": "`codex exec --cloud` でスクリプトからクラウドのタスクを動かし、結果を JSON で流せるようになりました。`/diff` が作業ツリー全体の変更を表示し、プラグインの plugin.json にフックを書けるようになっています。",
+        "why": "スクリプトに組み込める口が増えたよ。きみの自動化がまた速くなる。"
+      },
+      "en": {
+        "title": "Codex CLI 0.175.0 runs Cloud tasks from scripts",
+        "summary": "`codex exec --cloud` now runs Cloud tasks from scripts and streams results as JSON. `/diff` shows changes across the whole worktree, and Agent Plugins can declare hooks in plugin.json.",
+        "why": "New script hooks mean your automation gets faster again."
+      }
+    },
+    "fire-flex": {
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "source": "GitHub Changelog",
+      "published": "2026-12-10",
+      "ja": {
+        "title": "Copilot がツール呼び出しをプログラムでまとめて実行",
+        "summary": "モデルが短い JavaScript を書き、ツール呼び出しのたびにモデルへ戻らずに続けて実行できるようになりました。Copilot CLI・Copilot アプリ・SDK でパブリックプレビュー、既定はオフで、権限確認やサンドボックスはそのまま効きます。",
+        "why": "往復が減ればエージェントはもっと速く回る。きみの並列運用に効くよ。"
+      },
+      "en": {
+        "title": "Programmatic tool calling comes to GitHub Copilot",
+        "summary": "The model can write a short JavaScript program that runs many tool calls without returning to the model after each one. It is in public preview, off by default, in Copilot CLI, the Copilot app and the SDK, with permissions and sandboxing still applied.",
+        "why": "Fewer round trips make your parallel agents run faster."
+      }
+    },
+    "earth-pioneer": {
+      "url": "https://openai.com/index/vulnerability-response-with-ai/",
+      "source": "OpenAI",
+      "published": "2026-12-08",
+      "ja": {
+        "title": "Codex で重大な脆弱性を発見し、連携して対応",
+        "summary": "Searchlight Cyber が Codex などを使い、Exchange Server と SharePoint Server が共有するソフトウェアの脆弱性を見つけました。OpenAI は Microsoft に共同で報告し、パッチまでの一時的な防御を Codex で設計・検証しています。",
+        "why": "AIが見つけたものを人がどう確かめたか。きみが一番気にする所だよ。"
+      },
+      "en": {
+        "title": "Codex helps find and contain a critical vulnerability",
+        "summary": "Searchlight Cyber used Codex to find a vulnerability in software shared by Exchange Server and SharePoint Server. OpenAI reported it jointly to Microsoft and used Codex to design and test temporary protections before a patch.",
+        "why": "You'll want to see how humans verified what the AI found."
+      }
+    },
+    "earth-steady": {
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+      "source": "GitHub Changelog",
+      "published": "2026-12-03",
+      "ja": {
+        "title": "Copilot コードレビューが依存関係の脆弱性とライセンスを検査",
+        "summary": "依存パッケージを追加・更新したプルリクエストで、GitHub Advisory Database に基づく脆弱性とライセンスの問題を指摘できるようになりました。パブリックプレビューで既定はオフ、Pro 以上のプランで使えます。",
+        "why": "レビューの網がもう一枚増えた。きみのCIがさらに厚くなるね。"
+      },
+      "en": {
+        "title": "Copilot code review adds dependency vulnerability and license scans",
+        "summary": "Copilot code review can now flag vulnerable or risky-licensed packages in the pull request that adds or updates them, using the GitHub Advisory Database. Both scans are in public preview and off by default.",
+        "why": "One more safety net for your reviews and CI."
+      }
+    },
+    "earth-flex": {
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face (ServiceNow-AI)",
+      "published": "2026-12-02",
+      "ja": {
+        "title": "EVA-Bench が多言語に、英語の点数だけでは見えない差",
+        "summary": "音声エージェントの評価 EVA-Bench が、213の業務シナリオを9言語で測れるようになりました。6つのシステムで、英語以外の合格率は平均で英語より17ポイント低い結果でした。",
+        "why": "英語の点数を鵜呑みにしない比べ方。きみの突き合わせ癖に刺さるはず。"
+      },
+      "en": {
+        "title": "EVA-Bench goes multilingual: what English scores hide",
+        "summary": "EVA-Multilingual covers all 213 enterprise scenarios in 9 languages. Across six voice-agent systems, pass@1 averaged 17 points below English.",
+        "why": "A benchmark that refuses to trust English-only scores—your kind of comparison."
+      }
+    },
+    "air-pioneer": {
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "source": "OpenAI",
+      "published": "2026-12-10",
+      "ja": {
+        "title": "AIで分子構造を再構成する、100課題のベンチマーク",
+        "summary": "Ligo Biosciences と作った CryoAnalysisBench（100課題）で、クライオ電顕データからの構造再構成を試しました。標準の Codex ハーネスで、インターネットも専用ツールも使わずに実行した例が示されています。",
+        "why": "コードの外まで作れるものが広がっていく。きみの試作欲がうずく話だよ。"
+      },
+      "en": {
+        "title": "Reconstructing molecular structures with AI",
+        "summary": "OpenAI built CryoAnalysisBench, a 100-task benchmark with Ligo Biosciences, for reconstructing structures from cryo-EM data. The examples ran in the standard Codex harness with no internet access or specialized tools.",
+        "why": "What you can build keeps expanding—this one will spark ideas."
+      }
+    },
+    "air-steady": {
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code changelog",
+      "published": "2026-12-10",
+      "ja": {
+        "title": "Claude Code 2.1.345、プランモードの使い方が賢く",
+        "summary": "Explore や Plan のエージェントを使うかどうかを Claude が判断し、やり方がはっきりしないときだけプランモードを勧めるようになりました。/workflows で失敗・停止したワークフローを再開できるようにもなっています。",
+        "why": "要るときだけプランを詰める。きみの削る設計にちょうどいい変化だよ。"
+      },
+      "en": {
+        "title": "Claude Code 2.1.345 makes plan mode more selective",
+        "summary": "Claude now decides whether to use Explore and Plan agents, and suggests plan mode only when the approach is unclear. Failed or stopped workflows can be resumed from /workflows.",
+        "why": "Planning only when it's needed fits your trim-first style."
+      }
+    },
+    "air-flex": {
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+      "source": "OpenAI",
+      "published": "2026-12-02",
+      "ja": {
+        "title": "最先端モデルの需要はどこで伸びているか",
+        "summary": "業務ユーザー1人あたりの最先端モデルへの週次リクエストは、4月20日から11月22日で3.5倍になり、全体の1.4倍を上回りました。19部門で、GDPval の向上と利用の伸びの相関は0.34でした。",
+        "why": "数字の出どころと測り方まで書いてある。きみなら元データまで追うよね。"
+      },
+      "en": {
+        "title": "The demand for frontier intelligence",
+        "summary": "Weekly frontier-model requests per active business user rose 3.5x from April 20 to November 22, versus 1.4x for all requests. Across 19 departments, GDPval gains correlated with usage growth at 0.34.",
+        "why": "Methods and numbers laid out—you'll trace them to the source."
+      }
+    },
+    "water-pioneer": {
+      "url": "https://learn.chatgpt.com/docs/changelog",
+      "source": "OpenAI Codex changelog",
+      "published": "2026-12-02",
+      "ja": {
+        "title": "Codex で GPT-5.6 Sol・Terra が引退へ",
+        "summary": "12月2日に GPT-5.6 Sol と Terra がモデル選択から外れ、12月23日からは該当スレッドで次に送ったときに自動で切り替わります。Sol は GPT-6.2 Sol に、Terra は GPT-6.1 Terra に置き換わります。",
+        "why": "慣れた相手が入れ替わる。きみなら新しい子の人柄を先に確かめたいはず。"
+      },
+      "en": {
+        "title": "Codex retires GPT-5.6 Sol and Terra",
+        "summary": "On December 2, GPT-5.6 Sol and Terra left the Codex model picker for most users. From December 23, affected threads switch to GPT-6.2 Sol and GPT-6.1 Terra on the next message.",
+        "why": "Your familiar models are changing—time to meet their successors."
+      }
+    },
+    "water-steady": {
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "source": "Anthropic (Claude blog)",
+      "published": "2026-12-10",
+      "ja": {
+        "title": "Claude Duet がリサーチプレビューを終了",
+        "summary": "Claude Duet は、メールやカレンダーを見ながら仕事を先回りして進めるエージェントで、1本の続く会話でやりとりできます。Claude アカウントの記憶やスキルを最初から使い、Pro・Max・Ultra・Team で使えるようになりました（EEA・英国・スイスを除く）。",
+        "why": "同じ相手と1本の会話で長く続けられる。きみの進め方にぴったりだよ。"
+      },
+      "en": {
+        "title": "Claude Duet leaves research preview",
+        "summary": "Claude Duet is a proactive work agent you message in one ongoing conversation, using the memory and skills already in your Claude account. It is now available on Pro, Max, Ultra and Team plans, except in the EEA, UK and Switzerland.",
+        "why": "One ongoing conversation with the same AI—just how you like to work."
+      }
+    },
+    "water-flex": {
+      "url": "https://claude.com/resources/articles/async-tools",
+      "source": "Anthropic (Claude blog)",
+      "published": "2026-12-09",
+      "ja": {
+        "title": "ツールの完了を待つ間も Claude が作業を続ける",
+        "summary": "非同期ツールが Messages API で一般提供になり、時間のかかるツール呼び出しの最中も Claude が別の作業を進められます。例として、20分のテスト実行中にリリースノートを書く使い方が紹介されています。",
+        "why": "待ち時間まで任せられる。きみの「おまかせ」がもう一段ラクになるよ。"
+      },
+      "en": {
+        "title": "Async tools keep Claude working while it waits",
+        "summary": "Async tools are generally available in the Messages API, so Claude can keep working while a long tool call runs. The example shows Claude writing release notes during a 20-minute test suite.",
+        "why": "Even the waiting time can be handed off now."
+      }
+    }
   }
- }
 }
