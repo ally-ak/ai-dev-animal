@@ -1,185 +1,89 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-10",
  "items": {
   "fire-pioneer": {
-   "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-04",
-   "ja": {
-    "title": "VS Code の Copilot がブラウザを直接操作（プレビュー）",
-    "summary": "VS Code v1.145〜v1.148 のまとめです。Copilot が既定の Chrome や Edge を直接操作する Browser Use と、チャットを別ウィンドウで開く機能がプレビューになりました。",
-    "why": "出たばかりのプレビュー、あなたなら今日オンにするはず。"
-   },
-   "en": {
-    "title": "Copilot in VS Code: Browser Use and chat windows arrive in preview",
-    "summary": "The November roundup covers VS Code v1.145 to v1.148. Browser Use, now in preview, lets Copilot interact directly with the default Chrome or Edge browser, and chats can open in separate windows.",
-    "why": "Fresh previews to switch on today, which is exactly your style."
-   }
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "source": "Google Research",
+   "published": "2026-12-03",
+   "ja": { "title": "MedGemma 2：医療向けの公開モデルが新しくなった", "summary": "Gemma 4 をもとにした医療向けの公開モデルで、26B の MoE 版と E4B 版があり、医療の道具呼び出しに対応しました。MedAgentBench では Gemma 4 より正答率が相対で6%（26B）と9%（E4B）上がったとしています。", "why": "出たばかりの公開モデル、きみならもう落として動かしてるよね。" },
+   "en": { "title": "MedGemma 2: Google's new open model for health AI developers", "summary": "Built on Gemma 4, MedGemma 2 ships as a 26B MoE and an E4B model with native medical tool calling. On MedAgentBench it improves relative accuracy over Gemma 4 by 6% (26B) and 9% (E4B).", "why": "A fresh open model drop — you've probably pulled it already." }
   },
   "fire-steady": {
    "url": "https://code.claude.com/docs/en/changelog",
    "source": "Claude Code changelog",
-   "published": "2026-12-03",
-   "ja": {
-    "title": "Claude Code 2.1.335：ターミナルからコネクタを追加",
-    "summary": "claude mcp add --web で、リモートの MCP サーバーを claude.ai のコネクタとしてターミナルから追加できるようになりました（有料プラン）。/access コマンドも加わっています。",
-    "why": "コマンド一行で道具を足せる、あなた好みの近道です。"
-   },
-   "en": {
-    "title": "Claude Code 2.1.335: add a claude.ai connector from your terminal",
-    "summary": "The new claude mcp add --web command adds a remote MCP server as a claude.ai connector from your terminal, on paid plans. The release also adds /access to view your account's verification programs.",
-    "why": "One more command for the setup you keep tuning."
-   }
+   "published": "2026-12-08",
+   "ja": { "title": "Claude Code 2.1.340：管理者が思考の深さを固定できる", "summary": "管理用の設定に lockedEffortLevel が加わり、管理者が effort の段階を固定できるようになりました。編集を自動で受け入れるモードでも、mv の前には毎回確認するよう変わっています。", "why": "設定ファイルを育てるきみには、固定できる項目が増えるのは嬉しいはず。" },
+   "en": { "title": "Claude Code 2.1.340: admins can lock the effort level", "summary": "Managed settings gain lockedEffortLevel so admins can pin the effort level. Accept-edits mode now asks before every mv command.", "why": "One more knob for the settings file you keep tuning." }
   },
   "fire-flex": {
-   "url": "https://developers.openai.com/codex/changelog/",
-   "source": "OpenAI Codex changelog",
-   "published": "2026-12-04",
-   "ja": {
-    "title": "Codex CLI 0.174.0：クラウドと手元の作業を並べて見る",
-    "summary": "codex --cloud でターミナルからクラウドのチャットを始められます。設定を有効にすると、幅の広いターミナルでクラウドと手元のタスクを会話の横に並べて表示できます。",
-    "why": "並べて走らせるあなたに、見渡せる画面ができました。"
-   },
-   "en": {
-    "title": "Codex CLI 0.174.0: cloud and local tasks side by side",
-    "summary": "codex --cloud starts a Cloud chat from the terminal, and codex resume --cloud reopens one. With features.tui_workspace enabled, Cloud and local tasks can dock beside the conversation on wide terminals.",
-    "why": "You run things in parallel; now you can watch them in one view."
-   }
+   "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+   "source": "Google for Developers",
+   "published": "2026-12-09",
+   "ja": { "title": "ADK for Kotlin 2.0：グラフで組むエージェント", "summary": "Kotlin の DSL でエージェントの流れをグラフとして組めるようになり、双方向のライブ配信にも対応しました。Claude・OpenAI・Spring AI 向けのアダプタが公式に入り、ノードごとに再試行を決められます。", "why": "複数のモデルを1つの流れに並べたいきみに、ちょうどいい道具だよ。" },
+   "en": { "title": "ADK for Kotlin 2.0: graph-based workflows for JVM agents", "summary": "ADK for Kotlin 2.0 adds graph-based workflow orchestration with a Kotlin DSL and bidirectional live streaming. It ships first-party Claude, OpenAI and Spring AI adapters, with per-node retry settings.", "why": "Wire several models into one graph — your favorite move." }
   },
   "earth-pioneer": {
-   "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
-   "source": "Google for Developers",
-   "published": "2026-12-03",
-   "ja": {
-    "title": "エージェントの暴走するトークン消費を見つける検出器",
-    "summary": "Gemini Enterprise Agent Platform の Token Misuse 検出器（非公開プレビュー）です。模擬の文書レビューで、暴走の検出率（再現率）が29%から76%に上がったと報告されています。",
-    "why": "「ちゃんと動いてる」を疑うあなたに、見張り役の話です。"
-   },
-   "en": {
-    "title": "Catch token misuse with Agent Anomaly Detection",
-    "summary": "The Token Misuse detector is in Private Preview on the Gemini Enterprise Agent Platform. On simulated document-review traffic, recall on runaway-token abuse rose from 29% to 76% and precision from 94% to 98%.",
-    "why": "You doubt that agents behave; here's something that watches them."
-   }
+   "url": "https://huggingface.co/blog/recall-eval",
+   "source": "Hugging Face",
+   "published": "2026-12-09",
+   "ja": { "title": "エージェントの記憶は答えを探せるか：recall-eval", "summary": "コーディングエージェントとチャットの記録から作った676問のデータセットです。コーディングの記録では、BM25 の上位30件に答えが入らない問いが19〜33%あったと報告しています。", "why": "「覚えてるはず」を疑うきみに、確かめるための物差しだよ。" },
+   "en": { "title": "recall-eval: can your agent's memory find the answer?", "summary": "recall-eval has 676 questions built from coding-agent and chat transcripts. On coding-agent transcripts, BM25's top 30 messages miss the answer for 19% to 33% of questions.", "why": "You doubt 'it remembers' — here's a way to check." }
   },
   "earth-steady": {
-   "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+   "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
    "source": "GitHub Changelog",
-   "published": "2026-12-03",
-   "ja": {
-    "title": "Copilot のコードレビューに依存関係の脆弱性とライセンスの検査",
-    "summary": "Copilot code review に、依存関係の脆弱性とライセンスの検査が公開プレビューで加わりました。どちらも既定ではオフで、設定の Copilot → Code review から有効にします。",
-    "why": "検査を厚くしたいあなたに、レビューの網がもう一枚です。"
-   },
-   "en": {
-    "title": "Copilot code review adds dependency vulnerability and license scans",
-    "summary": "Both scans are in public preview for Copilot Pro, Pro+, Max, Business, and Enterprise plans. They are off by default and add to the AI credits a review uses.",
-    "why": "You layer your checks; here's another one for every review."
-   }
+   "published": "2026-12-09",
+   "ja": { "title": "Copilot のコードレビューを重要度で絞れる", "summary": "リポジトリの設定で「すべて」「中と高」「高だけ」から、Copilot のレビューコメントの出し方を選べるようになりました。Pro・Pro+・Max・Business・Enterprise で一般提供されています。", "why": "レビューを厚くしても埋もれない。きみの CI 運用にちょうどいい。" },
+   "en": { "title": "Filter Copilot code review comments by severity", "summary": "A repository setting now lets Copilot code review show all comments, medium and high, or high only. It is generally available for Copilot Pro, Pro+, Max, Business and Enterprise.", "why": "Keep reviews thorough without drowning in noise." }
   },
   "earth-flex": {
-   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
    "source": "Hugging Face",
-   "published": "2026-11-28",
-   "ja": {
-    "title": "6つの公開モデルを Hub の上だけで比べたベンチマーク",
-    "summary": "Google の PLE の29課題で6つの公開モデルを比べた記録です。最高は Hy4 の0.349で、同じモデルでも動かす仕組みを変えると点数が変わることも示されています。",
-    "why": "突き合わせて確かめるあなたに、比べ方の注意点つきです。"
-   },
-   "en": {
-    "title": "Evaluating agents on the Hub: six open models, one benchmark",
-    "summary": "Six open models ran Google's PLE 29-task dev set with three attempts per task. Hy4 scored highest at 0.349, and GLM-5.3-Flash scored 0.273 with terminus-2 but 0.152 with Codex.",
-    "why": "You compare before trusting; this shows how the harness shifts the score."
-   }
+   "published": "2026-12-07",
+   "ja": { "title": "道具ごとに学習させたアダプタで成績を比べる", "summary": "Inkling 2 Mini に、使う実行環境ごとのアダプタを6つ学習させた記事です。Terminal-Bench 2.1 の89問で、Pi 用アダプタは3回中1回以上解けた割合が70.8%で、元のモデルは56.2%でした。", "why": "条件をそろえて数字で比べる話、きみは好きでしょう。" },
+   "en": { "title": "Harness adapters: comparing per-harness fine-tunes", "summary": "Six Inkling 2 Mini adapters were trained for different agent harnesses. On 89 Terminal-Bench 2.1 tasks, the Pi adapter solved 70.8% in at least one of three tries, versus 56.2% for the base model.", "why": "A clean side-by-side benchmark — right up your alley." }
   },
   "air-pioneer": {
-   "url": "https://huggingface.co/blog/allenai/molmo3",
-   "source": "Hugging Face (Ai2)",
-   "published": "2026-12-03",
-   "ja": {
-    "title": "Molmo 3：画像から奥行きや距離まで読む公開モデル",
-    "summary": "Ai2 が Molmo 3 の4Bと8Bを、重み・データ・学習コードつきで公開しました。距離を当てる評価で、8B は76.0%と報告されています。",
-    "why": "立体がわかるモデルで、あなたの試作の幅が広がります。"
-   },
-   "en": {
-    "title": "Molmo 3: an open vision-language model with 3D understanding",
-    "summary": "Ai2 released Molmo 3 4B and 8B with weights, data, and training code. On Distance-Eval, Molmo 3 8B scores 76.0%, against 58.3% for Gemini 4 Argon.",
-    "why": "A model that sees depth gives you new things to prototype."
-   }
+   "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+   "source": "Google for Developers",
+   "published": "2026-12-08",
+   "ja": { "title": "MedGemma 2 を手元の端末で動かす", "summary": "MedGemma 2 E4B が Google AI Edge に対応し、使うメモリは約4〜5GBです。変換済みのファイルが Hugging Face にあり、コマンド1行で試せる例が載っています。", "why": "端末の中で動く医療AI、すぐ何か試作したくなるでしょう。" },
+   "en": { "title": "MedGemma 2 runs on-device with Google AI Edge", "summary": "MedGemma 2 E4B now runs on Google AI Edge in about 4–5 GB of active RAM. Pre-converted checkpoints are on Hugging Face, with a one-line CLI example.", "why": "On-device health AI — perfect for a quick prototype." }
   },
   "air-steady": {
-   "url": "https://huggingface.co/blog/qwen4",
-   "source": "Hugging Face",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "source": "Google Research",
    "published": "2026-12-04",
-   "ja": {
-    "title": "Qwen 4：100万トークンの文脈を持つ公開モデル",
-    "summary": "Qwen4-35B-A3B が Apache-2.0 で公開されました。文脈は100万トークンで、1トークンあたりに動くパラメータは約38億と書かれています。",
-    "why": "先に全体を読ませたいあなたに、長い文脈の選択肢です。"
-   },
-   "en": {
-    "title": "Welcome Qwen 4: a 1M-token context window under Apache-2.0",
-    "summary": "Qwen4-35B-A3B has about 35B main parameters and about 3.8B active parameters per token. It is licensed under Apache-2.0 and has a 1M token context window.",
-    "why": "You plan with the whole picture; this one can hold it."
-   }
+   "ja": { "title": "考える過程の見本なしで推論モデルを育てる", "summary": "強化学習と通常の教師あり学習の間を1つの値で切り替える「commitment tuning」という方法です。正解ラベルに20%の誤りがあっても、q=0.75 では成績の下がりが最大3%にとどまったとしています。", "why": "要るものだけで組み立てる考え方、きみの好みに合うはず。" },
+   "en": { "title": "Commitment tuning: reasoning models without annotated rationales", "summary": "Commitment tuning uses one parameter to interpolate between RLVR and SFT-style training. With 20% label noise, q=0.75 lost at most 3% in pass@1.", "why": "Doing more with less input — your kind of design." }
   },
   "air-flex": {
-   "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
-   "source": "Google for Developers",
-   "published": "2026-12-07",
-   "ja": {
-    "title": "根拠の発言まで示す、AIエージェントの長期シミュレーション評価",
-    "summary": "Google Health Coach の本番コードを、時計だけ仮想に差し替えて動かす評価の紹介です。判定役は指摘のたびに、該当するメッセージとツール呼び出しを示す決まりです。",
-    "why": "根拠まで辿るあなたに、指摘に出典を付ける評価です。"
-   },
-   "en": {
-    "title": "Longitudinal simulations for evaluating AI health agents",
-    "summary": "The simulation runs the production Google Health Coach code with only the system clock swapped for a virtual one. Every finding from the judge must cite the exact message and tool call.",
-    "why": "You trace claims to their source; this judge has to as well."
-   }
+   "url": "https://openai.com/index/how-we-measure-alignment/",
+   "source": "OpenAI",
+   "published": "2026-12-03",
+   "ja": { "title": "OpenAI がモデルの「整合」をどう測るかを公開", "summary": "固定の評価、学習中と運用中の監視、攻める側からの監査の3つで測っていると説明しています。評価で揺さぶりを見抜く傾向が強いモデルほど、実運用では警告をよく守ったと報告しています。", "why": "どう測ったかまで知りたいきみに、根拠の出し方の見本だよ。" },
+   "en": { "title": "How OpenAI measures alignment", "summary": "OpenAI describes three approaches: static evals, monitoring in training and deployment, and adversarial auditing. It reports that models with high metagaming rates respected warnings more often in production.", "why": "You want to know how it was measured — here it is." }
   },
   "water-pioneer": {
-   "url": "https://code.claude.com/docs/en/changelog",
-   "source": "Claude Code changelog",
+   "url": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+   "source": "GitHub Changelog",
    "published": "2026-12-07",
-   "ja": {
-    "title": "Claude Code 2.1.339：Haiku 5.5 を選べる場所が増えた",
-    "summary": "Bedrock・Vertex・Foundry の /model に Haiku 5.5 が加わりました。Code Mode には Remote Control と /background、/fork も入っています。",
-    "why": "相手を選び直したいあなたに、選べる顔が一つ増えました。"
-   },
-   "en": {
-    "title": "Claude Code 2.1.339: Haiku 5.5 joins /model on more platforms",
-    "summary": "Haiku 5.5 was added to /model on Bedrock, Vertex and Foundry. The release also adds Remote Control, /background and /fork to Code Mode.",
-    "why": "You like switching partners; here's one more to pick from."
-   }
+   "ja": { "title": "Visual Studio の Copilot チャットが新しくなった", "summary": "新しい Copilot Chat が対象のアカウントで標準になり、指示ファイル・スキル・MCP サーバーをまとめて管理できるようになりました。Free と Student を含むすべてのプランで使えます。", "why": "相手の顔つきが変わったら、まず話してみたくなるでしょう。" },
+   "en": { "title": "A new Copilot Chat in Visual Studio", "summary": "A new Copilot Chat experience is now the default for eligible accounts, with instruction files, skills and MCP servers managed in one place. It is available on all Copilot plans, including Free and Student.", "why": "A new face for your AI partner — worth a chat." }
   },
   "water-steady": {
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "source": "Google",
-   "published": "2026-12-03",
-   "ja": {
-    "title": "Gemini API：会話の途中で指示や道具を変えられる",
-    "summary": "会話の途中でシステム指示やツールを変えても、プロンプトのキャッシュが保たれるようになりました。Interactions API のプレビューで、Gemini 4 の全モデルが対象です。",
-    "why": "同じ会話を続けたいあなたに、途中で方針を変える手段です。"
-   },
-   "en": {
-    "title": "Mid-conversation instructions arrive in the Gemini API",
-    "summary": "Developers can update system instructions or tools mid-conversation while keeping the prompt cache intact. It is in preview for all Gemini 4 models through the Interactions API.",
-    "why": "You stay in one long conversation; now you can steer it midway."
-   }
+   "url": "https://huggingface.co/blog/recall-eval",
+   "source": "Hugging Face",
+   "published": "2026-12-09",
+   "ja": { "title": "長い会話の記憶はどこまで当てになるか", "summary": "コーディングエージェントとチャットの記録から作った676問で、記憶の検索が答えを見つけられるかを測るデータセットです。コーディングの記録では、BM25 の上位30件に答えが入らない問いが19〜33%ありました。", "why": "同じAIと長く話すきみには、記憶の弱点を知っておく価値があるよ。" },
+   "en": { "title": "How reliable is memory in long conversations?", "summary": "recall-eval uses 676 questions from coding-agent and chat transcripts to test whether memory retrieval finds the answer. On coding transcripts, BM25's top 30 messages miss it for 19% to 33% of questions.", "why": "Long chats with one AI? Know where memory slips." }
   },
   "water-flex": {
-   "url": "https://code.claude.com/docs/en/changelog",
-   "source": "Claude Code changelog",
-   "published": "2026-12-04",
-   "ja": {
-    "title": "Claude Code 2.1.337：動いているスキルを裏に回せる",
-    "summary": "デスクトップ・クラウド・Remote Control のセッションで、実行中のスキルを「Run in background」で裏に回せるようになりました。サードパーティのプロバイダーでは使えません。",
-    "why": "任せたら手を離したいあなたに、ちょうどいいボタンです。"
-   },
-   "en": {
-    "title": "Claude Code 2.1.337: send a running skill to the background",
-    "summary": "A \"Run in background\" option was added for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers. You can also type /plugin install with a git address in the terminal.",
-    "why": "You hand work off and move on; this button does just that."
-   }
+   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "source": "Hugging Face (IBM Research)",
+   "published": "2026-12-09",
+   "ja": { "title": "自分で起きて動き、報告するエージェント", "summary": "IBM の CUGA は、時刻・外部の変化・定期的な確認のどれかをきっかけにエージェントを起こします。外部の変化を拾うきっかけは42種類が用意されています。", "why": "任せておけば勝手に起きて報告してくれる。きみ向きだね。" },
+   "en": { "title": "CUGA: agents that wake up, act and report back", "summary": "IBM's CUGA starts agents on a schedule, on an external change, or on a tool poll. It ships 42 built-in triggers for external changes.", "why": "Hand it off and let it wake itself up — your style." }
   }
  }
 }
