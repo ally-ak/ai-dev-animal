@@ -1,184 +1,184 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": {
     "fire-pioneer": {
-      "url": "https://huggingface.co/blog/qwen4",
-      "source": "Hugging Face",
-      "published": "2026-12-04",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "OpenAI",
+      "published": "2026-12-11",
       "ja": {
-        "title": "Qwen 4 公開、手元で動く 35B-A3B モデル",
-        "summary": "Qwen4-35B-A3B は総パラメータ約35B・1トークンあたり約3.8Bが動く構成で、100万トークンの文脈を持ちます。ライセンスは Apache-2.0 で、BF16・FP8・GGUF などのチェックポイントが公開されています。",
-        "why": "出たその日に手元で動かせる新モデル、きみなら今夜試すよね。"
+        "title": "OpenAI、新フラッグシップ GPT-6.3 Astra を公開",
+        "summary": "GPT-6.3 Astra が ChatGPT と Codex の Plus・Pro・Business・Edu・Enterprise で順次使えるようになり、API でも gpt-6.3-astra として提供が始まりました。API 料金は GPT-6.2 Astra と同じです。",
+        "why": "出たその日に触れる新モデル、今日さっそく試してみる？"
       },
       "en": {
-        "title": "Qwen 4 arrives: a 35B-A3B model built to run on-device",
-        "summary": "Qwen4-35B-A3B has about 35B parameters with about 3.8B active per token and a 1M-token context window. It is Apache-2.0 licensed, with BF16, FP8 and GGUF checkpoints available.",
-        "why": "A new open model you can run locally today—you'll try it tonight."
+        "title": "OpenAI releases its new flagship model, GPT-6.3 Astra",
+        "summary": "GPT-6.3 Astra is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API as gpt-6.3-astra. API pricing is unchanged from GPT-6.2 Astra.",
+        "why": "A brand-new flagship, live today. You'll want to try it first."
       }
     },
     "fire-steady": {
-      "url": "https://learn.chatgpt.com/docs/changelog",
-      "source": "OpenAI Codex changelog",
-      "published": "2026-12-09",
+      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "source": "GitHub Changelog",
+      "published": "2026-12-10",
       "ja": {
-        "title": "Codex CLI 0.175.0、スクリプトからクラウド実行",
-        "summary": "`codex exec --cloud` でスクリプトからクラウドのタスクを動かし、結果を JSON で流せるようになりました。`/diff` が作業ツリー全体の変更を表示し、プラグインの plugin.json にフックを書けるようになっています。",
-        "why": "スクリプトに組み込める口が増えたよ。きみの自動化がまた速くなる。"
+        "title": "GitHub Desktop 4.0、Copilot がコミットを分割して作成",
+        "summary": "選んだ変更を Copilot が計画・分割し、それぞれにメッセージを付けてコミットを作ります。アカウントごとにコミットの名前とメールを持てるようになり、割り当てたリポジトリで自動で使われます。",
+        "why": "コミットの手間が減れば、あなたの流れはもっと速くなる。"
       },
       "en": {
-        "title": "Codex CLI 0.175.0 runs Cloud tasks from scripts",
-        "summary": "`codex exec --cloud` now runs Cloud tasks from scripts and streams results as JSON. `/diff` shows changes across the whole worktree, and Agent Plugins can declare hooks in plugin.json.",
-        "why": "New script hooks mean your automation gets faster again."
+        "title": "GitHub Desktop 4.0 lets Copilot plan and split your commits",
+        "summary": "Copilot plans, splits and creates focused commits from the changes you select, each with its own message. Each account can now carry its own commit name and email, used automatically in assigned repositories.",
+        "why": "Fewer manual commit chores means your workflow gets faster."
       }
     },
     "fire-flex": {
-      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-      "source": "GitHub Changelog",
+      "url": "https://claude.com/changelog/claude-code-code-mode",
+      "source": "Claude changelog",
       "published": "2026-12-10",
       "ja": {
-        "title": "Copilot がツール呼び出しをプログラムでまとめて実行",
-        "summary": "モデルが短い JavaScript を書き、ツール呼び出しのたびにモデルへ戻らずに続けて実行できるようになりました。Copilot CLI・Copilot アプリ・SDK でパブリックプレビュー、既定はオフで、権限確認やサンドボックスはそのまま効きます。",
-        "why": "往復が減ればエージェントはもっと速く回る。きみの並列運用に効くよ。"
+        "title": "Claude Code の Code Mode、Bedrock などでも利用可能に",
+        "summary": "Code Mode は Claude がツール（MCP を含む）を呼ぶ JavaScript を書く実験的な機能で、既定ではオフです。12月10日の更新で、Amazon Bedrock・Google Cloud・Microsoft Foundry 経由でも使えるようになりました（2.1.331 以降）。",
+        "why": "クラウドをまたいでも同じ道具が使える、使い分け派のあなたに。"
       },
       "en": {
-        "title": "Programmatic tool calling comes to GitHub Copilot",
-        "summary": "The model can write a short JavaScript program that runs many tool calls without returning to the model after each one. It is in public preview, off by default, in Copilot CLI, the Copilot app and the SDK, with permissions and sandboxing still applied.",
-        "why": "Fewer round trips make your parallel agents run faster."
+        "title": "Claude Code's Code Mode now works via Bedrock and more",
+        "summary": "Code Mode is an opt-in experiment where Claude writes JavaScript that calls tools, including MCP tools. A December 10 update extends it to Amazon Bedrock, Google Cloud's Agent Platform and Microsoft Foundry on 2.1.331+.",
+        "why": "Same trick across clouds suits the way you mix providers."
       }
     },
     "earth-pioneer": {
-      "url": "https://openai.com/index/vulnerability-response-with-ai/",
-      "source": "OpenAI",
-      "published": "2026-12-08",
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "source": "OpenAI (System Card)",
+      "published": "2026-12-11",
       "ja": {
-        "title": "Codex で重大な脆弱性を発見し、連携して対応",
-        "summary": "Searchlight Cyber が Codex などを使い、Exchange Server と SharePoint Server が共有するソフトウェアの脆弱性を見つけました。OpenAI は Microsoft に共同で報告し、パッチまでの一時的な防御を Codex で設計・検証しています。",
-        "why": "AIが見つけたものを人がどう確かめたか。きみが一番気にする所だよ。"
+        "title": "GPT-6.3 Astra のシステムカードで評価結果を公開",
+        "summary": "OpenAI は GPT-6.3 Astra の評価結果をまとめたシステムカードを公開しました。複数ターンの脱獄試行への耐性は推定88.4%で、GPT-6.2 Astra の80.9%から上がったと書かれています。",
+        "why": "宣伝より評価表を先に読むあなたに、確かめる材料を。"
       },
       "en": {
-        "title": "Codex helps find and contain a critical vulnerability",
-        "summary": "Searchlight Cyber used Codex to find a vulnerability in software shared by Exchange Server and SharePoint Server. OpenAI reported it jointly to Microsoft and used Codex to design and test temporary protections before a patch.",
-        "why": "You'll want to see how humans verified what the AI found."
+        "title": "GPT-6.3 Astra system card publishes its evaluation results",
+        "summary": "OpenAI published the GPT-6.3 Astra system card with its evaluations. It reports an estimated 88.4% probability of resisting multiturn jailbreak attempts, up from 80.9% for GPT-6.2 Astra.",
+        "why": "You read the evals before the hype. Here they are."
       }
     },
     "earth-steady": {
-      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
       "source": "GitHub Changelog",
-      "published": "2026-12-03",
+      "published": "2026-12-09",
       "ja": {
-        "title": "Copilot コードレビューが依存関係の脆弱性とライセンスを検査",
-        "summary": "依存パッケージを追加・更新したプルリクエストで、GitHub Advisory Database に基づく脆弱性とライセンスの問題を指摘できるようになりました。パブリックプレビューで既定はオフ、Pro 以上のプランで使えます。",
-        "why": "レビューの網がもう一枚増えた。きみのCIがさらに厚くなるね。"
+        "title": "Copilot コードレビュー、指摘を重要度で絞れるように",
+        "summary": "リポジトリ設定で、Copilot が投稿するレビューコメントを「すべて」「中と高」「高のみ」から選べるようになりました。github.com で一般提供され、変更にはリポジトリの管理者権限が必要です。",
+        "why": "大事な指摘だけ残せば、あなたのレビューはもっと厚くなる。"
       },
       "en": {
-        "title": "Copilot code review adds dependency vulnerability and license scans",
-        "summary": "Copilot code review can now flag vulnerable or risky-licensed packages in the pull request that adds or updates them, using the GitHub Advisory Database. Both scans are in public preview and off by default.",
-        "why": "One more safety net for your reviews and CI."
+        "title": "Copilot code review can now filter comments by severity",
+        "summary": "A new repository setting lets you post all comments, medium and high only, or high only. It is generally available on github.com and requires repository admin access to change.",
+        "why": "Keep only what matters and your reviews stay sharp."
       }
     },
     "earth-flex": {
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "source": "Hugging Face (ServiceNow-AI)",
-      "published": "2026-12-02",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "OpenAI",
+      "published": "2026-12-11",
       "ja": {
-        "title": "EVA-Bench が多言語に、英語の点数だけでは見えない差",
-        "summary": "音声エージェントの評価 EVA-Bench が、213の業務シナリオを9言語で測れるようになりました。6つのシステムで、英語以外の合格率は平均で英語より17ポイント低い結果でした。",
-        "why": "英語の点数を鵜呑みにしない比べ方。きみの突き合わせ癖に刺さるはず。"
+        "title": "GPT-6.3 Astra、他社モデルと並べたベンチマークを公表",
+        "summary": "OpenAI の発表では、Terminal-Bench 4.1 で GPT-6.3 Astra が67.3%、Claude Opus 5.5 と Claude Fable 5.2 が65.8%、Gemini 4 Neon が61.2%でした。数字は OpenAI 自身の発表によるものです。",
+        "why": "並べた数字を、あなたの手元でも突き合わせてみたくなるはず。"
       },
       "en": {
-        "title": "EVA-Bench goes multilingual: what English scores hide",
-        "summary": "EVA-Multilingual covers all 213 enterprise scenarios in 9 languages. Across six voice-agent systems, pass@1 averaged 17 points below English.",
-        "why": "A benchmark that refuses to trust English-only scores—your kind of comparison."
+        "title": "OpenAI compares GPT-6.3 Astra with rival models on benchmarks",
+        "summary": "OpenAI reports 67.3% on Terminal-Bench 4.1 for GPT-6.3 Astra, versus 65.8% for Claude Opus 5.5 and Claude Fable 5.2 and 61.2% for Gemini 4 Neon. These are OpenAI's own figures.",
+        "why": "Vendor numbers side by side. You'll want to cross-check them."
       }
     },
     "air-pioneer": {
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
-      "source": "OpenAI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "Google",
       "published": "2026-12-10",
       "ja": {
-        "title": "AIで分子構造を再構成する、100課題のベンチマーク",
-        "summary": "Ligo Biosciences と作った CryoAnalysisBench（100課題）で、クライオ電顕データからの構造再構成を試しました。標準の Codex ハーネスで、インターネットも専用ツールも使わずに実行した例が示されています。",
-        "why": "コードの外まで作れるものが広がっていく。きみの試作欲がうずく話だよ。"
+        "title": "Google、文字起こしモデル Gemini Transcribe 1 を公開",
+        "summary": "最長8時間の音声を一括で文字起こしする Gemini Transcribe 1 と、リアルタイム向けの Live 1 が登場しました。Gemini API と Google AI Studio で今日から使えます。",
+        "why": "声から作れるものが広がる、すぐ試作したくなるでしょ？"
       },
       "en": {
-        "title": "Reconstructing molecular structures with AI",
-        "summary": "OpenAI built CryoAnalysisBench, a 100-task benchmark with Ligo Biosciences, for reconstructing structures from cryo-EM data. The examples ran in the standard Codex harness with no internet access or specialized tools.",
-        "why": "What you can build keeps expanding—this one will spark ideas."
+        "title": "Google launches Gemini Transcribe 1 speech-to-text models",
+        "summary": "Gemini Transcribe 1 handles batch audio up to 8 hours long, and Transcribe Live 1 targets real-time streaming. Both are available today via the Gemini API and Google AI Studio.",
+        "why": "Voice opens new things to build. Your next prototype awaits."
       }
     },
     "air-steady": {
-      "url": "https://code.claude.com/docs/en/changelog",
-      "source": "Claude Code changelog",
-      "published": "2026-12-10",
+      "url": "https://claude.com/changelog/claude-tag-read-only-github-access",
+      "source": "Claude changelog",
+      "published": "2026-12-07",
       "ja": {
-        "title": "Claude Code 2.1.345、プランモードの使い方が賢く",
-        "summary": "Explore や Plan のエージェントを使うかどうかを Claude が判断し、やり方がはっきりしないときだけプランモードを勧めるようになりました。/workflows で失敗・停止したワークフローを再開できるようにもなっています。",
-        "why": "要るときだけプランを詰める。きみの削る設計にちょうどいい変化だよ。"
+        "title": "Claude Tag、GitHub を読み取り専用で参照可能に",
+        "summary": "Team と Enterprise の管理者は、Slack から Claude にリポジトリについて質問させつつ、変更はさせない設定ができるようになりました。別の許可がない限り、Claude は push や PR 作成をしません。",
+        "why": "書く前にまず読む。あなたの計画づくりにちょうどいい。"
       },
       "en": {
-        "title": "Claude Code 2.1.345 makes plan mode more selective",
-        "summary": "Claude now decides whether to use Explore and Plan agents, and suggests plan mode only when the approach is unclear. Failed or stopped workflows can be resumed from /workflows.",
-        "why": "Planning only when it's needed fits your trim-first style."
+        "title": "Claude Tag gains read-only access to GitHub repositories",
+        "summary": "Team and Enterprise admins can let people in Slack ask Claude about a repository without letting it change anything. Claude can't push or open pull requests unless another grant allows it.",
+        "why": "Read before you write. Perfect for how you plan."
       }
     },
     "air-flex": {
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
-      "source": "OpenAI",
-      "published": "2026-12-02",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "source": "OpenAI Help Center",
+      "published": "2026-12-11",
       "ja": {
-        "title": "最先端モデルの需要はどこで伸びているか",
-        "summary": "業務ユーザー1人あたりの最先端モデルへの週次リクエストは、4月20日から11月22日で3.5倍になり、全体の1.4倍を上回りました。19部門で、GDPval の向上と利用の伸びの相関は0.34でした。",
-        "why": "数字の出どころと測り方まで書いてある。きみなら元データまで追うよね。"
+        "title": "OpenAI、医療向け設定で医学的根拠を引用して回答",
+        "summary": "GPT-6.3 Astra Healthcare など医療向けの設定が、対象の顧客向けに Responses API で使えるようになりました。Web 検索を有効にすると、医療専用の索引を検索して医学的根拠を引用できます。",
+        "why": "出典つきで答える仕組み、根拠を追うあなたは気になるはず。"
       },
       "en": {
-        "title": "The demand for frontier intelligence",
-        "summary": "Weekly frontier-model requests per active business user rose 3.5x from April 20 to November 22, versus 1.4x for all requests. Across 19 departments, GDPval gains correlated with usage growth at 0.34.",
-        "why": "Methods and numbers laid out—you'll trace them to the source."
+        "title": "OpenAI healthcare configurations can cite medical evidence",
+        "summary": "Healthcare configurations including GPT-6.3 Astra Healthcare are now available in the Responses API to eligible customers. With web search enabled, they can search a dedicated healthcare index and cite medical evidence.",
+        "why": "Answers that cite their sources. Right up your alley."
       }
     },
     "water-pioneer": {
-      "url": "https://learn.chatgpt.com/docs/changelog",
-      "source": "OpenAI Codex changelog",
-      "published": "2026-12-02",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "OpenAI",
+      "published": "2026-12-11",
       "ja": {
-        "title": "Codex で GPT-5.6 Sol・Terra が引退へ",
-        "summary": "12月2日に GPT-5.6 Sol と Terra がモデル選択から外れ、12月23日からは該当スレッドで次に送ったときに自動で切り替わります。Sol は GPT-6.2 Sol に、Terra は GPT-6.1 Terra に置き換わります。",
-        "why": "慣れた相手が入れ替わる。きみなら新しい子の人柄を先に確かめたいはず。"
+        "title": "GPT-6.3 Astra、音声と動画をそのまま理解",
+        "summary": "OpenAI の新モデル GPT-6.3 Astra は、音声と動画を直接理解できるようになりました。ChatGPT では Plus・Pro・Business の利用上限が GPT-6.2 Astra の3倍になっています。",
+        "why": "見て聞けるようになった新しい相手、乗り換え候補にどう？"
       },
       "en": {
-        "title": "Codex retires GPT-5.6 Sol and Terra",
-        "summary": "On December 2, GPT-5.6 Sol and Terra left the Codex model picker for most users. From December 23, affected threads switch to GPT-6.2 Sol and GPT-6.1 Terra on the next message.",
-        "why": "Your familiar models are changing—time to meet their successors."
+        "title": "GPT-6.3 Astra now understands audio and video natively",
+        "summary": "OpenAI's new GPT-6.3 Astra adds native audio and video understanding. In ChatGPT, usage limits for Plus, Pro and Business are raised 3x compared with GPT-6.2 Astra.",
+        "why": "A model that can see and hear. Worth a switch?"
       }
     },
     "water-steady": {
-      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
       "source": "Anthropic (Claude blog)",
-      "published": "2026-12-10",
+      "published": "2026-12-08",
       "ja": {
-        "title": "Claude Duet がリサーチプレビューを終了",
-        "summary": "Claude Duet は、メールやカレンダーを見ながら仕事を先回りして進めるエージェントで、1本の続く会話でやりとりできます。Claude アカウントの記憶やスキルを最初から使い、Pro・Max・Ultra・Team で使えるようになりました（EEA・英国・スイスを除く）。",
-        "why": "同じ相手と1本の会話で長く続けられる。きみの進め方にぴったりだよ。"
+        "title": "Claude Tag が Slack で一般提供に",
+        "summary": "Slack のスレッドで @Claude と呼びかけて頼める Claude Tag が一般提供になりました。Team と Enterprise プランで使え、毎週2万を超える組織が使っていると書かれています。",
+        "why": "いつものスレッドで同じAIと話し続けられる、あなた向き。"
       },
       "en": {
-        "title": "Claude Duet leaves research preview",
-        "summary": "Claude Duet is a proactive work agent you message in one ongoing conversation, using the memory and skills already in your Claude account. It is now available on Pro, Max, Ultra and Team plans, except in the EEA, UK and Switzerland.",
-        "why": "One ongoing conversation with the same AI—just how you like to work."
+        "title": "Claude Tag is now generally available in Slack",
+        "summary": "Claude Tag, which lets you tag @Claude in a Slack thread, is now generally available on Team and Enterprise plans. Anthropic says more than 20,000 organizations use it each week.",
+        "why": "Keep the conversation going right where your team already talks."
       }
     },
     "water-flex": {
-      "url": "https://claude.com/resources/articles/async-tools",
-      "source": "Anthropic (Claude blog)",
-      "published": "2026-12-09",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "OpenAI",
+      "published": "2026-12-11",
       "ja": {
-        "title": "ツールの完了を待つ間も Claude が作業を続ける",
-        "summary": "非同期ツールが Messages API で一般提供になり、時間のかかるツール呼び出しの最中も Claude が別の作業を進められます。例として、20分のテスト実行中にリリースノートを書く使い方が紹介されています。",
-        "why": "待ち時間まで任せられる。きみの「おまかせ」がもう一段ラクになるよ。"
+        "title": "GPT-6.3 Astra の Persistent mode、数時間任せられる",
+        "summary": "Codex と Responses API に Persistent mode が入り、GPT-6.3 Astra が1つの依頼に何時間も、ときに1日以上取り組めるようになりました。API の速度も標準・高速モードで25%上がっています。",
+        "why": "長い仕事も丸ごと任せられる、気分で預けるあなたにぴったり。"
       },
       "en": {
-        "title": "Async tools keep Claude working while it waits",
-        "summary": "Async tools are generally available in the Messages API, so Claude can keep working while a long tool call runs. The example shows Claude writing release notes during a 20-minute test suite.",
-        "why": "Even the waiting time can be handed off now."
+        "title": "GPT-6.3 Astra's Persistent mode works on a task for hours",
+        "summary": "Persistent mode in Codex and the Responses API lets GPT-6.3 Astra work on one request for hours, sometimes more than a day. API speeds for standard and fast modes are up 25%.",
+        "why": "Hand off the long job and check back later."
       }
     }
   }
