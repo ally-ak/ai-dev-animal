@@ -1,89 +1,89 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "items": {
   "fire-pioneer": {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "source": "Google",
+   "published": "2026-12-10",
+   "ja": { "title": "文字起こしモデル Gemini Transcribe 1 が登場", "summary": "Googleが音声認識モデルGemini Transcribe Live 1とGemini Transcribe 1を公開しました。最大8時間の録音を話者ごとに分けて書き起こせ、Google AI StudioとGemini APIで今日から使えます。", "why": "出たその日に、手元の録音で試せますよ。" },
+   "en": { "title": "Google launches Gemini Transcribe 1 speech-to-text models", "summary": "Google released Gemini Transcribe Live 1 for real-time streaming and Gemini Transcribe 1 for recordings up to eight hours with speaker separation. Both are available today in Google AI Studio and the Gemini API.", "why": "You can try them on your own recordings today." }
+  },
+  "fire-steady": {
+   "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+   "source": "GitHub Changelog",
+   "published": "2026-12-10",
+   "ja": { "title": "Copilotでツール呼び出しを小さなプログラムにまとめる", "summary": "Copilot CLIやVS Codeなどで、モデルが短いJavaScriptを書いて複数のツール呼び出しを一度に実行できる機能がプレビューになりました。往復が減って速くなり、既定ではオフで設定から有効にします。", "why": "設定ひとつで、いつもの手順が速くなるかも。" },
+   "en": { "title": "Programmatic tool calling arrives in GitHub Copilot", "summary": "In public preview, Copilot can write a short JavaScript program to chain tool calls instead of returning to the model after each one. It is off by default and enabled in settings for the CLI, app, VS Code and SDK.", "why": "One setting could make your usual workflows faster." }
+  },
+  "fire-flex": {
+   "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+   "source": "GitHub Changelog",
+   "published": "2026-12-12",
+   "ja": { "title": "Copilotに分類・振り分け用の「判断モデル」", "summary": "Copilot SDKとCLIで、はい・いいえや選択式の問いに確率つきで1回で答える判断モデルがプレビュー提供されました。1リクエストで最大32問まとめて聞けます。", "why": "振り分けは軽いモデルに任せて、並列が組みやすくなります。" },
+   "en": { "title": "Decision models come to GitHub Copilot", "summary": "Decision models in public preview answer yes-no, multiple-choice and scoring questions with probabilities in a single pass. The Copilot SDK can ask up to 32 questions over shared context in one request.", "why": "Hand routing to a light model and keep your agents moving." }
+  },
+  "earth-pioneer": {
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "source": "Google",
+   "published": "2026-12-07",
+   "ja": { "title": "GoogleとKaggleがAI評価の無料講座を開講", "summary": "AIエージェントを繰り返し確かめられるテストの作り方を学ぶ5日間の無料講座が、2027年1月25〜29日に開かれます。登録は受付中です。", "why": "「完了」を疑う目を、仕組みに変えられます。" },
+   "en": { "title": "Google and Kaggle open a free AI Evaluation Intensive", "summary": "A free five-day course on building rigorous, repeatable tests for AI agents runs January 25 to 29, 2027. Registration is now open.", "why": "Turn your healthy doubt into repeatable checks." }
+  },
+  "earth-steady": {
+   "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+   "source": "GitHub Changelog",
+   "published": "2026-12-14",
+   "ja": { "title": "GitHubのパッケージファイアウォールがPythonに対応", "summary": "これまでnpmだけだったパッケージファイアウォールが、PyPIのパッケージもポリシーで検査できるようになりました。既知のマルウェアや一定以上の脆弱性があるものを入れる前に止められます。", "why": "依存の入口で止める守りが、Pythonにも広がりました。" },
+   "en": { "title": "GitHub package firewall now covers Python packages", "summary": "Package firewall now checks PyPI packages against enterprise policy, not just npm. It can block known malware, vulnerable packages and packages younger than a set age before install.", "why": "Your dependency guardrails now reach Python too." }
+  },
+  "earth-flex": {
+   "url": "https://code.claude.com/docs/en/changelog",
+   "source": "Claude Code Changelog",
+   "published": "2026-12-14",
+   "ja": { "title": "Claude Code 2.1.347：レビューを過去のPRで試す", "summary": "新しい /eval-builder（有料プランでベータ）で、/code-review を過去のプルリクエストに当てて試せます。REVIEW.md を変えたら良くなるかを確かめられます。", "why": "レビューの指示を変えた効果を、比べて確かめられます。" },
+   "en": { "title": "Claude Code 2.1.347: test code review on past PRs", "summary": "The new /eval-builder, in beta on paid plans, runs /code-review against your past pull requests. It shows whether a REVIEW.md change actually helps.", "why": "You can compare review settings instead of guessing." }
+  },
+  "air-pioneer": {
    "url": "https://developers.openai.com/api/docs/changelog",
    "source": "OpenAI API Changelog",
    "published": "2026-12-11",
-   "ja": { "title": "GPT-6.3 AstraがAPIで使えるように", "summary": "OpenAIは、複雑なコーディングやデザイン、調査に向けたGPT-6.3 AstraをResponses APIとChat Completionsで公開しました。音声をそのまま送れるようになり、動画の見る場所を選ぶvideo_readも加わりました。", "why": "出たばかりの新モデル、今日のうちに触ってみたくなるよね。" },
-   "en": { "title": "GPT-6.3 Astra arrives in the OpenAI API", "summary": "OpenAI released GPT-6.3 Astra in the Responses API and Chat Completions for complex coding, visual design and research. The Responses API now accepts audio directly, and a video_read tool lets the model pick which video segments to inspect.", "why": "A brand-new model you can try today." }
-  },
-  "fire-steady": {
-   "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-10",
-   "ja": { "title": "GitHub Desktop 4.0：アカウントごとのコミット名義", "summary": "アカウントごとにコミットの名前とメールを持てるようになり、そのアカウントに割り当てたリポジトリで自動で使われます。選んだ変更をCopilotが計画・分割してコミットにする機能も、すべてのCopilotプランで使えます。", "why": "名義の切り替え忘れが減って、手元の流れがもっと滑らかになるよ。" },
-   "en": { "title": "GitHub Desktop 4.0 adds per-account commit identities", "summary": "Each account can now have its own commit name and email, used automatically in repositories assigned to it. Copilot-assisted commits, which plan and split selected changes into commits, are available on all Copilot plans.", "why": "Fewer identity mix-ups in your daily commit flow." }
-  },
-  "fire-flex": {
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "source": "Google",
-   "published": "2026-12-09",
-   "ja": { "title": "Google AI UltraでGemini 4を他社のエージェントでも", "summary": "Google AI Ultraの個人契約者に、AmpやOpenCode、Piなどのコーディングエージェントで Gemini 4 を使える別枠の月間利用枠を出す試験運用が始まりました。期間は2027年1月9日までの30日間です。", "why": "いつものエージェントにGeminiも並べて使い分けられるよ。" },
-   "en": { "title": "Google AI Ultra now covers Gemini 4 in third-party coding agents", "summary": "A 30-day pilot gives Google AI Ultra individual subscribers a separate monthly allowance for Gemini 4 models in agents such as Amp, OpenCode and Pi. It runs through January 9, 2027.", "why": "Add Gemini to your lineup of parallel agents." }
-  },
-  "earth-pioneer": {
-   "url": "https://code.claude.com/docs/en/changelog",
-   "source": "Claude Code Changelog",
-   "published": "2026-12-11",
-   "ja": { "title": "Claude Code 2.1.346：失敗を終了コードで返す", "summary": "claude -p をテキストやJSON出力で使ったとき、スキルやカスタムコマンドが指示文を組み立てられなければ、終了コード0ではなく1で終わるようになりました。黙って成功扱いになることが減ります。", "why": "「完了」をうのみにしないあなたには、大事な一歩だよ。" },
-   "en": { "title": "Claude Code 2.1.346 exits with an error when a prompt fails", "summary": "With text or JSON output, claude -p now exits with status 1 instead of 0 when a skill or custom command cannot build its prompt. Failures no longer look like success.", "why": "No more silent 'success' when something broke." }
-  },
-  "earth-steady": {
-   "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-09",
-   "ja": { "title": "Copilotのコードレビューを重要度で絞れるように", "summary": "リポジトリの設定で、Copilotのコードレビューが投稿するコメントを「すべて」「中と高」「高のみ」から選べるようになりました。github.comで正式提供され、変更には管理者権限が要ります。", "why": "大事な指摘だけが残れば、レビューがもっと効くよ。" },
-   "en": { "title": "Filter Copilot code review comments by severity", "summary": "A repository setting now lets admins choose whether Copilot code review posts all comments, medium and high, or high only. It is generally available on github.com.", "why": "Keep reviews focused on the findings that matter." }
-  },
-  "earth-flex": {
-   "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-11",
-   "ja": { "title": "GPT-6.3 AstraがCopilotで正式提供", "summary": "GitHubの初期テストでは、GPT-6.3 Astraはターミナルの課題をGPT-6.2 Astra以上の水準で、より少ないトークンと手順で解きました。コードレビューでは、GPT-6.1 Solの約2倍の本物の問題を見つけたとしています。", "why": "モデル同士を比べた数字は、見逃せないよね。" },
-   "en": { "title": "GPT-6.3 Astra is generally available in GitHub Copilot", "summary": "In GitHub's early testing, GPT-6.3 Astra matched or beat GPT-6.2 Astra on terminal tasks with fewer tokens and steps. In code review it caught nearly twice as many real issues as GPT-6.1 Sol.", "why": "Head-to-head model numbers you'll want to check." }
-  },
-  "air-pioneer": {
-   "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-09",
-   "ja": { "title": "CopilotアプリでWord・Excel・PowerPointを作れる", "summary": "GitHub Copilotアプリのチャットの横で、Word・Excel・PowerPointのファイルを新しく作ったり、OneDriveやSharePointのファイルを開いたりできるプレビューが始まりました。個人向けプランでは最初から有効です。", "why": "コードの外まで、作れるものが一気に広がるよ。" },
-   "en": { "title": "Create Word, Excel and PowerPoint files in the Copilot app", "summary": "In public preview, the GitHub Copilot app can create Word, Excel and PowerPoint files or open OneDrive and SharePoint files in a canvas beside chat. It is on by default for individual plans.", "why": "Your prototypes can now go beyond code." }
+   "ja": { "title": "GPT-6.3 Astraが動画を自分で選んで見る", "summary": "Responses APIの動画理解ツール video_read で、GPT-6.3 Astraが動画のどこを見るかを自分で選べるようになりました。区間に戻ってコマを増やしたり、音声を聞いたりできます。", "why": "動画を材料にした試作が、すぐ作れそうです。" },
+   "en": { "title": "GPT-6.3 Astra can choose which parts of a video to watch", "summary": "The video_read tool in the Responses API lets GPT-6.3 Astra decide which parts of a video to inspect. It can revisit a segment for more frames or listen to its audio.", "why": "Video just became something you can prototype with." }
   },
   "air-steady": {
-   "url": "https://code.claude.com/docs/en/changelog",
-   "source": "Claude Code Changelog",
+   "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+   "source": "GitHub Changelog",
    "published": "2026-12-10",
-   "ja": { "title": "Claude Code 2.1.345：プランモードが調べ役を自分で選ぶ", "summary": "プランモードで、ExploreエージェントとPlanエージェントを使うかどうかをClaude自身が判断するようになりました。同じ版で、止まったワークフローを /workflows から再開できるようにもなっています。", "why": "書く前の計画づくりが、もう少し賢くなるよ。" },
-   "en": { "title": "Claude Code 2.1.345: plan mode picks its own helper agents", "summary": "In plan mode, Claude now decides whether to use the Explore and Plan agents. The same release lets you resume stopped workflows from /workflows.", "why": "Planning before coding just got a bit smarter." }
+   "ja": { "title": "Issueにプランや調べた内容を添付できる機能が正式提供", "summary": "エージェントが作ったプランや調査、図などをIssueに直接添付できるIssue artifactsが正式提供になりました。Copilotアプリのセッションで作ったものは自動でIssueに付きます。", "why": "詰めたプランを、作業の横にずっと置いておけます。" },
+   "en": { "title": "Issue artifacts are generally available on GitHub", "summary": "Issue artifacts let you attach plans, research, links and visualizations directly to an issue. Artifacts created in a GitHub Copilot app session are attached automatically.", "why": "Your plan stays right next to the work it shapes." }
   },
   "air-flex": {
    "url": "https://developers.openai.com/api/docs/changelog",
    "source": "OpenAI API Changelog",
    "published": "2026-12-11",
-   "ja": { "title": "1ターン最大24時間考え続ける「持続的推論」", "summary": "Responses APIで、GPT-6.3 Astraに目標と1ターン最大24時間を与える持続的推論がベータになりました。その間にモデルは道具を使い、自分の結果を確かめ、別のやり方も試します。", "why": "とことん調べ切るあなたの相棒になりそうだよ。" },
-   "en": { "title": "Persistent reasoning gives GPT-6.3 Astra up to 24 hours a turn", "summary": "Persistent reasoning is in beta in the Responses API: give GPT-6.3 Astra a goal and up to 24 hours per turn. It uses tools, checks its work and tries other approaches.", "why": "A partner for digging all the way down." }
+   "ja": { "title": "医療向け設定で、検索先を医療情報に絞る", "summary": "対象の顧客は、GPT-6.3 Astraなどの医療向け設定をResponses APIで使えるようになりました。この設定ではWeb検索が医療情報源の専用インデックスを検索します。", "why": "どこを調べたかが絞られると、根拠も追いやすいですね。" },
+   "en": { "title": "Healthcare configurations search a dedicated medical index", "summary": "Eligible customers can use Healthcare model configurations for GPT-6.3 Astra and others in the Responses API. With them, web search uses a dedicated index of medical sources.", "why": "Narrower sources make your evidence easier to trace." }
   },
   "water-pioneer": {
-   "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-11",
-   "ja": { "title": "CopilotのモデルにGPT-6.3 Astraが加わる", "summary": "GPT-6.3 Astraが、エージェント的なコーディングや長い作業、ターミナル作業向けとしてGitHub Copilotで正式提供になりました。Copilot Pro+・Max・Business・Enterpriseで順に使えるようになります。", "why": "新しい相棒の手ざわり、乗り換え候補に試してみて。" },
-   "en": { "title": "GPT-6.3 Astra joins the Copilot model picker", "summary": "GPT-6.3 Astra is generally available in GitHub Copilot for agentic coding, long-running tasks and terminal work. It is rolling out to Copilot Pro+, Max, Business and Enterprise.", "why": "A new partner to try on for size." }
+   "url": "https://claude.com/changelog/auto-model-router-beta",
+   "source": "Anthropic",
+   "published": "2026-12-14",
+   "ja": { "title": "Claudeが会話ごとにモデルを選ぶ「Auto」", "summary": "Claude Enterpriseの対象組織で、最初のメッセージを見てHaiku 5.5・Sonnet 5.5・Opus 5.5と考える深さを選ぶAutoがベータ提供されました。メンバーはいつでもモデルを切り替えられます。", "why": "どのモデルが選ばれるか、相性を見比べられますよ。" },
+   "en": { "title": "Claude's Auto model router enters beta", "summary": "For eligible Claude Enterprise organizations, Auto picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 and an effort level from a chat's first message. Members can still switch models anytime.", "why": "See which model it picks for you, and why it fits." }
   },
   "water-steady": {
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "source": "Google",
-   "published": "2026-12-03",
-   "ja": { "title": "Gemini APIで会話の途中から指示や道具を変更", "summary": "Gemini APIのInteractions APIで、会話の途中にsystem_inputを送ってシステム指示や関数ツールを変えられるプレビューが始まりました。それまでのやり取りのキャッシュは保たれ、追加料金はありません。", "why": "同じ会話を続けたまま、方向だけ変えられるよ。" },
-   "en": { "title": "Change instructions mid-conversation in the Gemini API", "summary": "In preview in the Interactions API, a system_input step can change system instructions or function tools at any turn while earlier turns stay cached. There is no separate fee.", "why": "Keep the same conversation going while you steer." }
+   "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
+   "source": "Anthropic",
+   "published": "2026-12-13",
+   "ja": { "title": "VS CodeのClaudeがターミナルの出力を読める", "summary": "VS Code拡張で、統合ターミナルで最近実行したコマンドと出力、開いているタブについてClaudeに聞けるようになりました。エラーを貼り付けずに「なぜビルドが失敗した？」と聞けます。", "why": "貼り付けずに、会話をそのまま続けられます。" },
+   "en": { "title": "Claude in VS Code can read your terminal output", "summary": "The VS Code extension lets you ask Claude about recent integrated-terminal commands, their output, and your open tabs. You can ask why a build failed without pasting the error.", "why": "Keep the conversation going without copy-pasting." }
   },
   "water-flex": {
-   "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+   "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
    "source": "Anthropic",
-   "published": "2026-12-08",
-   "ja": { "title": "Slackで頼めるClaude Tagが正式提供", "summary": "Claude Tag in Slackが公開ベータを終え、TeamとEnterpriseプランで正式提供になりました。スレッドでClaudeに声をかけると、チェックリストを出して更新しながら進め、結果をそのスレッドで共有します。", "why": "声をかけて任せたら、あとは結果を待つだけだよ。" },
-   "en": { "title": "Claude Tag in Slack is generally available", "summary": "Claude Tag in Slack left public beta for Team and Enterprise plans. Tag Claude in a thread and it posts a checklist, keeps it updated, and shares the result there.", "why": "Tag it, hand it off, and check back later." }
+   "published": "2026-12-10",
+   "ja": { "title": "自分から仕事を拾うClaude Duetが一般提供", "summary": "メールやカレンダーを確認して頼まれる前にタスクを進めるClaude Duetが、リサーチプレビューを終えました。Pro・Max・Ultra・Teamで使え、メール送信などの大事な操作の前には確認するよう作られています。", "why": "その日の用事を、まるごと任せてみては。" },
+   "en": { "title": "Claude Duet is out of research preview", "summary": "Claude Duet, which checks connected tools like email and calendar and picks up tasks unprompted, is out of research preview on Pro, Max, Ultra and Team. It is built to check with you before important actions like sending email.", "why": "Hand off the day's chores and let it get going." }
   }
  }
 }
