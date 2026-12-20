@@ -2,88 +2,88 @@
  "date": "2026-12-20",
  "items": {
   "fire-pioneer": {
-   "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-18",
-   "ja": { "title": "Gemini HeliumがGitHub Copilotで一般提供に", "summary": "GoogleのGemini HeliumがGitHub Copilotで一般提供になりました。従量課金のCopilot Pro・Pro+・Max・Business・Enterpriseで使え、VS CodeやCopilot CLIなどで選べます。展開は段階的です。", "why": "新しいモデルが選べるようになりました。今日試してみては。" },
-   "en": { "title": "Gemini Helium is now generally available in GitHub Copilot", "summary": "Google's Gemini Helium is now generally available in GitHub Copilot on Pro, Pro+, Max, Business and Enterprise plans with usage-based billing. It can be picked in VS Code, Copilot CLI and other clients, and the rollout is gradual.", "why": "A new model just landed in your picker, so try it today." }
+   "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+   "source": "Claude Blog",
+   "published": "2026-12-16",
+   "ja": { "title": "Claudeアカウントでプラグインにサインイン（ベータ）", "summary": "開発者は、プラグインのMCPサーバーや自分のアプリ・サイトのログイン画面に、Claudeでのサインインを足せるようになりました（ベータ）。Free・Pro・Max・Ultra・Teamで使え、Claudeのクレジットや利用枠は含まれません。", "why": "出たばかりの機能です。今日のうちに試してみては。" },
+   "en": { "title": "Sign in to plugins with a Claude account, now in beta", "summary": "Developers can add Claude as a sign-in option from their plugin's MCP server and on their own app or website login page, in beta. It is available on Free, Pro, Max, Ultra and Team plans and does not include Claude credits or plan usage.", "why": "It's a brand-new feature, so you can try it today." }
   },
   "fire-steady": {
-   "url": "https://code.claude.com/docs/en/changelog",
-   "source": "Claude Code Changelog",
-   "published": "2026-12-17",
-   "ja": { "title": "Claude Code 2.1.352、MCPツールの引数ごとに拒否・確認", "summary": "Claude Code 2.1.352で、設定ファイルにMCPツールの引数1つを対象にした deny・ask ルールを書けるようになりました。macOSでは sandbox.network.allowLocalPorts で、サンドボックス内のコマンドに特定のlocalhostポートを許可できます。", "why": "育ててきた設定を、もう一段細かく詰められます。" },
-   "en": { "title": "Claude Code 2.1.352 adds deny and ask rules for one MCP tool parameter", "summary": "Claude Code 2.1.352 lets settings files hold deny and ask rules on one parameter of an MCP tool. On macOS, sandbox.network.allowLocalPorts lets sandboxed commands connect to specific localhost ports.", "why": "You can tune the settings you've been growing one level finer." }
+   "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+   "source": "Claude Developer Blog",
+   "published": "2026-12-16",
+   "ja": { "title": "Claude Codeのベストプラクティス、指示から設定へ", "summary": "Claude Codeのベストプラクティスは、プロンプトの書き方から設定の整え方へ移った、とする記事が公開されました。助言は「導く・承認する・確かめる・まとめて動かす」の4つに整理され、autoモードやdenyルール、サンドボックスを扱っています。", "why": "あなたが育ててきた設定を、見直す材料になります。" },
+   "en": { "title": "Rethinking Claude Code best practices: from prompting to setup", "summary": "A new post argues that Claude Code best practices have moved from prompting to setup. It groups its advice into steering, approving, checking and orchestrating, and covers auto mode, deny rules and sandboxing.", "why": "It gives you a fresh checklist for the setup you keep tuning." }
   },
   "fire-flex": {
-   "url": "https://huggingface.co/blog/smolswarm",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
    "source": "Hugging Face",
-   "published": "2026-12-17",
-   "ja": { "title": "SmolSwarm、4体で16体ぶんの正答率に", "summary": "Qwen3.5-9Bを、自分の成功した協調の記録4,119件で調整したSmolSwarm-9Bが公開されました。AoPS Benchでは4体で正答率76.0%・1問あたり約75,600トークン、元のモデル16体は74.6%・約360,000トークンでした。", "why": "少ない数で安く並べる、という選び方が増えます。" },
-   "en": { "title": "SmolSwarm: four agents match sixteen on AoPS Bench", "summary": "SmolSwarm-9B is Qwen3.5-9B fine-tuned on 4,119 of its own successful swarm trajectories. On AoPS Bench, four agents reach 76.0% using about 75,600 output tokens per problem, versus 74.6% and about 360,000 tokens for sixteen base-model agents.", "why": "You get a cheaper way to run a small team of agents in parallel." }
+   "published": "2026-12-18",
+   "ja": { "title": "Qwen4のコーディング用アダプター、出力トークンを削減", "summary": "Piコーディングエージェント向けに、3つの推論レベルを1つでまかなうLoRAアダプター Qwen4-35B-A3B-pi-adapted が公開されました。解けた課題あたりの出力トークンは、Terminal-Bench 2.1で9〜11%、SWE-bench Proで19〜33%減りました。", "why": "安く速く回せる手札が、あなたに1枚増えます。" },
+   "en": { "title": "One LoRA adapter for Qwen4 cuts output tokens in agentic coding", "summary": "Qwen4-35B-A3B-pi-adapted is a single LoRA adapter trained with RL for all three reasoning levels in the Pi coding agent. In paired evaluation, output tokens per solved attempt fell 9–11% on Terminal-Bench 2.1 and 19–33% on SWE-bench Pro.", "why": "You get one more cheap, fast model to slot into your lineup." }
   },
   "earth-pioneer": {
-   "url": "https://openai.com/index/human-oversight-of-ai-research/",
-   "source": "OpenAI",
+   "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+   "source": "Google Developers Blog",
    "published": "2026-12-18",
-   "ja": { "title": "エージェントが何をしたか、研究者は43%で確信なし", "summary": "OpenAIが社内の調査を公開しました。研究者94人への540問の調査で、エージェントが何をしたか確信が持てなかった割合は43%でした。研究者があとで異議を唱えた判断は約6%で、Codexが最終回答で明かしていたのはその半分弱でした。", "why": "「完了」を自分で確かめる理由が、数字で出ています。" },
-   "en": { "title": "OpenAI: researchers were unsure what their agent did 43% of the time", "summary": "OpenAI published internal findings from a survey of 94 researchers answering 540 comprehension questions; they were unsure what their agent had done 43% of the time. Researchers later objected to about 6% of Codex's design decisions, and Codex disclosed just under half of those.", "why": "Here are numbers behind your habit of checking what the agent really did." }
+   "ja": { "title": "同じスキルを20回実行、合格率は約47〜68%に散らばる", "summary": "Googleが、自己進化するAIの6つの企業向けパターンを紹介しました。変更していない1つのスキルを89課題で20回動かすと、合格率は約47%から68%まで散らばりました。基準を23ポイント上回った候補が、最終テストで却下された例も載っています。", "why": "1回の「通った」を信じないあなたの勘を、数字が裏づけます。" },
+   "en": { "title": "Google: one unchanged skill scored 47% to 68% across 20 runs", "summary": "Google described six enterprise patterns for self-evolving AI. Across 20 runs of one unchanged skill on 89 tasks, the pass rate ranged from about 47% to 68%, and one candidate that beat its baseline by 23 points was rejected by the final test.", "why": "Here are numbers for why you never trust a single passing run." }
   },
   "earth-steady": {
-   "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+   "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
    "source": "GitHub Changelog",
    "published": "2026-12-18",
-   "ja": { "title": "GitHub Apps、Actionsのワークフローを秘密鍵なしで信頼", "summary": "GitHub AppsのActions向けワークロード連携がパブリックプレビューになりました。ワークフローのOIDCトークンを短命のインストールアクセストークンに交換するので、アプリの秘密鍵を保存せずに済みます。1つのアプリに最大10件のポリシーを置けます。", "why": "CIに置く秘密鍵を、ひとつ減らせます。" },
-   "en": { "title": "GitHub Apps now trust Actions workflows as credentials", "summary": "GitHub Apps workload federation for Actions workflows is in public preview. A workflow's OIDC token is exchanged for a short-lived installation access token, so the app's private key no longer has to be stored; each app can have up to 10 policies.", "why": "You can take one more stored private key out of your CI." }
+   "ja": { "title": "GitHubのAI Scan、弱い暗号の利用を警告", "summary": "GitHub code scanningのAI Scanが、弱い暗号や、耐量子暗号への移行で見直しが要りそうな従来の暗号の利用を指摘するようになりました（パブリックプレビュー）。AI Scanを使うリポジトリでは既定で有効で、Copilotのライセンスは不要です。", "why": "あなたの見張りの網に、暗号の項目が1つ加わります。" },
+   "en": { "title": "GitHub AI Scan adds alerts for weak and classical cryptography", "summary": "AI Scan in GitHub code scanning can now flag selected uses of weak cryptography and classical cryptography that may need review for a post-quantum migration, in public preview. It is on by default for repositories using AI Scan, and no Copilot license is required.", "why": "You get one more automatic check in your safety net." }
   },
   "earth-flex": {
-   "url": "https://code.claude.com/docs/en/changelog",
-   "source": "Claude Code Changelog",
-   "published": "2026-12-18",
-   "ja": { "title": "Claude Code 2.1.353、レビューは実行時のバグに集中", "summary": "Claude Code 2.1.353で、Code Reviewはコンパイラや型チェッカーが捕まえるエラーを探さなくなり、コードを動かしたときに出るバグに指摘を絞ります。管理設定の費用CSVには、プルリクエストごとのレビュー回数と費用の行が加わりました。", "why": "AIレビューの指摘を、突き合わせやすくなります。" },
-   "en": { "title": "Claude Code 2.1.353: Code Review focuses on bugs that show up at runtime", "summary": "In Claude Code 2.1.353, Code Review stops looking for errors your compiler or type checker would catch, so its comments focus on bugs that show up when the code runs. The admin cost CSV adds a per-pull-request row with review count and cost.", "why": "The AI review you cross-check now spends its comments on real bugs." }
+   "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+   "source": "Claude Blog",
+   "published": "2026-12-17",
+   "ja": { "title": "新しいモデルの比べ方、6チームの4つの実践", "summary": "Optiver・Deloitte・Factoryなど6チームが、新しいモデルをどう評価しているかをまとめた記事です。Optiverの88問の試験では、Opus 5.5のmediumが75.7%、Opus 5のextra-highが75.0%でした。実務から評価を作る、effortごとに測り直す、などを勧めています。", "why": "突き合わせて比べるあなたの、そのまま使える手本です。" },
+   "en": { "title": "How to evaluate new models: four best practices from six teams", "summary": "The article covers how six teams, including Optiver, Deloitte and Factory, evaluate new models. On Optiver's 88-question exam, Opus 5.5 at medium effort scored 75.7% against 75.0% for Opus 5 at extra-high; advice includes building evals from real work and re-testing every effort level.", "why": "It's a ready-made playbook for the comparisons you like to run." }
   },
   "air-pioneer": {
-   "url": "https://huggingface.co/blog/tokenizers-v1-release",
-   "source": "Hugging Face",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "source": "Anthropic",
    "published": "2026-12-16",
-   "ja": { "title": "tokenizers v1.0.0、WebAssembly版も登場", "summary": "Hugging Faceがtokenizers 1.0.0を公開しました。0.23より最大50倍速く、99.99%のエンコードで同じトークンIDになるとされています。npmの tokenizers-wasm（展開後2MB未満）というWebAssembly版も加わりました。学習用のAPIはまだありません。", "why": "ブラウザで動く試作に、すぐ組み込めそうです。" },
-   "en": { "title": "tokenizers v1.0.0 ships, with WebAssembly bindings", "summary": "Hugging Face released tokenizers 1.0.0, which it says is up to 50x faster than 0.23 and produces the same token IDs in 99.99% of encodes. It adds WebAssembly bindings as tokenizers-wasm on npm, under 2 MB unpacked; there is no training API yet.", "why": "You could drop it into a browser prototype this afternoon." }
+   "ja": { "title": "AIエージェントが機器を動かす規格MHS、Armと前進", "summary": "AnthropicがArmとともに、Model Hardware Standard（MHS）を進めると発表しました。AIエージェントが物理的な機器を安全に操作するための仕様で、いまはリサーチプレビューです。オープンソース化の準備も進めているとしています。", "why": "あなたの試作が、画面の外まで広がるかもしれません。" },
+   "en": { "title": "Anthropic advances the Model Hardware Standard with Arm", "summary": "Anthropic announced work with Arm on the Model Hardware Standard, a specification that lets AI agents safely operate physical devices. It is in research preview, and Anthropic says it is preparing to make the standard open source.", "why": "Your next prototype might reach beyond the screen." }
   },
   "air-steady": {
-   "url": "https://openai.com/index/how-we-built-intelligent-ui/",
-   "source": "OpenAI",
-   "published": "2026-12-18",
-   "ja": { "title": "ChatGPTのIntelligent UI、設計の裏側", "summary": "OpenAIが、回答ごとに画面を組み立てるIntelligent UIの設計を解説しました。サーバー側のコンパイラ、クライアントのランタイム、各プラットフォームの描画の3層です。初期の負荷試験でサーバーCPUは2倍超になり、公開までに増分を1桁台前半の%に抑えました。", "why": "作る前に詰め、あとで削った設計の記録です。" },
-   "en": { "title": "How OpenAI built Intelligent UI in ChatGPT", "summary": "OpenAI describes the design of Intelligent UI: a server-side compiler, a client runtime and platform-native renderers. Early load tests more than doubled server CPU usage, and by launch the incremental cost was a low single-digit percentage.", "why": "It's a design write-up where the plan came first and the excess got cut." }
+   "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+   "source": "Claude Blog",
+   "published": "2026-12-17",
+   "ja": { "title": "AIネイティブな開発工程、どこから始めるか", "summary": "AIネイティブな開発工程への進め方を示すガイドが公開されました。全体の目標を決める、待ち時間がいちばん長い詰まりを見つける、それを1チームで直す、の3段です。目標の例として、チケットからデプロイまでの中央値を30日で20日から15日に縮める、を挙げています。", "why": "まず的を絞る、というあなたの進め方そのものです。" },
+   "en": { "title": "The path to an AI-native SDLC: where and how to start", "summary": "A new guide recommends three steps: agree on overall targets, find the bottleneck with the longest wait, and fix it with one team. Its example target is cutting median days from ticket to deploy from 20 to 15 in 30 days.", "why": "It plans first and narrows the scope, just the way you work." }
   },
   "air-flex": {
-   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "source": "Hugging Face (IBM Granite)",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "source": "Hugging Face",
    "published": "2026-12-17",
-   "ja": { "title": "Granite Switch 4.1.2、引用生成などをMCPサーバーで", "summary": "IBMのGranite Switch 4.1.2では、問いの明確化・回答可能性の判定・ハルシネーション検出・引用生成の機能がMCPサーバーとして提供されます。記事は、あいまいな78の会話のうち67で確認の質問を返し、機能なしでは31だったとしています。", "why": "根拠を示す部分を、道具として足せます。" },
-   "en": { "title": "Granite Switch 4.1.2 ships citation and hallucination checks as an MCP server", "summary": "IBM's Granite Switch 4.1.2 ships query clarification, answerability, hallucination detection and citation generation as an MCP server. The post cites a clarifying question in 67 of 78 ambiguous conversations, versus 31 without the adapters.", "why": "You can add citation and grounding checks to your research as a tool." }
+   "ja": { "title": "AIを評価する72組織の名簿をHugging Faceが公開", "summary": "Hugging Faceが、AIの評価に関わる72組織を調べられる名簿「Third-Party AI Evaluator Rolodex」を公開しました。うち31組織は、公開前または組織内でのアクセスが記録されていました。ベンチマークと評価ツールの両方を公開していたのは20組織（28%）です。", "why": "誰が評価したのかまで、あなたなら辿りたくなるはず。" },
+   "en": { "title": "Hugging Face maps 72 organizations that evaluate AI", "summary": "Hugging Face introduced the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organizations involved in AI evaluation. Of these, 31 had documented pre-release or embedded access, and 20 (28%) published both benchmarks and evaluation tools.", "why": "You can now trace who actually evaluated a model, and how." }
   },
   "water-pioneer": {
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "source": "OpenAI",
+   "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+   "source": "Google Developers Blog",
    "published": "2026-12-18",
-   "ja": { "title": "GPT-Live-1.2登場、聞く・話す・見るを同時に", "summary": "OpenAIがGPT-Live-1.2を発表しました。全二重の映像に対応し、聞く・話す・見るを同時にこなします。ChatGPTのPlus・Pro・Business・Enterpriseで既定の音声モデルになり、APIでは声が10種類増えて40種類になりました。", "why": "新しい子が来ました。声と話し方を確かめては。" },
-   "en": { "title": "OpenAI introduces GPT-Live-1.2 with full-duplex video", "summary": "OpenAI introduced GPT-Live-1.2, which adds native full-duplex video so it can listen, speak and see at the same time. It is the default voice model for ChatGPT Plus, Pro, Business and Enterprise, and the API gains 10 new voices for a total of 40.", "why": "A new model is here, so go hear how it talks." }
+   "ja": { "title": "考えすぎないGemma 4、思考トークンを44.4%削減", "summary": "GoogleのBigQueryとTunixのチームが、Gemma 4 31Bを強化学習で調整した結果を公開しました。2つのSQLベンチマークで、思考トークンは平均44.4%減りました。BIRD-devの正答率は55.53%から58.01%に上がっています。", "why": "同じ子でも、育て方で性格が変わるのが見えますよ。" },
+   "en": { "title": "RL-tuned Gemma 4 thinks 44.4% less on SQL benchmarks", "summary": "Google's BigQuery and Tunix teams fine-tuned Gemma 4 31B with reinforcement learning. Across two multi-turn SQL benchmarks, mean thinking tokens fell 44.4%, and BIRD-dev execution accuracy rose from 55.53% to 58.01%.", "why": "You can see how tuning changes the way a model thinks." }
   },
   "water-steady": {
    "url": "https://code.claude.com/docs/en/changelog",
    "source": "Claude Code Changelog",
-   "published": "2026-12-18",
-   "ja": { "title": "Claude Code 2.1.353、自動圧縮中に送った言葉も読まれる", "summary": "Claude Code 2.1.353で、Bedrock・Vertex・Foundryとテレメトリ無効時の自動圧縮が改善され、圧縮中に送ったメッセージを直後に読むようになりました。デスクトップアプリで使ったセッションの claude --resume も読みやすくなっています。", "why": "長い対話を、途切れずに続けやすくなります。" },
-   "en": { "title": "Claude Code 2.1.353 reads messages you send during auto-compact", "summary": "Claude Code 2.1.353 improves auto-compact on Bedrock, Vertex and Foundry, and with telemetry off: Claude reads messages sent during it right after. claude --resume is also improved for sessions you used in the desktop app.", "why": "Your long conversation with the same partner gets easier to keep going." }
+   "published": "2026-12-17",
+   "ja": { "title": "Claude Code 2.1.352、長いセッションの不具合を修正", "summary": "Claude Code 2.1.352で、とても長いセッションの記録が圧縮のたびにギガバイト単位で膨らみ、再開が遅くなる不具合が直りました。ヘッドレス・SDK・クラウドのセッションが、再開時にそれまでの会話を失う不具合も修正されています。", "why": "長く続けてきたあなたの対話が、途切れにくくなります。" },
+   "en": { "title": "Claude Code 2.1.352 fixes long sessions that grew and resumed slowly", "summary": "Claude Code 2.1.352 fixes very long sessions' transcripts growing by gigabytes and resuming slowly. It also fixes headless, SDK and cloud sessions losing their earlier conversation on resume.", "why": "Your long-running conversations should now pick up more smoothly." }
   },
   "water-flex": {
-   "url": "https://code.claude.com/docs/en/changelog",
-   "source": "Claude Code Changelog",
-   "published": "2026-12-18",
-   "ja": { "title": "Claude Code 2.1.353、定期タスクの失敗も知らせてくれる", "summary": "Claude Code 2.1.353で、Web版の定期タスクは、実行が始まったあと失敗したときにも通知できるようになりました。クラウドとRemote Controlのセッションでは、ワークフローが再起動のあと自分で続きを進められます。", "why": "任せたあとの様子を、向こうから知らせてくれます。" },
-   "en": { "title": "Claude Code 2.1.353 can tell you when a scheduled task run fails", "summary": "In Claude Code 2.1.353, scheduled tasks on the web can now also notify you when a run starts but then fails. In cloud and Remote Control sessions, workflows can continue by themselves after a restart.", "why": "You can hand work off and still hear about it when a run fails." }
+   "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+   "source": "Claude Blog",
+   "published": "2026-12-16",
+   "ja": { "title": "Claude CodeチームのArtifactsの使い方", "summary": "Claude Codeのチームが、Artifactsの使い方を紹介しました。短い間だけ役立つものと、持ち主と手入れが要る「生きた」ものを分けています。生きたArtifactは、定期タスク（リサーチプレビュー）や、開くたびにデータを取るコネクタで最新に保てます。", "why": "更新まで任せておける形が、あなたに合いそうです。" },
+   "en": { "title": "How the Claude Code team uses Artifacts", "summary": "The Claude Code team separates ephemeral artifacts from living ones, which need an owner and upkeep. Living artifacts can stay current through scheduled tasks, in research preview, or through connectors that pull live data on each visit.", "why": "You can hand off the upkeep and let the page refresh itself." }
   }
  }
 }
