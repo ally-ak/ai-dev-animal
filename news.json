@@ -1,89 +1,89 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-20",
  "items": {
   "fire-pioneer": {
-   "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+   "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
    "source": "GitHub Changelog",
-   "published": "2026-12-16",
-   "ja": { "title": "GitHub CopilotがXcodeで一般提供に", "summary": "Xcode 27.3で、Xcodeに組み込みのコーディングアシスタントからGitHub Copilotを、ベータ版のXcodeなしで使えるようになりました。Copilotのすべてのプランが対象で、Xcodeの Settings > Intelligence から設定します。", "why": "正式版になったばかりです。今日Xcodeで試してみては。" },
-   "en": { "title": "GitHub Copilot is now generally available in Xcode", "summary": "With Xcode 27.3, you can use GitHub Copilot in Xcode's built-in coding assistant without a beta version of Xcode. All Copilot plans are supported, and setup is under Xcode > Settings > Intelligence.", "why": "It just went GA, so you can try it in Xcode today." }
+   "published": "2026-12-18",
+   "ja": { "title": "Gemini HeliumがGitHub Copilotで一般提供に", "summary": "GoogleのGemini HeliumがGitHub Copilotで一般提供になりました。従量課金のCopilot Pro・Pro+・Max・Business・Enterpriseで使え、VS CodeやCopilot CLIなどで選べます。展開は段階的です。", "why": "新しいモデルが選べるようになりました。今日試してみては。" },
+   "en": { "title": "Gemini Helium is now generally available in GitHub Copilot", "summary": "Google's Gemini Helium is now generally available in GitHub Copilot on Pro, Pro+, Max, Business and Enterprise plans with usage-based billing. It can be picked in VS Code, Copilot CLI and other clients, and the rollout is gradual.", "why": "A new model just landed in your picker, so try it today." }
   },
   "fire-steady": {
-   "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-17",
-   "ja": { "title": "クラウドのCopilotを、dotfilesで自分仕様に", "summary": "クラウドのCopilotが、dotfilesリポジトリの .copilot ディレクトリを読むようになりました。自分のスキル・カスタムエージェント・カスタム指示を、手元の .copilot と同じフォルダ構成のまま使えます。", "why": "育ててきた設定を、クラウドにもそのまま持ち込めます。" },
-   "en": { "title": "Customize GitHub Copilot in the cloud with dotfiles", "summary": "Copilot in the cloud now reads a .copilot directory from your dotfiles repository. Personal skills, custom agents and custom instructions follow the same folder structure as your local .copilot directory.", "why": "The setup you've been tuning locally can follow you to the cloud." }
-  },
-  "fire-flex": {
    "url": "https://code.claude.com/docs/en/changelog",
    "source": "Claude Code Changelog",
-   "published": "2026-12-16",
-   "ja": { "title": "Claude Code 2.1.349、サブエージェント上限が64に", "summary": "Claude Code 2.1.349で、サブエージェントの既定の上限が20から64になりました（メモリが4GB以下なら32）。CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS で上書きできます。", "why": "同時に走らせられる数が、ぐっと増えました。" },
-   "en": { "title": "Claude Code 2.1.349 raises the default subagent limit to 64", "summary": "Claude Code 2.1.349 changes the default subagent limit from 20 to 64, or 32 on machines with 4 GB of memory or less. CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS overrides it.", "why": "You can now run far more agents side by side by default." }
+   "published": "2026-12-17",
+   "ja": { "title": "Claude Code 2.1.352、MCPツールの引数ごとに拒否・確認", "summary": "Claude Code 2.1.352で、設定ファイルにMCPツールの引数1つを対象にした deny・ask ルールを書けるようになりました。macOSでは sandbox.network.allowLocalPorts で、サンドボックス内のコマンドに特定のlocalhostポートを許可できます。", "why": "育ててきた設定を、もう一段細かく詰められます。" },
+   "en": { "title": "Claude Code 2.1.352 adds deny and ask rules for one MCP tool parameter", "summary": "Claude Code 2.1.352 lets settings files hold deny and ask rules on one parameter of an MCP tool. On macOS, sandbox.network.allowLocalPorts lets sandboxed commands connect to specific localhost ports.", "why": "You can tune the settings you've been growing one level finer." }
+  },
+  "fire-flex": {
+   "url": "https://huggingface.co/blog/smolswarm",
+   "source": "Hugging Face",
+   "published": "2026-12-17",
+   "ja": { "title": "SmolSwarm、4体で16体ぶんの正答率に", "summary": "Qwen3.5-9Bを、自分の成功した協調の記録4,119件で調整したSmolSwarm-9Bが公開されました。AoPS Benchでは4体で正答率76.0%・1問あたり約75,600トークン、元のモデル16体は74.6%・約360,000トークンでした。", "why": "少ない数で安く並べる、という選び方が増えます。" },
+   "en": { "title": "SmolSwarm: four agents match sixteen on AoPS Bench", "summary": "SmolSwarm-9B is Qwen3.5-9B fine-tuned on 4,119 of its own successful swarm trajectories. On AoPS Bench, four agents reach 76.0% using about 75,600 output tokens per problem, versus 74.6% and about 360,000 tokens for sixteen base-model agents.", "why": "You get a cheaper way to run a small team of agents in parallel." }
   },
   "earth-pioneer": {
-   "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-17",
-   "ja": { "title": "GitHub MCPサーバーで、コード品質の指摘を一覧できる", "summary": "GitHub MCPサーバーに list_code_quality_findings ツールが加わり、エージェントが未解決または却下済みの指摘を一覧できるようになりました。GitHub TeamとEnterprise Cloudで使えます。", "why": "「完了」と言われたあと、残った指摘を自分で確かめられます。" },
-   "en": { "title": "List GitHub Code Quality findings with the GitHub MCP server", "summary": "The GitHub MCP server adds a list_code_quality_findings tool, so agents can list open or dismissed findings, sort them and page through results. It is available on GitHub Team and GitHub Enterprise Cloud.", "why": "After an agent says \"done\", you can check what findings are still open." }
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI",
+   "published": "2026-12-18",
+   "ja": { "title": "エージェントが何をしたか、研究者は43%で確信なし", "summary": "OpenAIが社内の調査を公開しました。研究者94人への540問の調査で、エージェントが何をしたか確信が持てなかった割合は43%でした。研究者があとで異議を唱えた判断は約6%で、Codexが最終回答で明かしていたのはその半分弱でした。", "why": "「完了」を自分で確かめる理由が、数字で出ています。" },
+   "en": { "title": "OpenAI: researchers were unsure what their agent did 43% of the time", "summary": "OpenAI published internal findings from a survey of 94 researchers answering 540 comprehension questions; they were unsure what their agent had done 43% of the time. Researchers later objected to about 6% of Codex's design decisions, and Codex disclosed just under half of those.", "why": "Here are numbers behind your habit of checking what the agent really did." }
   },
   "earth-steady": {
-   "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+   "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
    "source": "GitHub Changelog",
-   "published": "2026-12-16",
-   "ja": { "title": "GitHub CLI、新しいサインインは期限つきトークンが既定に", "summary": "GitHub CLI 2.108から、gh auth login のOAuthデバイスフローは既定で短命のトークンを要求します。既存の認証情報は自動では変わらず、gh auth logout のあとに gh auth login し直すことが勧められています。", "why": "守りの仕組みが、既定で一段厚くなりました。" },
-   "en": { "title": "GitHub CLI: Expiring tokens by default for new sign-ins", "summary": "From GitHub CLI 2.108, gh auth login via the OAuth device flow requests short-lived tokens by default. Existing credentials do not change automatically; GitHub recommends gh auth logout followed by gh auth login.", "why": "One more safeguard that is now on by default for you." }
+   "published": "2026-12-18",
+   "ja": { "title": "GitHub Apps、Actionsのワークフローを秘密鍵なしで信頼", "summary": "GitHub AppsのActions向けワークロード連携がパブリックプレビューになりました。ワークフローのOIDCトークンを短命のインストールアクセストークンに交換するので、アプリの秘密鍵を保存せずに済みます。1つのアプリに最大10件のポリシーを置けます。", "why": "CIに置く秘密鍵を、ひとつ減らせます。" },
+   "en": { "title": "GitHub Apps now trust Actions workflows as credentials", "summary": "GitHub Apps workload federation for Actions workflows is in public preview. A workflow's OIDC token is exchanged for a short-lived installation access token, so the app's private key no longer has to be stored; each app can have up to 10 policies.", "why": "You can take one more stored private key out of your CI." }
   },
   "earth-flex": {
-   "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
-   "source": "OpenAI Developer Community",
-   "published": "2026-12-11",
-   "ja": { "title": "GPT-6.3 Astra、Terminal-Bench 4.1で67.3%", "summary": "OpenAIの発表では、GPT-6.3 AstraはTerminal-Bench 4.1で67.3%でした。同じ表で、Claude Opus 5.5とClaude Fable 5.2は65.8%、Gemini 4 Neonは61.2%とされています。", "why": "同じベンチマークの数字で、モデルを突き合わせられます。" },
-   "en": { "title": "GPT-6.3 Astra scores 67.3% on Terminal-Bench 4.1", "summary": "OpenAI's announcement reports GPT-6.3 Astra at 67.3% on Terminal-Bench 4.1. The same comparison lists Claude Opus 5.5 and Claude Fable 5.2 at 65.8% and Gemini 4 Neon at 61.2%.", "why": "You get one benchmark to compare the models side by side." }
+   "url": "https://code.claude.com/docs/en/changelog",
+   "source": "Claude Code Changelog",
+   "published": "2026-12-18",
+   "ja": { "title": "Claude Code 2.1.353、レビューは実行時のバグに集中", "summary": "Claude Code 2.1.353で、Code Reviewはコンパイラや型チェッカーが捕まえるエラーを探さなくなり、コードを動かしたときに出るバグに指摘を絞ります。管理設定の費用CSVには、プルリクエストごとのレビュー回数と費用の行が加わりました。", "why": "AIレビューの指摘を、突き合わせやすくなります。" },
+   "en": { "title": "Claude Code 2.1.353: Code Review focuses on bugs that show up at runtime", "summary": "In Claude Code 2.1.353, Code Review stops looking for errors your compiler or type checker would catch, so its comments focus on bugs that show up when the code runs. The admin cost CSV adds a per-pull-request row with review count and cost.", "why": "The AI review you cross-check now spends its comments on real bugs." }
   },
   "air-pioneer": {
-   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-   "source": "Google Developers Blog",
-   "published": "2026-12-17",
-   "ja": { "title": "Gemma 4がデスクトップで最大1.6倍速く動く", "summary": "LiteRTにデスクトップ向けの新しいGPU・NPUバックエンドが加わり、Gemma 4が最大1.6倍速く動くとされています。NVIDIA TensorRT RTX、Apple Core AI、OpenVINOに対応します。", "why": "手元のPCで動くAIの試作が、作りやすくなります。" },
-   "en": { "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators", "summary": "LiteRT adds new GPU and NPU desktop backends, and Google says Gemma 4 models run up to 1.6x faster on desktop. The backends cover NVIDIA TensorRT RTX, Apple Core AI and the OpenVINO toolkit.", "why": "Prototypes that run a model on your own machine just got easier." }
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "source": "Hugging Face",
+   "published": "2026-12-16",
+   "ja": { "title": "tokenizers v1.0.0、WebAssembly版も登場", "summary": "Hugging Faceがtokenizers 1.0.0を公開しました。0.23より最大50倍速く、99.99%のエンコードで同じトークンIDになるとされています。npmの tokenizers-wasm（展開後2MB未満）というWebAssembly版も加わりました。学習用のAPIはまだありません。", "why": "ブラウザで動く試作に、すぐ組み込めそうです。" },
+   "en": { "title": "tokenizers v1.0.0 ships, with WebAssembly bindings", "summary": "Hugging Face released tokenizers 1.0.0, which it says is up to 50x faster than 0.23 and produces the same token IDs in 99.99% of encodes. It adds WebAssembly bindings as tokenizers-wasm on npm, under 2 MB unpacked; there is no training API yet.", "why": "You could drop it into a browser prototype this afternoon." }
   },
   "air-steady": {
-   "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
-   "source": "Google Developers Blog",
-   "published": "2026-12-17",
-   "ja": { "title": "Gemini EnterpriseのエージェントをA2Aで呼ぶ設計ガイド", "summary": "登録したカスタムエージェントに、A2Aプロトコル0.3.0で話せる管理されたプロキシが付きます。記事は message:send、message:stream、card の3つのエンドポイントと、streamAssistとの違いを説明しています。", "why": "つなぎ方を、コードを書く前に整理できます。" },
-   "en": { "title": "Calling Gemini Enterprise agents with A2A", "summary": "Registered custom agents get a managed A2A proxy that speaks A2A protocol version 0.3.0 over HTTP+JSON. The post covers three endpoints (message:send, message:stream and card) and how the proxy differs from streamAssist.", "why": "You can settle how agents connect before you write any code." }
+   "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+   "source": "OpenAI",
+   "published": "2026-12-18",
+   "ja": { "title": "ChatGPTのIntelligent UI、設計の裏側", "summary": "OpenAIが、回答ごとに画面を組み立てるIntelligent UIの設計を解説しました。サーバー側のコンパイラ、クライアントのランタイム、各プラットフォームの描画の3層です。初期の負荷試験でサーバーCPUは2倍超になり、公開までに増分を1桁台前半の%に抑えました。", "why": "作る前に詰め、あとで削った設計の記録です。" },
+   "en": { "title": "How OpenAI built Intelligent UI in ChatGPT", "summary": "OpenAI describes the design of Intelligent UI: a server-side compiler, a client runtime and platform-native renderers. Early load tests more than doubled server CPU usage, and by launch the incremental cost was a low single-digit percentage.", "why": "It's a design write-up where the plan came first and the excess got cut." }
   },
   "air-flex": {
-   "url": "https://huggingface.co/blog/recall-eval",
-   "source": "Hugging Face",
-   "published": "2026-12-09",
-   "ja": { "title": "エージェントの記憶は答えを探せるか、recall-eval", "summary": "Hugging Faceが、エージェントの記憶検索を測るデータセットrecall-evalを公開しました。英語・中国語・ポルトガル語の676問からなり、コーディングエージェントの記録ではBM25の上位30件が19〜33%の問いで答えを外します。", "why": "探したい根拠に、検索が届いているかを測れます。" },
-   "en": { "title": "Can your agent's memory find the answer? Introducing recall-eval", "summary": "Hugging Face introduced recall-eval, a dataset of 676 questions in English, Chinese and Portuguese for testing agent memory retrieval. On coding-agent transcripts, BM25's top 30 misses the answer for 19% to 33% of questions.", "why": "You can measure whether a search actually reaches the source you need." }
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "source": "Hugging Face (IBM Granite)",
+   "published": "2026-12-17",
+   "ja": { "title": "Granite Switch 4.1.2、引用生成などをMCPサーバーで", "summary": "IBMのGranite Switch 4.1.2では、問いの明確化・回答可能性の判定・ハルシネーション検出・引用生成の機能がMCPサーバーとして提供されます。記事は、あいまいな78の会話のうち67で確認の質問を返し、機能なしでは31だったとしています。", "why": "根拠を示す部分を、道具として足せます。" },
+   "en": { "title": "Granite Switch 4.1.2 ships citation and hallucination checks as an MCP server", "summary": "IBM's Granite Switch 4.1.2 ships query clarification, answerability, hallucination detection and citation generation as an MCP server. The post cites a clarifying question in 67 of 78 ambiguous conversations, versus 31 without the adapters.", "why": "You can add citation and grounding checks to your research as a tool." }
   },
   "water-pioneer": {
-   "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
-   "source": "OpenAI Developer Community",
-   "published": "2026-12-11",
-   "ja": { "title": "GPT-6.3 Astra登場、音声と動画をそのまま理解", "summary": "OpenAIがGPT-6.3 Astraを発表しました。音声と動画をそのまま理解でき、長い作業を続けるpersistent modeがCodexとResponses APIで使えます。API価格はGPT-6.2 Astraから据え置きです。", "why": "新しい子が来ました。どんな相手か、話して確かめては。" },
-   "en": { "title": "OpenAI introduces GPT-6.3 Astra with native audio and video understanding", "summary": "OpenAI introduced GPT-6.3 Astra with native audio and video understanding and a persistent mode for long-running tasks in Codex and the Responses API. API pricing is unchanged from GPT-6.2 Astra.", "why": "A new model has arrived, so go see what it's like to work with." }
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "source": "OpenAI",
+   "published": "2026-12-18",
+   "ja": { "title": "GPT-Live-1.2登場、聞く・話す・見るを同時に", "summary": "OpenAIがGPT-Live-1.2を発表しました。全二重の映像に対応し、聞く・話す・見るを同時にこなします。ChatGPTのPlus・Pro・Business・Enterpriseで既定の音声モデルになり、APIでは声が10種類増えて40種類になりました。", "why": "新しい子が来ました。声と話し方を確かめては。" },
+   "en": { "title": "OpenAI introduces GPT-Live-1.2 with full-duplex video", "summary": "OpenAI introduced GPT-Live-1.2, which adds native full-duplex video so it can listen, speak and see at the same time. It is the default voice model for ChatGPT Plus, Pro, Business and Enterprise, and the API gains 10 new voices for a total of 40.", "why": "A new model is here, so go hear how it talks." }
   },
   "water-steady": {
-   "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
-   "source": "Claude Changelog",
-   "published": "2026-12-15",
-   "ja": { "title": "Claude Codeで、声で会話できるように", "summary": "WebとデスクトップのClaude Codeで、セッションの「Talk to Claude」を選ぶと音声で会話できます。Pro・Max・Ultra・Teamプランでベータ提供され、クラウドとローカルのどちらのセッションでも使えます。", "why": "いつもの対話を、声でそのまま続けられます。" },
-   "en": { "title": "Voice conversations in Claude Code", "summary": "You can talk to Claude in a voice conversation in Claude Code on web and desktop by selecting \"Talk to Claude\" in a session. It is in beta on Pro, Max, Ultra and Team plans, in cloud and local sessions.", "why": "You can keep your ongoing conversation going by simply talking." }
+   "url": "https://code.claude.com/docs/en/changelog",
+   "source": "Claude Code Changelog",
+   "published": "2026-12-18",
+   "ja": { "title": "Claude Code 2.1.353、自動圧縮中に送った言葉も読まれる", "summary": "Claude Code 2.1.353で、Bedrock・Vertex・Foundryとテレメトリ無効時の自動圧縮が改善され、圧縮中に送ったメッセージを直後に読むようになりました。デスクトップアプリで使ったセッションの claude --resume も読みやすくなっています。", "why": "長い対話を、途切れずに続けやすくなります。" },
+   "en": { "title": "Claude Code 2.1.353 reads messages you send during auto-compact", "summary": "Claude Code 2.1.353 improves auto-compact on Bedrock, Vertex and Foundry, and with telemetry off: Claude reads messages sent during it right after. claude --resume is also improved for sessions you used in the desktop app.", "why": "Your long conversation with the same partner gets easier to keep going." }
   },
   "water-flex": {
-   "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
-   "source": "Claude Changelog",
-   "published": "2026-12-15",
-   "ja": { "title": "Claude Code、MCPサーバーのイベントを受け取れる", "summary": "Claude Codeが、対応するMCPサーバーのイベント（ビルドの完了など）を購読できるようになりました。Pro・Max・Ultraプラン向けの任意参加のベータで、v2.1.345以降と環境変数の設定が必要です。", "why": "終わったら知らせてもらい、あとは任せておけます。" },
-   "en": { "title": "MCP events are now in beta in Claude Code", "summary": "Claude Code can subscribe to events from MCP servers that offer them, such as a build finishing. It is an opt-in beta on Pro, Max and Ultra plans and requires Claude Code v2.1.345 or later.", "why": "Let it wait for the event and pick the work up for you." }
+   "url": "https://code.claude.com/docs/en/changelog",
+   "source": "Claude Code Changelog",
+   "published": "2026-12-18",
+   "ja": { "title": "Claude Code 2.1.353、定期タスクの失敗も知らせてくれる", "summary": "Claude Code 2.1.353で、Web版の定期タスクは、実行が始まったあと失敗したときにも通知できるようになりました。クラウドとRemote Controlのセッションでは、ワークフローが再起動のあと自分で続きを進められます。", "why": "任せたあとの様子を、向こうから知らせてくれます。" },
+   "en": { "title": "Claude Code 2.1.353 can tell you when a scheduled task run fails", "summary": "In Claude Code 2.1.353, scheduled tasks on the web can now also notify you when a run starts but then fails. In cloud and Remote Control sessions, workflows can continue by themselves after a restart.", "why": "You can hand work off and still hear about it when a run fails." }
   }
  }
 }
