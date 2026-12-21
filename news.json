@@ -1,89 +1,89 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "items": {
   "fire-pioneer": {
-   "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
-   "source": "Claude Blog",
-   "published": "2026-12-16",
-   "ja": { "title": "Claudeアカウントでプラグインにサインイン（ベータ）", "summary": "開発者は、プラグインのMCPサーバーや自分のアプリ・サイトのログイン画面に、Claudeでのサインインを足せるようになりました（ベータ）。Free・Pro・Max・Ultra・Teamで使え、Claudeのクレジットや利用枠は含まれません。", "why": "出たばかりの機能です。今日のうちに試してみては。" },
-   "en": { "title": "Sign in to plugins with a Claude account, now in beta", "summary": "Developers can add Claude as a sign-in option from their plugin's MCP server and on their own app or website login page, in beta. It is available on Free, Pro, Max, Ultra and Team plans and does not include Claude credits or plan usage.", "why": "It's a brand-new feature, so you can try it today." }
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "source": "Google",
+   "published": "2026-12-15",
+   "ja": { "title": "Gemini Decision 2 が提供開始", "summary": "Googleが判断用モデル Gemini Decision 2 を発表しました。Google AI StudioのGemini Decisions APIで使え、料金は入力100万トークンあたり0.10ドル、出力は0ドルです。APIの応答は120〜170ミリ秒としています。", "why": "もう使える新しいモデルです。今日さわってみては。" },
+   "en": { "title": "Gemini Decision 2 is now available in the Gemini Decisions API", "summary": "Google announced Gemini Decision 2, a decision model available now through the Gemini Decisions API in Google AI Studio. It costs $0.10 per 1M input tokens with $0 output tokens, and Google cites end-to-end API latency of 120-170 ms.", "why": "It's a new model you can call today." }
   },
   "fire-steady": {
-   "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
-   "source": "Claude Developer Blog",
-   "published": "2026-12-16",
-   "ja": { "title": "Claude Codeのベストプラクティス、指示から設定へ", "summary": "Claude Codeのベストプラクティスは、プロンプトの書き方から設定の整え方へ移った、とする記事が公開されました。助言は「導く・承認する・確かめる・まとめて動かす」の4つに整理され、autoモードやdenyルール、サンドボックスを扱っています。", "why": "あなたが育ててきた設定を、見直す材料になります。" },
-   "en": { "title": "Rethinking Claude Code best practices: from prompting to setup", "summary": "A new post argues that Claude Code best practices have moved from prompting to setup. It groups its advice into steering, approving, checking and orchestrating, and covers auto mode, deny rules and sandboxing.", "why": "It gives you a fresh checklist for the setup you keep tuning." }
-  },
-  "fire-flex": {
-   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "source": "Hugging Face",
-   "published": "2026-12-18",
-   "ja": { "title": "Qwen4のコーディング用アダプター、出力トークンを削減", "summary": "Piコーディングエージェント向けに、3つの推論レベルを1つでまかなうLoRAアダプター Qwen4-35B-A3B-pi-adapted が公開されました。解けた課題あたりの出力トークンは、Terminal-Bench 2.1で9〜11%、SWE-bench Proで19〜33%減りました。", "why": "安く速く回せる手札が、あなたに1枚増えます。" },
-   "en": { "title": "One LoRA adapter for Qwen4 cuts output tokens in agentic coding", "summary": "Qwen4-35B-A3B-pi-adapted is a single LoRA adapter trained with RL for all three reasoning levels in the Pi coding agent. In paired evaluation, output tokens per solved attempt fell 9–11% on Terminal-Bench 2.1 and 19–33% on SWE-bench Pro.", "why": "You get one more cheap, fast model to slot into your lineup." }
-  },
-  "earth-pioneer": {
-   "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
-   "source": "Google Developers Blog",
-   "published": "2026-12-18",
-   "ja": { "title": "同じスキルを20回実行、合格率は約47〜68%に散らばる", "summary": "Googleが、自己進化するAIの6つの企業向けパターンを紹介しました。変更していない1つのスキルを89課題で20回動かすと、合格率は約47%から68%まで散らばりました。基準を23ポイント上回った候補が、最終テストで却下された例も載っています。", "why": "1回の「通った」を信じないあなたの勘を、数字が裏づけます。" },
-   "en": { "title": "Google: one unchanged skill scored 47% to 68% across 20 runs", "summary": "Google described six enterprise patterns for self-evolving AI. Across 20 runs of one unchanged skill on 89 tasks, the pass rate ranged from about 47% to 68%, and one candidate that beat its baseline by 23 points was rejected by the final test.", "why": "Here are numbers for why you never trust a single passing run." }
-  },
-  "earth-steady": {
-   "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-18",
-   "ja": { "title": "GitHubのAI Scan、弱い暗号の利用を警告", "summary": "GitHub code scanningのAI Scanが、弱い暗号や、耐量子暗号への移行で見直しが要りそうな従来の暗号の利用を指摘するようになりました（パブリックプレビュー）。AI Scanを使うリポジトリでは既定で有効で、Copilotのライセンスは不要です。", "why": "あなたの見張りの網に、暗号の項目が1つ加わります。" },
-   "en": { "title": "GitHub AI Scan adds alerts for weak and classical cryptography", "summary": "AI Scan in GitHub code scanning can now flag selected uses of weak cryptography and classical cryptography that may need review for a post-quantum migration, in public preview. It is on by default for repositories using AI Scan, and no Copilot license is required.", "why": "You get one more automatic check in your safety net." }
-  },
-  "earth-flex": {
-   "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
-   "source": "Claude Blog",
-   "published": "2026-12-17",
-   "ja": { "title": "新しいモデルの比べ方、6チームの4つの実践", "summary": "Optiver・Deloitte・Factoryなど6チームが、新しいモデルをどう評価しているかをまとめた記事です。Optiverの88問の試験では、Opus 5.5のmediumが75.7%、Opus 5のextra-highが75.0%でした。実務から評価を作る、effortごとに測り直す、などを勧めています。", "why": "突き合わせて比べるあなたの、そのまま使える手本です。" },
-   "en": { "title": "How to evaluate new models: four best practices from six teams", "summary": "The article covers how six teams, including Optiver, Deloitte and Factory, evaluate new models. On Optiver's 88-question exam, Opus 5.5 at medium effort scored 75.7% against 75.0% for Opus 5 at extra-high; advice includes building evals from real work and re-testing every effort level.", "why": "It's a ready-made playbook for the comparisons you like to run." }
-  },
-  "air-pioneer": {
-   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-   "source": "Anthropic",
-   "published": "2026-12-16",
-   "ja": { "title": "AIエージェントが機器を動かす規格MHS、Armと前進", "summary": "AnthropicがArmとともに、Model Hardware Standard（MHS）を進めると発表しました。AIエージェントが物理的な機器を安全に操作するための仕様で、いまはリサーチプレビューです。オープンソース化の準備も進めているとしています。", "why": "あなたの試作が、画面の外まで広がるかもしれません。" },
-   "en": { "title": "Anthropic advances the Model Hardware Standard with Arm", "summary": "Anthropic announced work with Arm on the Model Hardware Standard, a specification that lets AI agents safely operate physical devices. It is in research preview, and Anthropic says it is preparing to make the standard open source.", "why": "Your next prototype might reach beyond the screen." }
-  },
-  "air-steady": {
-   "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
-   "source": "Claude Blog",
-   "published": "2026-12-17",
-   "ja": { "title": "AIネイティブな開発工程、どこから始めるか", "summary": "AIネイティブな開発工程への進め方を示すガイドが公開されました。全体の目標を決める、待ち時間がいちばん長い詰まりを見つける、それを1チームで直す、の3段です。目標の例として、チケットからデプロイまでの中央値を30日で20日から15日に縮める、を挙げています。", "why": "まず的を絞る、というあなたの進め方そのものです。" },
-   "en": { "title": "The path to an AI-native SDLC: where and how to start", "summary": "A new guide recommends three steps: agree on overall targets, find the bottleneck with the longest wait, and fix it with one team. Its example target is cutting median days from ticket to deploy from 20 to 15 in 30 days.", "why": "It plans first and narrows the scope, just the way you work." }
-  },
-  "air-flex": {
-   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "source": "Hugging Face",
-   "published": "2026-12-17",
-   "ja": { "title": "AIを評価する72組織の名簿をHugging Faceが公開", "summary": "Hugging Faceが、AIの評価に関わる72組織を調べられる名簿「Third-Party AI Evaluator Rolodex」を公開しました。うち31組織は、公開前または組織内でのアクセスが記録されていました。ベンチマークと評価ツールの両方を公開していたのは20組織（28%）です。", "why": "誰が評価したのかまで、あなたなら辿りたくなるはず。" },
-   "en": { "title": "Hugging Face maps 72 organizations that evaluate AI", "summary": "Hugging Face introduced the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organizations involved in AI evaluation. Of these, 31 had documented pre-release or embedded access, and 20 (28%) published both benchmarks and evaluation tools.", "why": "You can now trace who actually evaluated a model, and how." }
-  },
-  "water-pioneer": {
-   "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
-   "source": "Google Developers Blog",
-   "published": "2026-12-18",
-   "ja": { "title": "考えすぎないGemma 4、思考トークンを44.4%削減", "summary": "GoogleのBigQueryとTunixのチームが、Gemma 4 31Bを強化学習で調整した結果を公開しました。2つのSQLベンチマークで、思考トークンは平均44.4%減りました。BIRD-devの正答率は55.53%から58.01%に上がっています。", "why": "同じ子でも、育て方で性格が変わるのが見えますよ。" },
-   "en": { "title": "RL-tuned Gemma 4 thinks 44.4% less on SQL benchmarks", "summary": "Google's BigQuery and Tunix teams fine-tuned Gemma 4 31B with reinforcement learning. Across two multi-turn SQL benchmarks, mean thinking tokens fell 44.4%, and BIRD-dev execution accuracy rose from 55.53% to 58.01%.", "why": "You can see how tuning changes the way a model thinks." }
-  },
-  "water-steady": {
    "url": "https://code.claude.com/docs/en/changelog",
    "source": "Claude Code Changelog",
+   "published": "2026-12-18",
+   "ja": { "title": "Claude Code 2.1.353、設定とフックの挙動を変更", "summary": "Claude Code 2.1.353で、ユーザー設定の disableAllHooks などが、プロジェクトの .claude/settings.json より優先されるようになりました。mcp_tool フックは見張っている操作を止められるようになり、MCPサーバーからのスキルは一般提供になりました。", "why": "あなたが育てた設定とフックに、直接かかわる変更です。" },
+   "en": { "title": "Claude Code 2.1.353 changes how settings and hooks behave", "summary": "In Claude Code 2.1.353, disableAllHooks and two other user settings now win over a project's .claude/settings.json. mcp_tool hooks can now block the action they guard, and skills from MCP servers are generally available.", "why": "These changes touch the settings and hooks you keep tuning." }
+  },
+  "fire-flex": {
+   "url": "https://huggingface.co/blog/smolswarm",
+   "source": "Hugging Face",
    "published": "2026-12-17",
-   "ja": { "title": "Claude Code 2.1.352、長いセッションの不具合を修正", "summary": "Claude Code 2.1.352で、とても長いセッションの記録が圧縮のたびにギガバイト単位で膨らみ、再開が遅くなる不具合が直りました。ヘッドレス・SDK・クラウドのセッションが、再開時にそれまでの会話を失う不具合も修正されています。", "why": "長く続けてきたあなたの対話が、途切れにくくなります。" },
-   "en": { "title": "Claude Code 2.1.352 fixes long sessions that grew and resumed slowly", "summary": "Claude Code 2.1.352 fixes very long sessions' transcripts growing by gigabytes and resuming slowly. It also fixes headless, SDK and cloud sessions losing their earlier conversation on resume.", "why": "Your long-running conversations should now pick up more smoothly." }
+   "ja": { "title": "SmolSwarm、4体の協力で16体と同等の正答率", "summary": "Hugging Faceが、協力のしかたを自己蒸留で学ばせた SmolSwarm-9B を公開しました。AoPS Benchでは4体で正答率76.0%、元のモデル16体は74.6%でした。1問あたりの出力トークンは約75,600と約360,000で、4.8分の1です。", "why": "並べて使うあなたに、少ない数で済む手が増えます。" },
+   "en": { "title": "SmolSwarm: four trained agents match sixteen on AoPS Bench", "summary": "Hugging Face released SmolSwarm-9B, fine-tuned on its own successful swarm trajectories. On AoPS Bench, four agents reach 76.0% with about 75,600 output tokens per problem, versus 74.6% and about 360,000 tokens for sixteen base-model agents.", "why": "You run agents in parallel, and this needs fewer of them." }
+  },
+  "earth-pioneer": {
+   "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/",
+   "source": "GitHub Changelog",
+   "published": "2026-12-15",
+   "ja": { "title": "Copilotのクラウド環境に端末とポート転送", "summary": "Copilotのクラウド環境で、ファイルブラウザ・ターミナル・ポート転送・Tailscale接続が一般提供になりました。ポート転送のURLは非公開で、GitHubにサインインした本人だけが開けます。ポート転送は12月中に全プランへ段階的に広がります。", "why": "AIの「できました」を、あなたの手で動かして確かめられます。" },
+   "en": { "title": "Copilot cloud sandboxes get a terminal, files and port forwarding", "summary": "A file browser, a terminal, port forwarding and Tailscale connectivity are now generally available for Copilot's cloud environment. Forwarded URLs are private to the signed-in user, and port forwarding is rolling out in phases to all Copilot plans in December.", "why": "You can run the agent's work yourself instead of trusting \"done\"." }
+  },
+  "earth-steady": {
+   "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+   "source": "GitHub Changelog",
+   "published": "2026-12-15",
+   "ja": { "title": "Copilotコードレビュー、3つの検査が一般提供に", "summary": "Copilotコードレビューで、Secret Protection AI Scan・依存関係の脆弱性・ライセンス適合の3つの検査と、Adaptive・Maxのレビュー強度が一般提供になりました。3つの検査は既定でオフです。2027年1月14日に、既定の強度がBalancedからAdaptiveへ変わります。", "why": "あなたのレビューの網に、足せる検査が3つ増えました。" },
+   "en": { "title": "Copilot code review: Max, Adaptive and three scans are now GA", "summary": "Adaptive and Max review effort, Secret Protection AI Scan, dependency vulnerability and license compliance scans are generally available in Copilot code review. The three scans are off by default, and the built-in default effort changes from Balanced to Adaptive on January 14, 2027.", "why": "You get three more checks to add to your review pipeline." }
+  },
+  "earth-flex": {
+   "url": "https://claude.com/changelog/also-shipped-december-14-2026",
+   "source": "Claude Changelog",
+   "published": "2026-12-19",
+   "ja": { "title": "/code-review --stack、積んだブランチを一度にレビュー", "summary": "Claude Codeの /code-review --stack で、ブランチと、その上に積んだブランチを1回でレビューできるようになりました。--comment を付けると、指摘はそれぞれのブランチのプルリクエストに届きます。12月14〜18日の週のまとめに載っています。", "why": "AIにレビューさせるあなたの、手間が1回で済みます。" },
+   "en": { "title": "/code-review --stack reviews a branch and its stack in one run", "summary": "Claude Code's /code-review --stack reviews a branch and its stacked branches in a single run. With --comment, each finding goes to its own branch's pull request, according to the roundup for December 14–18.", "why": "You already lean on AI review, and now a whole stack takes one run." }
+  },
+  "air-pioneer": {
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+   "source": "Google",
+   "published": "2026-12-08",
+   "ja": { "title": "画像モデル Nano Banana 3 がGeminiに登場", "summary": "Googleが新しい画像モデル Nano Banana 3 と、作り直した画像機能をGeminiで公開しました。参照画像などから作る独自スタイル、物体ごとの選択と編集、背景が透明な出力に対応します。一度に最大4枚、Google AI ProとUltraでは最大10枚を作れます。", "why": "思いついた絵を、その場で形にできる幅が広がります。" },
+   "en": { "title": "Nano Banana 3 brings new image tools to Gemini", "summary": "Google introduced Nano Banana 3, its newest image model, with a redesigned image experience in Gemini. It adds custom styles, object-level editing and transparent backgrounds, and creates up to four images at once, or up to 10 for Google AI Pro and Ultra subscribers.", "why": "You get more ways to turn an idea into something you can show." }
+  },
+  "air-steady": {
+   "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+   "source": "GitHub Changelog",
+   "published": "2026-12-10",
+   "ja": { "title": "Copilot、ツール呼び出しをプログラムでまとめる", "summary": "GitHub Copilotで、プログラムによるツール呼び出しがパブリックプレビューになりました。モデルが短いJavaScriptを書き、呼び出しをつなげる・繰り返す・出力を絞り込む、を run_program ツールで行います。全プランで使えますが、既定ではオフです。", "why": "要らない出力を先に削る、あなた好みのやり方です。" },
+   "en": { "title": "Programmatic tool calling in GitHub Copilot, in public preview", "summary": "Programmatic tool calling is in public preview for all GitHub Copilot plans, off by default. The model writes a short JavaScript program, run through a run_program tool, that chains calls, loops and filters output; each tool call still goes through normal permission prompts.", "why": "It filters out what you don't need before it reaches the context." }
+  },
+  "air-flex": {
+   "url": "https://code.claude.com/docs/en/changelog",
+   "source": "Claude Code Changelog",
+   "published": "2026-12-16",
+   "ja": { "title": "Claude Code 2.1.349、APIドキュメントを検索するプラグイン", "summary": "Claude Code 2.1.349に、Claude APIのドキュメントを検索する組み込みプラグイン「Claude Platform」が加わりました。Pro・Max・Ultraの対話型ターミナルセッションで使え、/plugin でオフにできます。MCPサーバーのイベント購読もベータで追加されました。", "why": "記憶でなく出典に当たる、あなたの調べ方に合います。" },
+   "en": { "title": "Claude Code 2.1.349 adds a plugin that searches the Claude API docs", "summary": "Claude Code 2.1.349 adds Claude Platform, a built-in plugin that searches the Claude API docs, on Pro, Max and Ultra in interactive terminal sessions; you can turn it off in /plugin. It also adds subscribing to events from MCP servers as an opt-in beta.", "why": "You like answers that go back to the source docs." }
+  },
+  "water-pioneer": {
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "source": "OpenAI",
+   "published": "2026-12-18",
+   "ja": { "title": "GPT-Live-1.2、聞く・話す・見るを同時に", "summary": "OpenAIが音声モデル GPT-Live-1.2 を発表しました。聞く・話す・見るを同時に行え、Plus・Pro・Business・Enterpriseの既定の音声モデルになります。ChatGPTには15の新しい声が加わり、11言語で合計41になりました。APIでも使えます。", "why": "声と話し方が変わりました。相性を確かめてみませんか。" },
+   "en": { "title": "OpenAI introduces GPT-Live-1.2 with full-duplex video", "summary": "OpenAI introduced GPT-Live-1.2, a voice model that can listen, speak and see at the same time, now the default voice model for Plus, Pro, Business and Enterprise users. ChatGPT gains 15 new voices, for 41 across 11 languages, and the model is available in the API.", "why": "The voices and the way it talks have changed, so see if it suits you." }
+  },
+  "water-steady": {
+   "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+   "source": "Claude Changelog",
+   "published": "2026-12-15",
+   "ja": { "title": "Claude Codeで音声の会話ができるように（ベータ）", "summary": "ウェブ版とデスクトップ版のClaude Codeで、Claudeと声で会話できるようになりました。セッションで「Talk to Claude」を選ぶと始まり、Claudeは頼まれた作業をしながら会話を続けて報告します。Pro・Max・Ultra・Teamでベータ提供です。", "why": "話しながら進めるあなたの対話が、声でも続けられます。" },
+   "en": { "title": "Voice conversations in Claude Code, now in beta", "summary": "Claude Code on web and desktop now supports voice conversations: select \"Talk to Claude\" in a session, and Claude keeps talking while it does what you ask and reports back. It works in cloud and local sessions, in beta on Pro, Max, Ultra and Team plans.", "why": "You can keep your long conversation going out loud." }
   },
   "water-flex": {
-   "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
-   "source": "Claude Blog",
-   "published": "2026-12-16",
-   "ja": { "title": "Claude CodeチームのArtifactsの使い方", "summary": "Claude Codeのチームが、Artifactsの使い方を紹介しました。短い間だけ役立つものと、持ち主と手入れが要る「生きた」ものを分けています。生きたArtifactは、定期タスク（リサーチプレビュー）や、開くたびにデータを取るコネクタで最新に保てます。", "why": "更新まで任せておける形が、あなたに合いそうです。" },
-   "en": { "title": "How the Claude Code team uses Artifacts", "summary": "The Claude Code team separates ephemeral artifacts from living ones, which need an owner and upkeep. Living artifacts can stay current through scheduled tasks, in research preview, or through connectors that pull live data on each visit.", "why": "You can hand off the upkeep and let the page refresh itself." }
+   "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+   "source": "GitHub Changelog",
+   "published": "2026-12-15",
+   "ja": { "title": "Copilot Automations、コピーとリンク共有に対応", "summary": "Copilot Automationsを、書き込み権限のある別のリポジトリへコピーしたり、リンクで共有したりできるようになりました。トリガー・ツール・プロンプトは引き継がれます。issueとプルリクエストの成果物の読み書きと、ブランチの切り替えもできるようになりました。", "why": "任せている自動化を、別の場所にもそのまま置けます。" },
+   "en": { "title": "Copilot Automations: easier sharing and new tools", "summary": "Copilot Automations can now be copied to another repository or shared by link, keeping their triggers, tools and prompt. Automations can also read and write issue and pull request artifacts and switch branches, on all paid Copilot plans in private and internal repositories.", "why": "You can hand the same automation to another repo without rebuilding it." }
   }
  }
 }
