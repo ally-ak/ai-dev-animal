@@ -1,89 +1,89 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "items": {
   "fire-pioneer": {
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "source": "Google",
-   "published": "2026-12-15",
-   "ja": { "title": "Gemini Decision 2 が提供開始", "summary": "Googleが判断用モデル Gemini Decision 2 を発表しました。Google AI StudioのGemini Decisions APIで使え、料金は入力100万トークンあたり0.10ドル、出力は0ドルです。APIの応答は120〜170ミリ秒としています。", "why": "もう使える新しいモデルです。今日さわってみては。" },
-   "en": { "title": "Gemini Decision 2 is now available in the Gemini Decisions API", "summary": "Google announced Gemini Decision 2, a decision model available now through the Gemini Decisions API in Google AI Studio. It costs $0.10 per 1M input tokens with $0 output tokens, and Google cites end-to-end API latency of 120-170 ms.", "why": "It's a new model you can call today." }
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic",
+   "published": "2026-12-21",
+   "ja": { "title": "Claude Opus 5.6 と Sonnet 5.6 が登場", "summary": "AnthropicがClaude Opus 5.6とClaude Sonnet 5.6を発表しました。Opus 5.6はOpus 5.5と同じ価格で、Sonnet 5.6はclaude.aiの無料プランの新しい既定モデルです。対象の有料プランは、12月21日から1月3日まで利用上限が最大2倍になります。", "why": "出たばかりの新しいモデルです。今日さわってみては。" },
+   "en": { "title": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6", "summary": "Anthropic introduced Claude Opus 5.6 and Claude Sonnet 5.6. Opus 5.6 costs the same as Opus 5.5, Sonnet 5.6 is the new default on the claude.ai Free plan, and usage limits rise up to 2x on eligible paid plans from December 21 to January 3.", "why": "Two brand-new models are out, so try them today." }
   },
   "fire-steady": {
-   "url": "https://code.claude.com/docs/en/changelog",
-   "source": "Claude Code Changelog",
-   "published": "2026-12-18",
-   "ja": { "title": "Claude Code 2.1.353、設定とフックの挙動を変更", "summary": "Claude Code 2.1.353で、ユーザー設定の disableAllHooks などが、プロジェクトの .claude/settings.json より優先されるようになりました。mcp_tool フックは見張っている操作を止められるようになり、MCPサーバーからのスキルは一般提供になりました。", "why": "あなたが育てた設定とフックに、直接かかわる変更です。" },
-   "en": { "title": "Claude Code 2.1.353 changes how settings and hooks behave", "summary": "In Claude Code 2.1.353, disableAllHooks and two other user settings now win over a project's .claude/settings.json. mcp_tool hooks can now block the action they guard, and skills from MCP servers are generally available.", "why": "These changes touch the settings and hooks you keep tuning." }
+   "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+   "source": "GitHub Changelog",
+   "published": "2026-12-17",
+   "ja": { "title": "Copilotの自分用設定、dotfilesでクラウドへ", "summary": "個人のスキル・カスタムエージェント・カスタム指示を、dotfilesリポジトリの .copilot ディレクトリに置くと、Copilotのクラウドセッションに反映されるようになりました。クラウドのCopilot設定で同期をオンにして、dotfilesリポジトリを選びます。", "why": "あなたが育てた設定を、クラウドにもそのまま持ち込めます。" },
+   "en": { "title": "Customize GitHub Copilot in the cloud with dotfiles", "summary": "Personal skills, custom agents and custom instructions pushed to a .copilot directory in a dotfiles repository now apply across Copilot cloud sessions. You turn on syncing in the Copilot cloud settings and select the dotfiles repository.", "why": "You can carry the setup you've tuned into every cloud session." }
   },
   "fire-flex": {
-   "url": "https://huggingface.co/blog/smolswarm",
-   "source": "Hugging Face",
-   "published": "2026-12-17",
-   "ja": { "title": "SmolSwarm、4体の協力で16体と同等の正答率", "summary": "Hugging Faceが、協力のしかたを自己蒸留で学ばせた SmolSwarm-9B を公開しました。AoPS Benchでは4体で正答率76.0%、元のモデル16体は74.6%でした。1問あたりの出力トークンは約75,600と約360,000で、4.8分の1です。", "why": "並べて使うあなたに、少ない数で済む手が増えます。" },
-   "en": { "title": "SmolSwarm: four trained agents match sixteen on AoPS Bench", "summary": "Hugging Face released SmolSwarm-9B, fine-tuned on its own successful swarm trajectories. On AoPS Bench, four agents reach 76.0% with about 75,600 output tokens per problem, versus 74.6% and about 360,000 tokens for sixteen base-model agents.", "why": "You run agents in parallel, and this needs fewer of them." }
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "source": "Google",
+   "published": "2026-12-18",
+   "ja": { "title": "Gemini Helium、速さと大量処理に向けた新モデル", "summary": "Googleが Gemini Helium を発表し、Gemini APIやGoogle AI Studioなどで提供を始めました。料金は100万トークンあたり入力1.50ドル・出力7.50ドルで、コンテキストは100万トークンです。既定の思考でHydrogenの最高の知能スコアに並び、出力トークンは40%以上少ないとしています。", "why": "安く速い手が1枚増えます。あなたの使い分けに入れては。" },
+   "en": { "title": "Google introduces Gemini Helium for fast, high-volume workloads", "summary": "Google introduced Gemini Helium, rolling out in the Gemini API, Google AI Studio and other products. It costs $1.50 per million input tokens and $7.50 per million output tokens with a 1 million-token context window, and Google says it uses over 40% fewer output tokens than Hydrogen.", "why": "It's one more fast, cheap model to slot into your lineup." }
   },
   "earth-pioneer": {
-   "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-15",
-   "ja": { "title": "Copilotのクラウド環境に端末とポート転送", "summary": "Copilotのクラウド環境で、ファイルブラウザ・ターミナル・ポート転送・Tailscale接続が一般提供になりました。ポート転送のURLは非公開で、GitHubにサインインした本人だけが開けます。ポート転送は12月中に全プランへ段階的に広がります。", "why": "AIの「できました」を、あなたの手で動かして確かめられます。" },
-   "en": { "title": "Copilot cloud sandboxes get a terminal, files and port forwarding", "summary": "A file browser, a terminal, port forwarding and Tailscale connectivity are now generally available for Copilot's cloud environment. Forwarded URLs are private to the signed-in user, and port forwarding is rolling out in phases to all Copilot plans in December.", "why": "You can run the agent's work yourself instead of trusting \"done\"." }
+   "url": "https://www.anthropic.com/research/aligning-claude",
+   "source": "Anthropic",
+   "published": "2026-12-21",
+   "ja": { "title": "Anthropic、Claudeの整合性の評価方法を公開", "summary": "Anthropicが、Claudeのアラインメントの進め方について技術レポートを2本公開しました。評価では、モデルが自分の作業について嘘をつくか、難しい課題でずるをするか、大事なファイルを消すような無謀な行動をとるかを調べます。評価には見落としがありうるとも書いています。", "why": "AIの「できました」を疑うあなたに、確かめ方の中身です。" },
+   "en": { "title": "Anthropic shares its current approach to aligning Claude", "summary": "Anthropic published two technical reports on its alignment process, covering training methods and evaluations. The evaluations test whether models lie about their work, cheat on difficult tasks or take reckless actions like deleting important files, and Anthropic says they may have blind spots.", "why": "You doubt an AI's \"done\", and this shows how that gets tested." }
   },
   "earth-steady": {
-   "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+   "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
    "source": "GitHub Changelog",
-   "published": "2026-12-15",
-   "ja": { "title": "Copilotコードレビュー、3つの検査が一般提供に", "summary": "Copilotコードレビューで、Secret Protection AI Scan・依存関係の脆弱性・ライセンス適合の3つの検査と、Adaptive・Maxのレビュー強度が一般提供になりました。3つの検査は既定でオフです。2027年1月14日に、既定の強度がBalancedからAdaptiveへ変わります。", "why": "あなたのレビューの網に、足せる検査が3つ増えました。" },
-   "en": { "title": "Copilot code review: Max, Adaptive and three scans are now GA", "summary": "Adaptive and Max review effort, Secret Protection AI Scan, dependency vulnerability and license compliance scans are generally available in Copilot code review. The three scans are off by default, and the built-in default effort changes from Balanced to Adaptive on January 14, 2027.", "why": "You get three more checks to add to your review pipeline." }
+   "published": "2026-12-18",
+   "ja": { "title": "GitHub Apps、秘密鍵なしでActionsから認証", "summary": "GitHub Appsのワークロード連携がパブリックプレビューになりました。ワークフローのOIDCトークンを短命のインストールアクセストークンに交換するので、アプリの秘密鍵が要りません。アプリごとに最大10個のポリシーを定義でき、各ポリシーは1つのリポジトリ・1つのブランチのワークフローファイル1つを信頼します。", "why": "あなたのCIから、守るべき長生きの秘密鍵を1つ減らせます。" },
+   "en": { "title": "GitHub Apps now trust Actions workflows as credentials", "summary": "Workload federation for GitHub Apps is in public preview: a workflow's OIDC token is exchanged for a short-lived installation access token, so no app private key is needed. Each app can define up to 10 policies, each trusting one workflow file in one repository on one branch.", "why": "You can drop a long-lived private key from your CI." }
   },
   "earth-flex": {
-   "url": "https://claude.com/changelog/also-shipped-december-14-2026",
-   "source": "Claude Changelog",
-   "published": "2026-12-19",
-   "ja": { "title": "/code-review --stack、積んだブランチを一度にレビュー", "summary": "Claude Codeの /code-review --stack で、ブランチと、その上に積んだブランチを1回でレビューできるようになりました。--comment を付けると、指摘はそれぞれのブランチのプルリクエストに届きます。12月14〜18日の週のまとめに載っています。", "why": "AIにレビューさせるあなたの、手間が1回で済みます。" },
-   "en": { "title": "/code-review --stack reviews a branch and its stack in one run", "summary": "Claude Code's /code-review --stack reviews a branch and its stacked branches in a single run. With --comment, each finding goes to its own branch's pull request, according to the roundup for December 14–18.", "why": "You already lean on AI review, and now a whole stack takes one run." }
-  },
-  "air-pioneer": {
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-   "source": "Google",
-   "published": "2026-12-08",
-   "ja": { "title": "画像モデル Nano Banana 3 がGeminiに登場", "summary": "Googleが新しい画像モデル Nano Banana 3 と、作り直した画像機能をGeminiで公開しました。参照画像などから作る独自スタイル、物体ごとの選択と編集、背景が透明な出力に対応します。一度に最大4枚、Google AI ProとUltraでは最大10枚を作れます。", "why": "思いついた絵を、その場で形にできる幅が広がります。" },
-   "en": { "title": "Nano Banana 3 brings new image tools to Gemini", "summary": "Google introduced Nano Banana 3, its newest image model, with a redesigned image experience in Gemini. It adds custom styles, object-level editing and transparent backgrounds, and creates up to four images at once, or up to 10 for Google AI Pro and Ultra subscribers.", "why": "You get more ways to turn an idea into something you can show." }
-  },
-  "air-steady": {
-   "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-10",
-   "ja": { "title": "Copilot、ツール呼び出しをプログラムでまとめる", "summary": "GitHub Copilotで、プログラムによるツール呼び出しがパブリックプレビューになりました。モデルが短いJavaScriptを書き、呼び出しをつなげる・繰り返す・出力を絞り込む、を run_program ツールで行います。全プランで使えますが、既定ではオフです。", "why": "要らない出力を先に削る、あなた好みのやり方です。" },
-   "en": { "title": "Programmatic tool calling in GitHub Copilot, in public preview", "summary": "Programmatic tool calling is in public preview for all GitHub Copilot plans, off by default. The model writes a short JavaScript program, run through a run_program tool, that chains calls, loops and filters output; each tool call still goes through normal permission prompts.", "why": "It filters out what you don't need before it reaches the context." }
-  },
-  "air-flex": {
    "url": "https://code.claude.com/docs/en/changelog",
    "source": "Claude Code Changelog",
-   "published": "2026-12-16",
-   "ja": { "title": "Claude Code 2.1.349、APIドキュメントを検索するプラグイン", "summary": "Claude Code 2.1.349に、Claude APIのドキュメントを検索する組み込みプラグイン「Claude Platform」が加わりました。Pro・Max・Ultraの対話型ターミナルセッションで使え、/plugin でオフにできます。MCPサーバーのイベント購読もベータで追加されました。", "why": "記憶でなく出典に当たる、あなたの調べ方に合います。" },
-   "en": { "title": "Claude Code 2.1.349 adds a plugin that searches the Claude API docs", "summary": "Claude Code 2.1.349 adds Claude Platform, a built-in plugin that searches the Claude API docs, on Pro, Max and Ultra in interactive terminal sessions; you can turn it off in /plugin. It also adds subscribing to events from MCP servers as an opt-in beta.", "why": "You like answers that go back to the source docs." }
+   "published": "2026-12-18",
+   "ja": { "title": "Claude CodeのCode Review、実行時のバグに集中", "summary": "Claude Code 2.1.353で、Code Reviewはコンパイラや型チェッカーが見つけるエラーを探さなくなりました。指摘は、コードを実行したときに出るバグに絞られます。変更履歴の12月18日の項目に載っています。", "why": "AIにレビューさせるあなたへ。指摘の中身が変わりました。" },
+   "en": { "title": "Claude Code's Code Review now focuses on bugs that show up at runtime", "summary": "In Claude Code 2.1.353, Code Review stops looking for errors your compiler or type checker would catch. Its comments now focus on bugs that show up when the code runs, according to the December 18 changelog entry.", "why": "You lean on AI review, and what it flags has changed." }
+  },
+  "air-pioneer": {
+   "url": "https://claude.com/changelog/design-3d-parts-in-claude",
+   "source": "Claude Changelog",
+   "published": "2026-12-21",
+   "ja": { "title": "Claude 3D Builds、言葉から3Dモデルを設計", "summary": "作りたい物を説明すると、Claudeが3Dモデルを設計する Claude 3D Builds がベータで始まりました。説明・写真・スケッチ・CADファイルから始められ、3Dプリント用のSTL・3MFや、STEPファイルで書き出せます。Pro・Max・Ultraで、ウェブ・デスクトップ・iOS・Androidに対応します。", "why": "思いついた形を、その場で立体にして試せます。" },
+   "en": { "title": "Claude 3D Builds, now in beta, designs 3D models from a description", "summary": "Claude 3D Builds lets you describe an object and have Claude design a 3D model you can refine, test and build, starting from a description, photo, sketch or CAD file. It exports STL, 3MF or STEP files and is in beta on Pro, Max and Ultra plans.", "why": "You can turn an idea into a physical thing you can try." }
+  },
+  "air-steady": {
+   "url": "https://developers.openai.com/api/docs/changelog",
+   "source": "OpenAI API Changelog",
+   "published": "2026-12-14",
+   "ja": { "title": "OpenAI Agents API、成果の基準を先に渡せる", "summary": "パブリックベータのAgents APIで、agent.session.input.set_outcome イベントに基準を入れて送れるようになりました。outcome.max_iterations を2にすると、最初の判定が needs_revision だったとき、エージェントは1回だけ直せます。", "why": "始める前に「何ができたら完了か」を詰めるあなた向きです。" },
+   "en": { "title": "OpenAI Agents API lets you set outcome criteria for a session", "summary": "In the Agents API public beta, you can send agent.session.input.set_outcome with criteria in outcome.input. With outcome.max_iterations set to 2, the agent gets one revision if the first verdict is needs_revision.", "why": "You like to define what \"done\" means before work starts." }
+  },
+  "air-flex": {
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "source": "Hugging Face (IBM Granite)",
+   "published": "2026-12-17",
+   "ja": { "title": "Granite Switch 4.1.2、引用生成などをMCPで提供", "summary": "IBM Granite が Granite Switch 4.1.2 を公開しました。質問の明確化・答えられるかの確認・ハルシネーション検出・引用の生成が、MCPサーバーとして使えます。MT-RAG-UNでは、あいまいな会話78件のうち67件で確認の質問をし、Granite Switchなしでは31件でした。", "why": "根拠まで確かめたいあなたに、引用と検出の道具です。" },
+   "en": { "title": "Granite Switch 4.1.2 exposes citation and hallucination checks over MCP", "summary": "IBM Granite released Granite Switch 4.1.2, exposing query clarification, answerability checks, hallucination detection and citation generation as an MCP server. On MT-RAG-UN, the agent asked a clarifying question in 67 of 78 ambiguous conversations, against 31 without Granite Switch.", "why": "You chase sources, and these tools check and cite them." }
   },
   "water-pioneer": {
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "source": "OpenAI",
-   "published": "2026-12-18",
-   "ja": { "title": "GPT-Live-1.2、聞く・話す・見るを同時に", "summary": "OpenAIが音声モデル GPT-Live-1.2 を発表しました。聞く・話す・見るを同時に行え、Plus・Pro・Business・Enterpriseの既定の音声モデルになります。ChatGPTには15の新しい声が加わり、11言語で合計41になりました。APIでも使えます。", "why": "声と話し方が変わりました。相性を確かめてみませんか。" },
-   "en": { "title": "OpenAI introduces GPT-Live-1.2 with full-duplex video", "summary": "OpenAI introduced GPT-Live-1.2, a voice model that can listen, speak and see at the same time, now the default voice model for Plus, Pro, Business and Enterprise users. ChatGPT gains 15 new voices, for 41 across 11 languages, and the model is available in the API.", "why": "The voices and the way it talks have changed, so see if it suits you." }
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic",
+   "published": "2026-12-21",
+   "ja": { "title": "Opus 5.6 は前より「念入り」な仕事ぶりに", "summary": "Anthropicは Claude Opus 5.6 について、Opus 5.5より念入りで、資料を深く読み、自分の作業をより確かめると説明しています。Claude Sonnet 5.6は、claude.aiの無料プランの新しい既定モデルになりました。", "why": "人柄で選ぶあなたへ。新しい子の仕事ぶりを見てみませんか。" },
+   "en": { "title": "Anthropic describes Claude Opus 5.6 as more conscientious than Opus 5.5", "summary": "Anthropic says Claude Opus 5.6 is more conscientious than Opus 5.5, reading sources deeply and doing more to check its work. Claude Sonnet 5.6 is the new default model on the Free plan on claude.ai.", "why": "You pick models by character, so see how this one works." }
   },
   "water-steady": {
-   "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+   "url": "https://claude.com/changelog/your-library",
    "source": "Claude Changelog",
-   "published": "2026-12-15",
-   "ja": { "title": "Claude Codeで音声の会話ができるように（ベータ）", "summary": "ウェブ版とデスクトップ版のClaude Codeで、Claudeと声で会話できるようになりました。セッションで「Talk to Claude」を選ぶと始まり、Claudeは頼まれた作業をしながら会話を続けて報告します。Pro・Max・Ultra・Teamでベータ提供です。", "why": "話しながら進めるあなたの対話が、声でも続けられます。" },
-   "en": { "title": "Voice conversations in Claude Code, now in beta", "summary": "Claude Code on web and desktop now supports voice conversations: select \"Talk to Claude\" in a session, and Claude keeps talking while it does what you ask and reports back. It works in cloud and local sessions, in beta on Pro, Max, Ultra and Team plans.", "why": "You can keep your long conversation going out loud." }
+   "published": "2026-12-14",
+   "ja": { "title": "Claudeの「Your library」、会話と成果物を1か所に", "summary": "Claudeのサイドバーの Artifacts が Your library になり、チャットとアーティファクトを1か所にまとめて持てるようになりました。Free・Pro・Max・Ultraで、ウェブとClaude Desktopが対象です。これまでのチャットとアーティファクトは、そのまま残っています。", "why": "長く続けてきた会話に、あとから戻りやすくなります。" },
+   "en": { "title": "Your library keeps Claude chats and artifacts together", "summary": "Your library now keeps chats and artifacts together on Free, Pro, Max and Ultra plans, on the web and Claude Desktop. It replaces the sidebar's Artifacts row, and your existing chats and artifacts are all still there.", "why": "You can get back to your older conversations from one place." }
   },
   "water-flex": {
-   "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-15",
-   "ja": { "title": "Copilot Automations、コピーとリンク共有に対応", "summary": "Copilot Automationsを、書き込み権限のある別のリポジトリへコピーしたり、リンクで共有したりできるようになりました。トリガー・ツール・プロンプトは引き継がれます。issueとプルリクエストの成果物の読み書きと、ブランチの切り替えもできるようになりました。", "why": "任せている自動化を、別の場所にもそのまま置けます。" },
-   "en": { "title": "Copilot Automations: easier sharing and new tools", "summary": "Copilot Automations can now be copied to another repository or shared by link, keeping their triggers, tools and prompt. Automations can also read and write issue and pull request artifacts and switch branches, on all paid Copilot plans in private and internal repositories.", "why": "You can hand the same automation to another repo without rebuilding it." }
+   "url": "https://developers.openai.com/api/docs/changelog",
+   "source": "OpenAI API Changelog",
+   "published": "2026-12-11",
+   "ja": { "title": "GPT-6.3 Astra、1ターン最大24時間の持続的な推論", "summary": "OpenAIのResponses APIに、persistent reasoning がベータで加わりました。GPT-6.3 Astraに目標と1ターンあたり最大24時間を与えると、ツールを使い、自分の作業を確かめ、別のやり方を試します。", "why": "目標だけ渡して、長い仕事をまるごと任せられます。" },
+   "en": { "title": "GPT-6.3 Astra gets persistent reasoning, up to 24 hours per turn (beta)", "summary": "OpenAI added a persistent reasoning beta to the Responses API. You give GPT-6.3 Astra a goal and up to 24 hours per turn to use tools, check its work and try another approach.", "why": "You can hand over a goal and let it work for hours." }
   }
  }
 }
