@@ -1,89 +1,89 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "items": {
   "fire-pioneer": {
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "source": "Google",
-   "published": "2026-12-18",
-   "ja": { "title": "Gemini Helium 登場。速さと大量処理に向けた新モデル", "summary": "GoogleがGemini Heliumを発表し、Gemini API・Google AI Studio・Google Antigravity・Geminiアプリなどで提供を始めました。料金は100万トークンあたり入力1.50ドル・出力7.50ドルで、コンテキストは100万トークンです。", "why": "出たその日から、APIでもアプリでも試せるモデルです。" },
-   "en": { "title": "Google introduces Gemini Helium, built for speed and high-volume work", "summary": "Google introduced Gemini Helium, rolling out in the Gemini API, Google AI Studio, Google Antigravity and the Gemini app. It costs $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window.", "why": "You can try it right away, in the API or in the app." }
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "source": "GitHub Changelog",
+   "published": "2026-12-21",
+   "ja": { "title": "Opus 5.6とSonnet 5.6、Copilotで一般提供に", "summary": "Claude Opus 5.6とClaude Sonnet 5.6が、GitHub Copilotで一般提供になりました。Opus 5.6はPro+・Max・Business・Enterprise、Sonnet 5.6はProも含むユーザーが対象で、料金は提供元の定価での従量課金です。", "why": "出たばかりの2体を、いつものCopilotですぐ試せます。" },
+   "en": { "title": "Claude Opus 5.6 and Sonnet 5.6 are generally available in GitHub Copilot", "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now generally available in GitHub Copilot. Opus 5.6 is for Copilot Pro+, Max, Business and Enterprise users, Sonnet 5.6 also for Pro, and both are billed at provider list pricing under usage-based billing.", "why": "You can try both new models today, right inside Copilot." }
   },
   "fire-steady": {
-   "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-17",
-   "ja": { "title": "Copilotの自分用の設定、dotfilesでクラウドにも持ち込める", "summary": "GitHub Copilotで、個人のスキル・カスタムエージェント・カスタム指示をdotfilesリポジトリに置くと、クラウドのセッションでも使えるようになりました。Copilotはそのリポジトリの .copilot ディレクトリを読み、クラウドの設定で同期をオンにします。", "why": "あなたが育てた設定を、クラウドでもそのまま使えます。" },
-   "en": { "title": "Bring your Copilot customizations to cloud sessions with dotfiles", "summary": "You can push personal skills, custom agents and custom instructions to a dotfiles repository and use them in Copilot cloud sessions. Copilot reads a .copilot directory from that repository once you enable syncing in Copilot in the cloud settings.", "why": "The setup you keep tuning now follows you into the cloud." }
+   "url": "https://code.claude.com/docs/en/changelog",
+   "source": "Claude Code Changelog",
+   "published": "2026-12-18",
+   "ja": { "title": "Claude Code 2.1.353、自分の設定がプロジェクト設定より優先に", "summary": "Claude Code 2.1.353で、ユーザー設定の disableAllHooks などが、プロジェクトの .claude/settings.json より優先されるようになりました（settings.local.json には負けます）。ブロックされたサイトやコマンドを拒否して次へ進む ctrl+x d も加わりました。", "why": "あなたが育てた設定が、プロジェクト側に上書きされにくくなります。" },
+   "en": { "title": "Claude Code 2.1.353: some user settings now win over project settings", "summary": "In Claude Code 2.1.353, disableAllHooks, disableSkillShellExecution and \"skipWebFetchPreflight\": false in user settings win over a project's .claude/settings.json, but not over settings.local.json. It also adds ctrl+x d to deny a blocked site or command and move on.", "why": "Your own tuned settings now hold up against a project's." }
   },
   "fire-flex": {
-   "url": "https://huggingface.co/blog/smolswarm",
-   "source": "Hugging Face",
-   "published": "2026-12-17",
-   "ja": { "title": "SmolSwarm、掲示板で協力するエージェントの学習レシピ", "summary": "Hugging Faceのブログで、掲示板を通じて協力するエージェントの学習レシピ SmolSwarm が公開されました。AoPS Benchでは、SmolSwarm-9Bの4体が正答率76.0%で、ベースモデル16体の74.6%を、出力トークンを4.8分の1に抑えて上回りました。", "why": "並べて動かすあなたへ。少ない数で協力させる実例です。" },
-   "en": { "title": "SmolSwarm: an open recipe for training agents to collaborate", "summary": "A Hugging Face blog post shares SmolSwarm, an open recipe for training agents to collaborate through a message board. On AoPS Bench, four SmolSwarm-9B agents reach 76.0% accuracy versus 74.6% for sixteen base-model agents, a 4.8x reduction in output tokens.", "why": "You run agents side by side, and this shows fewer can do more." }
+   "url": "https://www.anthropic.com/institute/scaling-agents",
+   "source": "Anthropic",
+   "published": "2026-12-15",
+   "ja": { "title": "Anthropic、社内でエージェントを増やした結果を報告", "summary": "Anthropic Instituteの報告によると、2026年10月までに、社内で最も使われるエージェント基盤では約43,000体が同時に動いていました（社員は約5,300人）。14の社内テストでは、100体のチームは10体のチームより約4倍速く、最終スコアの50%に届きました。", "why": "並べて動かすあなたへ。数を増やすとどうなるかの実測です。" },
+   "en": { "title": "Anthropic Institute shares evidence from scaling agents inside Anthropic", "summary": "The Anthropic Institute reports that by October 2026 its most-used internal agent platform had about 43,000 agents running at once, against about 5,300 employees. Across 14 internal tests, a 100-agent team reached 50% of its final score about 4 times faster than a 10-agent team.", "why": "You run agents in parallel, and here are numbers on what scaling them does." }
   },
   "earth-pioneer": {
-   "url": "https://www.anthropic.com/research/aligning-claude",
-   "source": "Anthropic",
-   "published": "2026-12-21",
-   "ja": { "title": "Anthropic、Claudeの訓練と評価のやり方を報告書で公開", "summary": "AnthropicがClaudeの訓練方法と評価方法について、2本の技術報告を公開しました。評価では、作業についての嘘、難しい課題でのずる、大事なファイルを消すような無謀な行動を調べます。よくある露骨な問題に比べて、微妙な失敗やまれな失敗は見つけにくい、とも書いています。", "why": "「完了」を疑うあなたへ。作る側も嘘やずるを調べています。" },
-   "en": { "title": "Anthropic shares how it trains and evaluates Claude for alignment", "summary": "Anthropic published two technical reports on its training methods and alignment evaluations for Claude. The evaluations test for lying about work, cheating on hard tasks and reckless actions, and Anthropic says they catch common, overt misbehavior better than subtle or rare failures.", "why": "You doubt the word done, and here is how it gets tested." }
+   "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+   "source": "GitHub Changelog",
+   "published": "2026-12-15",
+   "ja": { "title": "Copilot、クラウドでアプリを動かして確かめられる", "summary": "GitHub Copilotが、クラウドのセッションでコンピューター操作に対応しました。クラウドのサンドボックスでデスクトップアプリやブラウザを操作してアプリを実行・テスト・デバッグし、その様子のスクリーンショットや動画を共有できます。", "why": "「できました」の代わりに、動かした画面を見て確かめられます。" },
+   "en": { "title": "GitHub Copilot now supports computer use in cloud sessions", "summary": "GitHub Copilot can now run, test and debug applications in the cloud, interacting with desktop applications and the preinstalled web browser in its cloud sandbox. It can also share screenshots and videos of these interactions.", "why": "You doubt the word done, so check the screenshots and videos yourself." }
   },
   "earth-steady": {
-   "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+   "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
    "source": "GitHub Changelog",
-   "published": "2026-12-18",
-   "ja": { "title": "GitHub Apps、秘密鍵を置かずにActionsからトークン取得", "summary": "GitHub Appsのワークフロー連携が、パブリックプレビューになりました。信頼したワークフローが自分のOIDCトークンを使い、アプリの秘密鍵を保存せずに、短命のインストールアクセストークンを受け取れます。ポリシーは1つのアプリにつき10個までです。", "why": "あなたのCIから、置きっぱなしの秘密鍵を1つ減らせます。" },
-   "en": { "title": "GitHub Apps now trust Actions workflows as credentials (public preview)", "summary": "Workflow federation for GitHub Apps is in public preview. A trusted workflow can use its OIDC token to get a short-lived installation access token without storing the app's private key, with up to 10 policies per GitHub App.", "why": "You can take one more stored secret out of your CI." }
+   "published": "2026-12-15",
+   "ja": { "title": "Copilotコードレビュー、MaxとAdaptiveが一般提供に", "summary": "Copilotコードレビューで、Adaptive・Maxのレビュー強度やSecret Protection AI Scanなど、5つの機能が一般提供になりました。1回のレビューで使うAIクレジットは、平均でLiteが0.25ドル、Balancedが1.50ドル、Maxが10ドルと見積もられています。", "why": "あなたのレビューの厚さを、強度で選べるようになります。" },
+   "en": { "title": "Copilot code review: Max, Adaptive and security scans generally available", "summary": "Five Copilot code review features, including Adaptive review effort, Max review effort and Secret Protection AI Scan, are now generally available. On average a review uses an estimated $0.25 in AI credits with Lite, $1.50 with Balanced and $10 with Max.", "why": "You layer your checks, and now you can choose how deep each review goes." }
   },
   "earth-flex": {
-   "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-11",
-   "ja": { "title": "GPT-6.3 Astra、GitHub Copilotで一般提供に", "summary": "GPT-6.3 AstraがGitHub Copilotで一般提供になり、Pro+・Max・Business・Enterpriseのユーザーがモデルの選択欄から選べます。初期のテストでは、コードレビューで見つけた本物の問題が、GPT-6.1 Solのほぼ2倍だったとしています。", "why": "突き合わせる相手に、レビューで比べたい1体が増えました。" },
-   "en": { "title": "GPT-6.3 Astra is generally available in GitHub Copilot", "summary": "GPT-6.3 Astra is generally available in GitHub Copilot for Pro+, Max, Business and Enterprise users, rolling out gradually. GitHub says that in early testing it caught nearly twice as many real issues in code review as GPT-6.1 Sol.", "why": "You cross-check reviewers, and here is another one to compare." }
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "source": "Hugging Face",
+   "published": "2026-12-18",
+   "ja": { "title": "Qwen4のLoRAアダプター、同じ解決率で出力トークン21%減", "summary": "Hugging Faceのブログで、エージェントによるコーディング向けのQwen4用LoRAアダプターが紹介されました。SWE-bench Pro Hardでは、アダプターも元のモデルもhighで解決率69.3%で、アダプターのhighは元のモデルのlowより、解けた1回あたりの出力トークンが21%少なくなりました。", "why": "突き合わせ好きのあなたへ。条件をそろえた比べ方の実例です。" },
+   "en": { "title": "Qwen4 harness adapters: one LoRA adapter for efficient agentic coding", "summary": "A Hugging Face blog post presents a single LoRA adapter for Qwen4 agentic coding. On SWE-bench Pro Hard, adapter and base model both reach a 69.3% solve rate at high reasoning, and the adapter at high uses 21% fewer output tokens per solved attempt than the base at low.", "why": "You compare models side by side, and this is a careful benchmark to read." }
   },
   "air-pioneer": {
-   "url": "https://claude.com/changelog/design-3d-parts-in-claude",
-   "source": "Claude Changelog",
-   "published": "2026-12-21",
-   "ja": { "title": "Claude 3D Builds がベータに。説明から3Dモデルを設計", "summary": "Claudeに、説明・写真・スケッチ・CADファイルから3Dモデルを設計する 3D Builds が、ベータで加わりました。シミュレーションで動きを確かめ、3Dプリント用のSTL・3MFや、CAD用のSTEPで書き出せます。Pro・Max・Ultraプランが対象です。", "why": "思いついた形を、その日のうちに立体で試作できます。" },
-   "en": { "title": "Claude 3D Builds arrives in beta: design a 3D model from a description", "summary": "Claude 3D Builds, in beta on Pro, Max and Ultra plans, designs a 3D model from a description, photo, sketch or CAD file. You can try the design in a simulation and export STL or 3MF files for 3D printing, or a STEP file.", "why": "You can turn an idea into a printable part the day you have it." }
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "source": "Google",
+   "published": "2026-12-15",
+   "ja": { "title": "Gemini Decision 2 登場。判断のためのモデル", "summary": "GoogleがGemini Decision 2を発表し、Google AI Studioで提供を始めました（Gemini for businessではパブリックプレビュー）。料金は入力100万トークンあたり0.10ドル・出力は0ドルで、試作向けにAI Studioの無料枠があります。", "why": "無料枠があるので、思いついたらすぐ試作に使えます。" },
+   "en": { "title": "Google introduces Gemini Decision 2, a frontier decision model", "summary": "Google introduced Gemini Decision 2, available now in Google AI Studio and in public preview with Gemini for business. It costs $0.10 per 1M input tokens and $0 for output tokens, with a no-cost tier in Google AI Studio for prototyping.", "why": "You prototype on impulse, and there is a no-cost tier to start with." }
   },
   "air-steady": {
-   "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-   "source": "GitHub Changelog",
-   "published": "2026-12-10",
-   "ja": { "title": "Copilot、ツール呼び出しを短いプログラムにまとめる", "summary": "GitHub Copilotのプログラムによるツール呼び出しが、パブリックプレビューになりました。モデルが短いJavaScriptを書き、依存する呼び出しをつなぎ、大きな出力を絞り込んで、最後の結果だけを返します。プレビューの間は既定でオフです。", "why": "要らない途中経過を削りたいあなたに合う仕組みです。" },
-   "en": { "title": "Programmatic tool calling in GitHub Copilot enters public preview", "summary": "Programmatic tool calling is in public preview in GitHub Copilot CLI, the Copilot app, VS Code and the Copilot SDK. The model writes a short JavaScript program to chain dependent calls, filter large outputs and return only the final result; it is off by default.", "why": "You like to cut what isn't needed, and this trims the middle steps." }
+   "url": "https://code.claude.com/docs/en/changelog",
+   "source": "Claude Code Changelog",
+   "published": "2026-12-21",
+   "ja": { "title": "Claude Code 2.1.354、/goal が8,000字まで書ける", "summary": "Claude Code 2.1.354で、/goal に書ける長さが4,000字から8,000字に増え、目標を満たすとClaudeがより早く止まるようになりました。自動メモリのMEMORY.mdが200行または25KBの読み込み上限を超えると、起動時に警告が出ます。", "why": "先に目標を詰めるあなたへ。書ける量が倍になりました。" },
+   "en": { "title": "Claude Code 2.1.354: /goal takes up to 8,000 characters", "summary": "In Claude Code 2.1.354, /goal takes up to 8,000 characters, up from 4,000, and Claude stops sooner once the goal is met. A start-up warning now appears when auto memory's MEMORY.md is over its 200-line or 25KB load limit.", "why": "You settle the goal before the code, and now you have twice the room." }
   },
   "air-flex": {
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "source": "Anthropic",
-   "published": "2026-12-21",
-   "ja": { "title": "Opus 5.6、出典を深く読み、自分の作業をより確かめる", "summary": "AnthropicがClaude Opus 5.6とClaude Sonnet 5.6を発表しました。Opus 5.6はOpus 5.5から大きく改善して価格は同じで、より几帳面になり、出典を深く読み、自分の作業をより確かめる、としています。", "why": "出典まで追うあなたと、同じ読み方をするモデルです。" },
-   "en": { "title": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6", "summary": "Anthropic introduced Claude Opus 5.6 and Claude Sonnet 5.6. It describes Opus 5.6 as a substantial improvement on Opus 5.5 at the same price, more conscientious, reading sources deeply and checking its work more.", "why": "You chase every source, and this model is said to read them deeply." }
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "source": "Hugging Face",
+   "published": "2026-12-17",
+   "ja": { "title": "AI評価を担う72組織を調査。事前アクセスがあるのは31", "summary": "Hugging Faceのブログで、AIの評価に関わる72の組織を調べた結果が公開されました。リリース前または組み込み型のアクセスが記録で確認できたのは31組織で、72のうち20組織（28%）がベンチマークと評価ツールの両方を公開していました。", "why": "誰がどこまで見て評価したのか、出どころを追えます。" },
+   "en": { "title": "Mapping the AI evaluation ecosystem: expertise, access and openness", "summary": "A Hugging Face blog post reviews 72 organizations that evaluate AI. It finds 31 had documented pre-release or embedded access, and 20 of the 72 (28%) published both benchmarks and evaluation tools.", "why": "You trace claims to their source, and this maps who evaluates what." }
   },
   "water-pioneer": {
-   "url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "source": "Claude Platform Release Notes",
-   "published": "2026-12-21",
-   "ja": { "title": "Sonnet 5.6、thinkingは常にオン。既定のエフォートはmedium", "summary": "Claude Sonnet 5.6では、thinkingが常にオンで、既定のエフォートはmediumです。思考の要約は、推論が終わってから届きます。Sonnet 5.5向けのコードは、thinkingをオフにしていると動かなくなることがあります。", "why": "乗り換える前に、新しい相手の考え方のくせが分かります。" },
-   "en": { "title": "Claude Sonnet 5.6: thinking is always on and effort defaults to medium", "summary": "On Claude Sonnet 5.6, thinking is always on and the default effort is medium, and thinking summaries arrive after the reasoning ends. Code written for Sonnet 5.5 can break, for example if it turns thinking off.", "why": "You pick models by how they think, so know this before you switch." }
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "source": "Google",
+   "published": "2026-12-22",
+   "ja": { "title": "Gemini Neon、対応不足を43%・やりすぎを13%減らす", "summary": "Googleが、Geminiの仕上げの訓練を率いるMelvin Johnson氏へのインタビューを公開しました。Gemini NeonはGemini Carbonに比べて、対応不足（under-service）を43%、やりすぎ（overreach）を13%減らしたとしています。HeliumはGeminiアプリの新しいGeminiエージェントの既定モデルです。", "why": "人柄で選ぶあなたへ。ふるまいがどう変わったかが分かります。" },
+   "en": { "title": "How we got Gemini back to the frontier", "summary": "Google published an interview with Melvin Johnson, the VP who leads Gemini post-training at Google DeepMind. It says Gemini Neon cut under-service by 43% and overreach by 13% compared with Gemini Carbon, and that Helium is now the default model for the new Gemini agent in the Gemini app.", "why": "You choose models by character, and this shows how their behavior shifted." }
   },
   "water-steady": {
-   "url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "source": "Claude Platform Release Notes",
-   "published": "2026-12-22",
-   "ja": { "title": "Claude API、途中で止まった返事を続きから再開できる", "summary": "Claude APIに、Resumable Messagesがベータで加わりました。max_tokens・サーバーのタイムアウト・pause_turnで止まった応答が、再開用のトークンを返すことがあります。そのトークンを送り返すと、Claudeは止まったところから続けます。", "why": "長いやりとりが途切れても、続きから進められます。" },
-   "en": { "title": "Claude API launches Resumable Messages in beta", "summary": "Resumable Messages is in beta on the Claude API. A response that stops at max_tokens, at the server timeout or with pause_turn can return a resumption token, and Claude continues from where it stopped when the client sends it back.", "why": "Your long exchanges can pick up where they stopped." }
+   "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+   "source": "Claude Changelog",
+   "published": "2026-12-15",
+   "ja": { "title": "Claude Codeと声で会話できるように（ベータ）", "summary": "Web版とデスクトップ版のClaude Codeで、Claudeと声で会話できるようになりました。Pro・Max・Ultra・Teamプランでベータ提供され、セッションで「Talk to Claude」を選んで始めます。クラウドとローカルのどちらのセッションでも使えます。", "why": "いつもの相手と、話しながら作業を続けられます。" },
+   "en": { "title": "Voice conversations arrive in Claude Code, in beta", "summary": "You can now have a voice conversation with Claude in Claude Code on web and desktop, in beta on Pro, Max, Ultra and Team plans. Select \"Talk to Claude\" in a session to start; voice works in cloud and local sessions.", "why": "You work through long conversations, and now you can simply talk." }
   },
   "water-flex": {
-   "url": "https://developers.openai.com/codex/changelog",
-   "source": "OpenAI Codex Changelog",
-   "published": "2026-12-23",
-   "ja": { "title": "Codex CLI 0.180.0、長く走るMCPタスクを最後まで追う", "summary": "Codex CLI 0.180.0で、長く走るMCPタスクを完了まで追い、TUIとcodex execに進み具合を出せるようになりました。条件を満たすworkspace-writeのセッションは、承認の自動レビューが既定になります。", "why": "任せた仕事が終わるまで、Codexが見届けてくれます。" },
-   "en": { "title": "Codex CLI 0.180.0 follows long-running MCP tasks to completion", "summary": "Codex CLI 0.180.0 can follow long-running MCP tasks to completion, with live progress in the TUI and codex exec. Eligible workspace-write sessions now default to automatic approval review.", "why": "You hand work off, and Codex now stays with it until it finishes." }
+   "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+   "source": "GitHub Changelog",
+   "published": "2026-12-24",
+   "ja": { "title": "JetBrainsのCopilot、オートメーションを時刻で予約できる", "summary": "JetBrains向けのGitHub Copilotで、オートメーションにcronトリガーがプレビューで加わりました。決めた時刻にタスクを予約でき、実行中のものは実行の詳細から止められます。エージェントセッションのAssisted approvalsは一般提供になりました。", "why": "任せたい仕事を、時刻を決めて預けておけます。" },
+   "en": { "title": "Automations cron trigger and more in Copilot for JetBrains", "summary": "Copilot for JetBrains adds a cron trigger for automations, in preview, to schedule a task at specific times, and you can stop an active run from its run details. Assisted approvals are now generally available for Copilot agent sessions.", "why": "You like to hand work off, and now it can run on a schedule." }
   }
  }
 }
